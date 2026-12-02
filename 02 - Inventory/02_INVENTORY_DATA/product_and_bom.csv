@@ -1,0 +1,20 @@
+﻿bom_id,bom_version,parent_sku,component_id,component_name,material_type,material_class,stock_uom,usage_rate_per_parent_in_stock_uom,parent_output_uom,conversion_factor,scrap_yield_percent,criticality,product_family,pack_conversion
+BOM-OP,1.0,CRUDE-NET-1000,M01,Demulsifier,process chemical,Continuous consumable,drum (200 L),0.0618556701,"1,000 bbl",0.005,3.0,High,"Crude oil production inputs (operating, per 1,000 bbl)",1 drum = 200 L
+BOM-OP,1.0,CRUDE-NET-1000,M02,Corrosion inhibitor,process chemical,Continuous consumable,drum (200 L),0.1288659794,"1,000 bbl",0.005,3.0,High,"Crude oil production inputs (operating, per 1,000 bbl)",1 drum = 200 L
+BOM-OP,1.0,CRUDE-NET-1000,M03,Scale inhibitor,process chemical,Continuous consumable,drum (200 L),0.0206185567,"1,000 bbl",0.005,3.0,Medium,"Crude oil production inputs (operating, per 1,000 bbl)",1 drum = 200 L
+BOM-OP,1.0,CRUDE-NET-1000,M04,Diesel,fuel,Continuous consumable,litre,454.5454545455,"1,000 bbl",1.0,1.0,High,"Crude oil production inputs (operating, per 1,000 bbl)",bulk tanker
+BOM-OP,1.0,CRUDE-NET-1000,M05,Grid electricity,utility,Utility (not stocked),kWh,1304.347826087,"1,000 bbl",1.0,8.0,High,"Crude oil production inputs (operating, per 1,000 bbl)",metered
+BOM-OP,1.0,CRUDE-NET-1000,M06,Lubricants and grease,consumable,Continuous consumable,litre,20.4081632653,"1,000 bbl",1.0,2.0,Low,"Crude oil production inputs (operating, per 1,000 bbl)",drum
+BOM-OP,1.0,CRUDE-NET-1000,M07,Filter elements,consumable,Slow-moving spare,each,1.0,"1,000 bbl",1.0,0.0,Medium,"Crude oil production inputs (operating, per 1,000 bbl)",carton
+BOM-OP,1.0,CRUDE-NET-1000,M08,Gasket and seal kits,spare,Slow-moving spare,kit,2.0,"1,000 bbl",1.0,0.0,Medium,"Crude oil production inputs (operating, per 1,000 bbl)",box
+BOM-OP,1.0,CRUDE-NET-1000,M09,Valves and fittings,spare,Slow-moving spare,each,2.0,"1,000 bbl",1.0,0.0,Medium,"Crude oil production inputs (operating, per 1,000 bbl)",unit
+BOM-OP,1.0,CRUDE-NET-1000,M10,ESP unit (electric submersible pump),spare,Slow-moving spare,each,0.004,"1,000 bbl",1.0,0.0,High,"Crude oil production inputs (operating, per 1,000 bbl)",unit
+BOM-WELL,1.0,WELL-DEV-3200,M11,Casing steel pipe (all strings),tubular,Project-driven (lumpy),tonne,226.8367346939,well,0.057,2.0,High,"Well construction inputs (capex, per well)",length m x t/m
+BOM-WELL,1.0,WELL-DEV-3200,M12,Production tubing 3 1/2 in,tubular,Project-driven (lumpy),tonne,43.6530612245,well,0.0138,2.0,High,"Well construction inputs (capex, per well)",length m x t/m
+BOM-WELL,1.0,WELL-DEV-3200,M13,"Cement, class G",cementing,Project-driven (lumpy),tonne,121.0526315789,well,1.0,5.0,High,"Well construction inputs (capex, per well)",bulk
+BOM-WELL,1.0,WELL-DEV-3200,M14,"Drilling mud chemicals (barite, bentonite, polymers)",drilling fluid,Project-driven (lumpy),tonne,211.1111111111,well,1.0,10.0,Medium,"Well construction inputs (capex, per well)",bag
+BOM-WELL,1.0,WELL-DEV-3200,M15,Drill bits,drilling tool,Project-driven (lumpy),each,6.0,well,1.0,0.0,High,"Well construction inputs (capex, per well)",unit
+BOM-WELL,1.0,WELL-DEV-3200,M16,Wellhead and Christmas tree,equipment part,Project-driven (lumpy),set,1.0,well,1.0,0.0,High,"Well construction inputs (capex, per well)",assembly
+BOM-WELL,1.0,WELL-DEV-3200,M17,"Completion accessories (packer, nipples)",equipment part,Project-driven (lumpy),set,1.0,well,1.0,0.0,High,"Well construction inputs (capex, per well)",kit
+BOM-WELL,1.0,WELL-DEV-3200,M10,ESP unit (electric submersible pump),spare,Slow-moving spare,each,0.5,well,1.0,0.0,High,"Well construction inputs (capex, per well)",unit
+BOM-WELL,1.0,WELL-DEV-3200,M04,Diesel,fuel,Continuous consumable,litre,363636.3636363636,well,1.0,1.0,High,"Well construction inputs (capex, per well)",bulk tanker

@@ -1,0 +1,4 @@
+﻿disruption_id,description,start,end,extra_days,supplier_id,sourcing_type
+DIS-1,Production chemical blender A outage (synthetic),2024-11-01,2024-11-30,20,SUP-C04-A,
+DIS-2,"Monsoon flooding delays road deliveries (synthetic, matches Aug 2025 event in Milestone 1)",2025-08-05,2025-08-31,7,,Domestic
+DIS-3,"Maritime-chokepoint shipping delays on imports (synthetic, matches Apr 2026 event in Milestone 1)",2026-03-20,2026-05-15,15,,Imported

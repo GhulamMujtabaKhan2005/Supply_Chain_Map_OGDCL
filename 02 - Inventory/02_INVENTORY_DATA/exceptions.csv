@@ -1,0 +1,649 @@
+﻿exception_id,date,sku_location_id,material_id,location_id,exception_type,quantity,stock_uom,value_PKR,related_po_id,root_cause
+EX-000575,2024-08-09,LOC-F2|M08,M08,LOC-F2,stockout_episode,12.0,kit,144000.0,end=2024-08-09; days=1,demand spike (campaign or event week)
+EX-000357,2024-08-14,LOC-DB|M13,M13,LOC-DB,stockout_episode,12.852,tonne,771120.0,end=2024-08-14; days=1,reorder point too low
+EX-000426,2024-08-23,LOC-F1|M07,M07,LOC-F1,stockout_episode,16.0,each,720000.0,end=2024-08-23; days=1,late delivery
+EX-000523,2024-08-29,LOC-F2|M01,M01,LOC-F2,stockout_episode,6.176,drum (200 L),1482240.0,end=2024-09-06; days=9,late delivery
+EX-000111,2024-08-31,LOC-F2|M01,M01,LOC-F2,emergency_purchase,5.0,drum (200 L),1516076.0,PO-000213,open backorder for critical item
+EX-000364,2024-08-31,LOC-DB|M14,M14,LOC-DB,stockout_episode,59.195,tonne,5149965.0,end=2024-09-07; days=8,reorder point too low
+EX-000601,2024-09-02,LOC-F2|M09,M09,LOC-F2,stockout_episode,63.5,each,2222500.0,end=2024-09-03; days=2,demand spike (campaign or event week)
+EX-000576,2024-09-04,LOC-F2|M08,M08,LOC-F2,stockout_episode,82.4,kit,988800.0,end=2024-09-04; days=1,demand spike (campaign or event week)
+EX-000602,2024-09-06,LOC-F2|M09,M09,LOC-F2,stockout_episode,122.0,each,4270000.0,end=2024-09-06; days=1,demand spike (campaign or event week)
+EX-000196,2024-09-08,LOC-F2|M09,M09,LOC-F2,emergency_purchase,205.0,each,8988703.0,PO-000375,open backorder for critical item
+EX-000524,2024-09-08,LOC-F2|M01,M01,LOC-F2,stockout_episode,1.869,drum (200 L),448560.0,end=2024-09-10; days=3,late delivery
+EX-000547,2024-09-09,LOC-F2|M07,M07,LOC-F2,stockout_episode,35.0,each,1575000.0,end=2024-09-10; days=2,partial delivery
+EX-000603,2024-09-09,LOC-F2|M09,M09,LOC-F2,stockout_episode,58.0,each,2030000.0,end=2024-09-09; days=1,demand spike (campaign or event week)
+EX-000180,2024-09-10,LOC-F2|M08,M08,LOC-F2,emergency_purchase,130.0,kit,1906034.0,PO-000346,open backorder for critical item
+EX-000577,2024-09-11,LOC-F2|M08,M08,LOC-F2,stockout_episode,41.0,kit,492000.0,end=2024-09-11; days=1,demand spike (campaign or event week)
+EX-000457,2024-09-13,LOC-F1|M08,M08,LOC-F1,stockout_episode,476.0,kit,5712000.0,end=2024-09-17; days=5,partial delivery
+EX-000548,2024-09-13,LOC-F2|M07,M07,LOC-F2,stockout_episode,51.5,each,2317500.0,end=2024-09-14; days=2,demand spike (campaign or event week)
+EX-000112,2024-09-15,LOC-F2|M01,M01,LOC-F2,damage,-0.311,drum (200 L),74640.0,,synthetic random event
+EX-000427,2024-09-15,LOC-F1|M07,M07,LOC-F1,stockout_episode,3.2,each,144000.0,end=2024-09-15; days=1,demand spike (campaign or event week)
+EX-000549,2024-09-16,LOC-F2|M07,M07,LOC-F2,stockout_episode,31.0,each,1395000.0,end=2024-09-17; days=2,reorder point too low
+EX-000604,2024-09-17,LOC-F2|M09,M09,LOC-F2,stockout_episode,45.45,each,1590750.0,end=2024-09-17; days=1,late delivery
+EX-000428,2024-09-18,LOC-F1|M07,M07,LOC-F1,stockout_episode,95.0,each,4275000.0,end=2024-09-19; days=2,reorder point too low
+EX-000458,2024-09-19,LOC-F1|M08,M08,LOC-F1,stockout_episode,96.2,kit,1154400.0,end=2024-09-19; days=1,reorder point too low
+EX-000459,2024-09-21,LOC-F1|M08,M08,LOC-F1,stockout_episode,81.0,kit,972000.0,end=2024-09-21; days=1,reorder point too low
+EX-000125,2024-09-23,LOC-F2|M02,M02,LOC-F2,damage,-0.081,drum (200 L),24300.0,,synthetic random event
+EX-000068,2024-09-25,LOC-F1|M08,M08,LOC-F1,emergency_purchase,300.0,kit,4478898.0,PO-000135,open backorder for critical item
+EX-000460,2024-09-25,LOC-F1|M08,M08,LOC-F1,stockout_episode,99.0,kit,1188000.0,end=2024-09-25; days=1,reorder point too low
+EX-000482,2024-09-27,LOC-F1|M09,M09,LOC-F1,stockout_episode,12.5,each,437500.0,end=2024-09-27; days=1,reorder point too low
+EX-000272,2024-09-29,LOC-DB|M13,M13,LOC-DB,damage,-1.938,tonne,116280.0,,synthetic random event
+EX-000331,2024-09-29,LOC-DB|M11,M11,LOC-DB,stockout_episode,41.541,tonne,17447220.0,end=2024-09-30; days=2,reorder point too low
+EX-000001,2024-09-30,LOC-F1|M01,M01,LOC-F1,cycle_count_variance,0.024,drum (200 L),5760.0,,synthetic random event
+EX-000014,2024-09-30,LOC-F1|M02,M02,LOC-F1,cycle_count_variance,0.036,drum (200 L),10800.0,,synthetic random event
+EX-000025,2024-09-30,LOC-F1|M03,M03,LOC-F1,cycle_count_variance,-0.006,drum (200 L),1680.0,,synthetic random event
+EX-000034,2024-09-30,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-258.981,litre,75104.0,,synthetic random event
+EX-000046,2024-09-30,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,-21.154,litre,19039.0,,synthetic random event
+EX-000054,2024-09-30,LOC-F1|M07,M07,LOC-F1,cycle_count_variance,-2.285,each,102825.0,,synthetic random event
+EX-000093,2024-09-30,LOC-F1|M10,M10,LOC-F1,cycle_count_variance,0.01,each,400000.0,,synthetic random event
+EX-000113,2024-09-30,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,-0.042,drum (200 L),10080.0,,synthetic random event
+EX-000126,2024-09-30,LOC-F2|M02,M02,LOC-F2,cycle_count_variance,0.012,drum (200 L),3600.0,,synthetic random event
+EX-000140,2024-09-30,LOC-F2|M03,M03,LOC-F2,cycle_count_variance,0.022,drum (200 L),6160.0,,synthetic random event
+EX-000148,2024-09-30,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,-150.884,litre,43756.0,,synthetic random event
+EX-000156,2024-09-30,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,-19.906,litre,17915.0,,synthetic random event
+EX-000164,2024-09-30,LOC-F2|M07,M07,LOC-F2,cycle_count_variance,0.651,each,29295.0,,synthetic random event
+EX-000181,2024-09-30,LOC-F2|M08,M08,LOC-F2,cycle_count_variance,1.286,kit,15432.0,,synthetic random event
+EX-000197,2024-09-30,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,-0.244,each,8540.0,,synthetic random event
+EX-000217,2024-09-30,LOC-F2|M10,M10,LOC-F2,cycle_count_variance,-0.001,each,40000.0,,synthetic random event
+EX-000225,2024-09-30,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,88.111,litre,25552.0,,synthetic random event
+EX-000260,2024-09-30,LOC-DB|M12,M12,LOC-DB,cycle_count_variance,0.036,tonne,15120.0,,synthetic random event
+EX-000273,2024-09-30,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,0.017,tonne,1020.0,,synthetic random event
+EX-000282,2024-09-30,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,0.052,tonne,4524.0,,synthetic random event
+EX-000293,2024-09-30,LOC-DB|M15,M15,LOC-DB,cycle_count_variance,-0.004,each,32000.0,,synthetic random event
+EX-000309,2024-09-30,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,-0.027,set,675000.0,,synthetic random event
+EX-000320,2024-09-30,LOC-DB|M17,M17,LOC-DB,cycle_count_variance,0.003,set,45000.0,,synthetic random event
+EX-000461,2024-09-30,LOC-F1|M08,M08,LOC-F1,stockout_episode,55.0,kit,660000.0,end=2024-09-30; days=1,reorder point too low
+EX-000242,2024-10-01,LOC-DB|M11,M11,LOC-DB,emergency_purchase,50.0,tonne,26165318.0,PO-000456,open backorder for critical item
+EX-000035,2024-10-02,LOC-F1|M04,M04,LOC-F1,damage,-1911.97,litre,554471.0,,synthetic random event
+EX-000081,2024-10-03,LOC-F1|M09,M09,LOC-F1,emergency_purchase,170.0,each,7117546.0,PO-000162,open backorder for critical item
+EX-000483,2024-10-03,LOC-F1|M09,M09,LOC-F1,stockout_episode,72.0,each,2520000.0,end=2024-10-03; days=1,reorder point too low
+EX-000605,2024-10-04,LOC-F2|M09,M09,LOC-F2,stockout_episode,308.2,each,10787000.0,end=2024-10-06; days=3,partial delivery
+EX-000484,2024-10-05,LOC-F1|M09,M09,LOC-F1,stockout_episode,69.0,each,2415000.0,end=2024-10-05; days=1,reorder point too low
+EX-000485,2024-10-08,LOC-F1|M09,M09,LOC-F1,stockout_episode,0.45,each,15750.0,end=2024-10-08; days=1,late delivery
+EX-000198,2024-10-10,LOC-F2|M09,M09,LOC-F2,emergency_purchase,175.0,each,7768136.0,PO-000377,open backorder for critical item
+EX-000365,2024-10-10,LOC-DB|M14,M14,LOC-DB,stockout_episode,5.062,tonne,440394.0,end=2024-10-11; days=2,late delivery
+EX-000534,2024-10-11,LOC-F2|M02,M02,LOC-F2,stockout_episode,12.729,drum (200 L),3818700.0,end=2024-10-21; days=11,late delivery
+EX-000550,2024-10-12,LOC-F2|M07,M07,LOC-F2,stockout_episode,73.099,each,3289455.0,end=2024-10-13; days=2,reorder point too low
+EX-000127,2024-10-13,LOC-F2|M02,M02,LOC-F2,emergency_purchase,7.0,drum (200 L),2585128.0,PO-000236,open backorder for critical item
+EX-000551,2024-10-15,LOC-F2|M07,M07,LOC-F2,stockout_episode,10.0,each,450000.0,end=2024-10-15; days=1,late delivery
+EX-000606,2024-10-18,LOC-F2|M09,M09,LOC-F2,stockout_episode,116.599,each,4080965.0,end=2024-10-19; days=2,late delivery
+EX-000332,2024-10-19,LOC-DB|M11,M11,LOC-DB,stockout_episode,19.447,tonne,8167740.0,end=2024-10-19; days=1,late delivery
+EX-000350,2024-10-30,LOC-DB|M12,M12,LOC-DB,stockout_episode,13.857,tonne,5819940.0,end=2024-10-30; days=1,demand spike (campaign or event week)
+EX-000261,2024-11-01,LOC-DB|M12,M12,LOC-DB,emergency_purchase,20.0,tonne,10451176.0,PO-000481,open backorder for critical item
+EX-000607,2024-11-06,LOC-F2|M09,M09,LOC-F2,stockout_episode,149.619,each,5236665.0,end=2024-11-07; days=2,demand spike (campaign or event week)
+EX-000486,2024-11-10,LOC-F1|M09,M09,LOC-F1,stockout_episode,13.315,each,466025.0,end=2024-11-10; days=1,late delivery
+EX-000199,2024-11-12,LOC-F2|M09,M09,LOC-F2,emergency_purchase,305.0,each,13180212.0,PO-000379,open backorder for critical item
+EX-000429,2024-11-12,LOC-F1|M07,M07,LOC-F1,stockout_episode,17.025,each,766125.0,end=2024-11-12; days=1,reorder point too low
+EX-000608,2024-11-12,LOC-F2|M09,M09,LOC-F2,stockout_episode,179.0,each,6265000.0,end=2024-11-12; days=1,reorder point too low
+EX-000487,2024-11-13,LOC-F1|M09,M09,LOC-F1,stockout_episode,113.0,each,3955000.0,end=2024-11-13; days=1,late delivery
+EX-000430,2024-11-14,LOC-F1|M07,M07,LOC-F1,stockout_episode,24.0,each,1080000.0,end=2024-11-14; days=1,reorder point too low
+EX-000082,2024-11-16,LOC-F1|M09,M09,LOC-F1,emergency_purchase,365.0,each,16596601.0,PO-000164,open backorder for critical item
+EX-000488,2024-11-16,LOC-F1|M09,M09,LOC-F1,stockout_episode,243.0,each,8505000.0,end=2024-11-16; days=1,late delivery
+EX-000489,2024-11-18,LOC-F1|M09,M09,LOC-F1,stockout_episode,96.0,each,3360000.0,end=2024-11-18; days=1,late delivery
+EX-000490,2024-11-23,LOC-F1|M09,M09,LOC-F1,stockout_episode,91.72,each,3210200.0,end=2024-11-23; days=1,late delivery
+EX-000165,2024-11-24,LOC-F2|M07,M07,LOC-F2,obsolescence_write_off,-20.412,each,918540.0,,synthetic random event
+EX-000491,2024-11-25,LOC-F1|M09,M09,LOC-F1,stockout_episode,379.0,each,13265000.0,end=2024-11-27; days=3,late delivery
+EX-000333,2024-11-27,LOC-DB|M11,M11,LOC-DB,stockout_episode,112.78,tonne,47367600.0,end=2024-11-27; days=1,late delivery
+EX-000243,2024-11-29,LOC-DB|M11,M11,LOC-DB,emergency_purchase,95.0,tonne,50670151.0,PO-000458,open backorder for critical item
+EX-000083,2024-11-30,LOC-F1|M09,M09,LOC-F1,emergency_purchase,440.0,each,19541113.0,PO-000165,open backorder for critical item
+EX-000372,2024-12-01,LOC-DB|M15,M15,LOC-DB,stockout_episode,0.004,each,32000.0,end=2024-12-01; days=1,reorder point too low
+EX-000334,2024-12-02,LOC-DB|M11,M11,LOC-DB,stockout_episode,43.825,tonne,18406500.0,end=2024-12-02; days=1,late delivery
+EX-000578,2024-12-02,LOC-F2|M08,M08,LOC-F2,stockout_episode,169.094,kit,2029128.0,end=2024-12-02; days=1,late delivery
+EX-000294,2024-12-03,LOC-DB|M15,M15,LOC-DB,emergency_purchase,2.0,each,20367632.0,PO-000538,open backorder for critical item
+EX-000373,2024-12-03,LOC-DB|M15,M15,LOC-DB,stockout_episode,2.0,each,16000000.0,end=2024-12-04; days=2,reorder point too low
+EX-000358,2024-12-05,LOC-DB|M13,M13,LOC-DB,stockout_episode,34.167,tonne,2050020.0,end=2024-12-05; days=1,reorder point too low
+EX-000508,2024-12-05,LOC-F1|M10,M10,LOC-F1,stockout_episode,0.49,each,19600000.0,end=2024-12-05; days=1,reorder point too low
+EX-000329,2024-12-06,LOC-DB|M10,M10,LOC-DB,stockout_episode,0.5,each,20000000.0,end=2024-12-06; days=1,reorder point too low
+EX-000094,2024-12-07,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,50048277.0,PO-000190,open backorder for critical item
+EX-000579,2024-12-07,LOC-F2|M08,M08,LOC-F2,stockout_episode,60.0,kit,720000.0,end=2024-12-08; days=2,late delivery
+EX-000182,2024-12-08,LOC-F2|M08,M08,LOC-F2,emergency_purchase,240.0,kit,3658606.0,PO-000349,open backorder for critical item
+EX-000233,2024-12-08,LOC-DB|M10,M10,LOC-DB,emergency_purchase,1.0,each,50569467.0,PO-000444,open backorder for critical item
+EX-000374,2024-12-10,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2024-12-10; days=1,reorder point too low
+EX-000335,2024-12-12,LOC-DB|M11,M11,LOC-DB,stockout_episode,126.107,tonne,52964940.0,end=2024-12-12; days=1,late delivery
+EX-000244,2024-12-13,LOC-DB|M11,M11,LOC-DB,emergency_purchase,100.0,tonne,51835108.0,PO-000459,open backorder for critical item
+EX-000375,2024-12-13,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2024-12-13; days=1,reorder point too low
+EX-000336,2024-12-17,LOC-DB|M11,M11,LOC-DB,stockout_episode,50.351,tonne,21147420.0,end=2024-12-17; days=1,late delivery
+EX-000431,2024-12-18,LOC-F1|M07,M07,LOC-F1,stockout_episode,30.717,each,1382265.0,end=2024-12-18; days=1,late delivery
+EX-000509,2024-12-20,LOC-F1|M10,M10,LOC-F1,stockout_episode,0.294,each,11760000.0,end=2024-12-20; days=1,late delivery
+EX-000366,2024-12-21,LOC-DB|M14,M14,LOC-DB,stockout_episode,90.208,tonne,7848096.0,end=2024-12-29; days=9,reorder point too low
+EX-000095,2024-12-22,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,50327071.0,PO-000191,open backorder for critical item
+EX-000200,2024-12-23,LOC-F2|M09,M09,LOC-F2,obsolescence_write_off,-32.539,each,1138865.0,,synthetic random event
+EX-000414,2024-12-26,LOC-F1|M02,M02,LOC-F1,stockout_episode,26.211,drum (200 L),7863300.0,end=2025-01-07; days=13,supplier disruption
+EX-000283,2024-12-27,LOC-DB|M14,M14,LOC-DB,emergency_purchase,75.0,tonne,8498484.0,PO-000520,open backorder for critical item
+EX-000015,2024-12-28,LOC-F1|M02,M02,LOC-F1,emergency_purchase,11.0,drum (200 L),4137409.0,PO-000029,open backorder for critical item
+EX-000026,2024-12-31,LOC-F1|M03,M03,LOC-F1,cycle_count_variance,0.005,drum (200 L),1400.0,,synthetic random event
+EX-000036,2024-12-31,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-154.545,litre,44818.0,,synthetic random event
+EX-000047,2024-12-31,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,46.625,litre,41962.0,,synthetic random event
+EX-000055,2024-12-31,LOC-F1|M07,M07,LOC-F1,cycle_count_variance,0.192,each,8640.0,,synthetic random event
+EX-000069,2024-12-31,LOC-F1|M08,M08,LOC-F1,cycle_count_variance,-1.503,kit,18036.0,,synthetic random event
+EX-000084,2024-12-31,LOC-F1|M09,M09,LOC-F1,cycle_count_variance,1.718,each,60130.0,,synthetic random event
+EX-000114,2024-12-31,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,0.01,drum (200 L),2400.0,,synthetic random event
+EX-000128,2024-12-31,LOC-F2|M02,M02,LOC-F2,cycle_count_variance,0.008,drum (200 L),2400.0,,synthetic random event
+EX-000141,2024-12-31,LOC-F2|M03,M03,LOC-F2,cycle_count_variance,0.001,drum (200 L),280.0,,synthetic random event
+EX-000149,2024-12-31,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,1451.897,litre,421050.0,,synthetic random event
+EX-000157,2024-12-31,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,1.266,litre,1139.0,,synthetic random event
+EX-000166,2024-12-31,LOC-F2|M07,M07,LOC-F2,cycle_count_variance,-0.876,each,39420.0,,synthetic random event
+EX-000183,2024-12-31,LOC-F2|M08,M08,LOC-F2,cycle_count_variance,0.734,kit,8808.0,,synthetic random event
+EX-000201,2024-12-31,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,0.42,each,14700.0,,synthetic random event
+EX-000218,2024-12-31,LOC-F2|M10,M10,LOC-F2,cycle_count_variance,0.01,each,400000.0,,synthetic random event
+EX-000226,2024-12-31,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,852.679,litre,247277.0,,synthetic random event
+EX-000234,2024-12-31,LOC-DB|M10,M10,LOC-DB,cycle_count_variance,0.001,each,40000.0,,synthetic random event
+EX-000245,2024-12-31,LOC-DB|M11,M11,LOC-DB,cycle_count_variance,-0.365,tonne,153300.0,,synthetic random event
+EX-000262,2024-12-31,LOC-DB|M12,M12,LOC-DB,cycle_count_variance,-0.076,tonne,31920.0,,synthetic random event
+EX-000274,2024-12-31,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,0.219,tonne,13140.0,,synthetic random event
+EX-000284,2024-12-31,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,-0.589,tonne,51243.0,,synthetic random event
+EX-000295,2024-12-31,LOC-DB|M15,M15,LOC-DB,cycle_count_variance,0.01,each,80000.0,,synthetic random event
+EX-000310,2024-12-31,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,0.009,set,225000.0,,synthetic random event
+EX-000321,2024-12-31,LOC-DB|M17,M17,LOC-DB,cycle_count_variance,-0.003,set,45000.0,,synthetic random event
+EX-000407,2024-12-31,LOC-F1|M01,M01,LOC-F1,stockout_episode,35.737,drum (200 L),8576880.0,end=2025-01-31; days=32,supplier disruption
+EX-000002,2025-01-02,LOC-F1|M01,M01,LOC-F1,emergency_purchase,5.0,drum (200 L),1533348.0,PO-000006,open backorder for critical item
+EX-000540,2025-01-04,LOC-F2|M03,M03,LOC-F2,stockout_episode,3.384,drum (200 L),947520.0,end=2025-01-16; days=13,supplier disruption
+EX-000418,2025-01-06,LOC-F1|M03,M03,LOC-F1,stockout_episode,4.435,drum (200 L),1241800.0,end=2025-01-17; days=12,supplier disruption
+EX-000535,2025-01-08,LOC-F2|M02,M02,LOC-F2,stockout_episode,43.174,drum (200 L),12952200.0,end=2025-02-02; days=26,supplier disruption
+EX-000525,2025-01-09,LOC-F2|M01,M01,LOC-F2,stockout_episode,5.87,drum (200 L),1408800.0,end=2025-01-16; days=8,supplier disruption
+EX-000129,2025-01-10,LOC-F2|M02,M02,LOC-F2,emergency_purchase,8.0,drum (200 L),3042289.0,PO-000239,open backorder for critical item
+EX-000142,2025-01-10,LOC-F2|M03,M03,LOC-F2,emergency_purchase,5.0,drum (200 L),1792621.0,PO-000262,open backorder for critical item
+EX-000115,2025-01-11,LOC-F2|M01,M01,LOC-F2,emergency_purchase,5.0,drum (200 L),1521941.0,PO-000217,open backorder for critical item
+EX-000027,2025-01-12,LOC-F1|M03,M03,LOC-F1,emergency_purchase,5.0,drum (200 L),1775655.0,PO-000050,open backorder for critical item
+EX-000003,2025-01-16,LOC-F1|M01,M01,LOC-F1,emergency_purchase,10.0,drum (200 L),3055778.0,PO-000007,open backorder for critical item
+EX-000376,2025-01-17,LOC-DB|M15,M15,LOC-DB,stockout_episode,0.392,each,3136000.0,end=2025-01-17; days=1,late delivery
+EX-000526,2025-01-18,LOC-F2|M01,M01,LOC-F2,stockout_episode,3.525,drum (200 L),846000.0,end=2025-01-22; days=5,supplier disruption
+EX-000296,2025-01-19,LOC-DB|M15,M15,LOC-DB,emergency_purchase,1.0,each,10002580.0,PO-000540,open backorder for critical item
+EX-000419,2025-01-23,LOC-F1|M03,M03,LOC-F1,stockout_episode,2.377,drum (200 L),665560.0,end=2025-01-29; days=7,supplier disruption
+EX-000130,2025-01-24,LOC-F2|M02,M02,LOC-F2,emergency_purchase,14.0,drum (200 L),5448079.0,PO-000240,open backorder for critical item
+EX-000541,2025-01-26,LOC-F2|M03,M03,LOC-F2,stockout_episode,1.49,drum (200 L),417200.0,end=2025-01-31; days=6,supplier disruption
+EX-000552,2025-02-19,LOC-F2|M07,M07,LOC-F2,stockout_episode,40.457,each,1820565.0,end=2025-02-19; days=1,late delivery
+EX-000184,2025-03-03,LOC-F2|M08,M08,LOC-F2,obsolescence_write_off,-18.046,kit,216552.0,,synthetic random event
+EX-000462,2025-03-04,LOC-F1|M08,M08,LOC-F1,stockout_episode,147.343,kit,1768116.0,end=2025-03-04; days=1,late delivery
+EX-000037,2025-03-12,LOC-F1|M04,M04,LOC-F1,damage,-487.941,litre,141503.0,,synthetic random event
+EX-000070,2025-03-14,LOC-F1|M08,M08,LOC-F1,obsolescence_write_off,-36.047,kit,432564.0,,synthetic random event
+EX-000580,2025-03-14,LOC-F2|M08,M08,LOC-F2,stockout_episode,25.678,kit,308136.0,end=2025-03-14; days=1,demand spike (campaign or event week)
+EX-000609,2025-03-14,LOC-F2|M09,M09,LOC-F2,stockout_episode,104.152,each,3645320.0,end=2025-03-15; days=2,demand spike (campaign or event week)
+EX-000351,2025-03-15,LOC-DB|M12,M12,LOC-DB,stockout_episode,31.064,tonne,13046880.0,end=2025-03-15; days=1,demand spike (campaign or event week)
+EX-000263,2025-03-17,LOC-DB|M12,M12,LOC-DB,emergency_purchase,25.0,tonne,13686856.0,PO-000485,open backorder for critical item
+EX-000581,2025-03-17,LOC-F2|M08,M08,LOC-F2,stockout_episode,110.0,kit,1320000.0,end=2025-03-18; days=2,reorder point too low
+EX-000185,2025-03-20,LOC-F2|M08,M08,LOC-F2,emergency_purchase,170.0,kit,2694884.0,PO-000353,open backorder for critical item
+EX-000202,2025-03-20,LOC-F2|M09,M09,LOC-F2,emergency_purchase,200.0,each,9252118.0,PO-000384,open backorder for critical item
+EX-000610,2025-03-20,LOC-F2|M09,M09,LOC-F2,stockout_episode,81.0,each,2835000.0,end=2025-03-20; days=1,reorder point too low
+EX-000071,2025-03-21,LOC-F1|M08,M08,LOC-F1,damage,-4.498,kit,53976.0,,synthetic random event
+EX-000611,2025-03-22,LOC-F2|M09,M09,LOC-F2,stockout_episode,55.0,each,1925000.0,end=2025-03-22; days=1,reorder point too low
+EX-000582,2025-03-24,LOC-F2|M08,M08,LOC-F2,stockout_episode,67.0,kit,804000.0,end=2025-03-24; days=1,late delivery
+EX-000285,2025-03-26,LOC-DB|M14,M14,LOC-DB,damage,-2.979,tonne,259173.0,,synthetic random event
+EX-000612,2025-03-27,LOC-F2|M09,M09,LOC-F2,stockout_episode,51.106,each,1788710.0,end=2025-03-27; days=1,late delivery
+EX-000004,2025-03-31,LOC-F1|M01,M01,LOC-F1,cycle_count_variance,0.089,drum (200 L),21360.0,,synthetic random event
+EX-000016,2025-03-31,LOC-F1|M02,M02,LOC-F1,cycle_count_variance,-0.26,drum (200 L),78000.0,,synthetic random event
+EX-000028,2025-03-31,LOC-F1|M03,M03,LOC-F1,cycle_count_variance,0.02,drum (200 L),5600.0,,synthetic random event
+EX-000038,2025-03-31,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-1647.507,litre,477777.0,,synthetic random event
+EX-000048,2025-03-31,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,-17.278,litre,15550.0,,synthetic random event
+EX-000056,2025-03-31,LOC-F1|M07,M07,LOC-F1,cycle_count_variance,0.009,each,405.0,,synthetic random event
+EX-000072,2025-03-31,LOC-F1|M08,M08,LOC-F1,cycle_count_variance,1.189,kit,14268.0,,synthetic random event
+EX-000085,2025-03-31,LOC-F1|M09,M09,LOC-F1,cycle_count_variance,-0.702,each,24570.0,,synthetic random event
+EX-000096,2025-03-31,LOC-F1|M10,M10,LOC-F1,cycle_count_variance,-0.012,each,480000.0,,synthetic random event
+EX-000116,2025-03-31,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,0.014,drum (200 L),3360.0,,synthetic random event
+EX-000131,2025-03-31,LOC-F2|M02,M02,LOC-F2,cycle_count_variance,0.022,drum (200 L),6600.0,,synthetic random event
+EX-000143,2025-03-31,LOC-F2|M03,M03,LOC-F2,cycle_count_variance,-0.003,drum (200 L),840.0,,synthetic random event
+EX-000150,2025-03-31,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,-20.269,litre,5878.0,,synthetic random event
+EX-000158,2025-03-31,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,-1.014,litre,913.0,,synthetic random event
+EX-000167,2025-03-31,LOC-F2|M07,M07,LOC-F2,cycle_count_variance,-0.554,each,24930.0,,synthetic random event
+EX-000186,2025-03-31,LOC-F2|M08,M08,LOC-F2,cycle_count_variance,1.801,kit,21612.0,,synthetic random event
+EX-000203,2025-03-31,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,2.028,each,70980.0,,synthetic random event
+EX-000219,2025-03-31,LOC-F2|M10,M10,LOC-F2,cycle_count_variance,0.033,each,1320000.0,,synthetic random event
+EX-000227,2025-03-31,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,606.852,litre,175987.0,,synthetic random event
+EX-000246,2025-03-31,LOC-DB|M11,M11,LOC-DB,cycle_count_variance,-0.014,tonne,5880.0,,synthetic random event
+EX-000264,2025-03-31,LOC-DB|M12,M12,LOC-DB,cycle_count_variance,-0.006,tonne,2520.0,,synthetic random event
+EX-000275,2025-03-31,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,0.655,tonne,39300.0,,synthetic random event
+EX-000286,2025-03-31,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,0.054,tonne,4698.0,,synthetic random event
+EX-000311,2025-03-31,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,0.001,set,25000.0,,synthetic random event
+EX-000377,2025-03-31,LOC-DB|M15,M15,LOC-DB,stockout_episode,0.235,each,1880000.0,end=2025-03-31; days=1,reorder point too low
+EX-000297,2025-04-02,LOC-DB|M15,M15,LOC-DB,emergency_purchase,1.0,each,10366265.0,PO-000543,open backorder for critical item
+EX-000337,2025-04-02,LOC-DB|M11,M11,LOC-DB,stockout_episode,75.328,tonne,31637760.0,end=2025-04-02; days=1,reorder point too low
+EX-000247,2025-04-04,LOC-DB|M11,M11,LOC-DB,emergency_purchase,70.0,tonne,38831498.0,PO-000463,open backorder for critical item
+EX-000378,2025-04-08,LOC-DB|M15,M15,LOC-DB,stockout_episode,2.0,each,16000000.0,end=2025-04-08; days=1,demand spike (campaign or event week)
+EX-000553,2025-04-08,LOC-F2|M07,M07,LOC-F2,stockout_episode,31.874,each,1434330.0,end=2025-04-08; days=1,demand spike (campaign or event week)
+EX-000554,2025-04-11,LOC-F2|M07,M07,LOC-F2,stockout_episode,25.0,each,1125000.0,end=2025-04-12; days=2,demand spike (campaign or event week)
+EX-000073,2025-04-13,LOC-F1|M08,M08,LOC-F1,obsolescence_write_off,-2.324,kit,27888.0,,synthetic random event
+EX-000168,2025-04-14,LOC-F2|M07,M07,LOC-F2,emergency_purchase,90.0,each,5141074.0,PO-000325,open backorder for critical item
+EX-000555,2025-04-14,LOC-F2|M07,M07,LOC-F2,stockout_episode,48.0,each,2160000.0,end=2025-04-15; days=2,late delivery
+EX-000367,2025-04-15,LOC-DB|M14,M14,LOC-DB,stockout_episode,77.207,tonne,6717009.0,end=2025-04-21; days=7,demand spike (campaign or event week)
+EX-000408,2025-04-15,LOC-F1|M01,M01,LOC-F1,stockout_episode,0.519,drum (200 L),124560.0,end=2025-04-15; days=1,late delivery
+EX-000379,2025-04-16,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-04-16; days=1,demand spike (campaign or event week)
+EX-000298,2025-04-17,LOC-DB|M15,M15,LOC-DB,emergency_purchase,2.0,each,20421166.0,PO-000544,open backorder for critical item
+EX-000380,2025-04-18,LOC-DB|M15,M15,LOC-DB,stockout_episode,2.0,each,16000000.0,end=2025-04-19; days=2,late delivery
+EX-000556,2025-04-19,LOC-F2|M07,M07,LOC-F2,stockout_episode,23.0,each,1035000.0,end=2025-04-19; days=1,late delivery
+EX-000359,2025-04-21,LOC-DB|M13,M13,LOC-DB,stockout_episode,7.954,tonne,477240.0,end=2025-04-21; days=1,late delivery
+EX-000404,2025-04-21,LOC-DB|M17,M17,LOC-DB,stockout_episode,1.0,set,15000000.0,end=2025-04-21; days=1,late delivery
+EX-000557,2025-04-22,LOC-F2|M07,M07,LOC-F2,stockout_episode,61.512,each,2768040.0,end=2025-04-24; days=3,late delivery
+EX-000057,2025-04-23,LOC-F1|M07,M07,LOC-F1,damage,-3.855,each,173475.0,,synthetic random event
+EX-000322,2025-04-23,LOC-DB|M17,M17,LOC-DB,emergency_purchase,1.0,set,19364636.0,PO-000576,open backorder for critical item
+EX-000463,2025-04-23,LOC-F1|M08,M08,LOC-F1,stockout_episode,6.82,kit,81840.0,end=2025-04-23; days=1,demand spike (campaign or event week)
+EX-000381,2025-04-24,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-04-24; days=1,late delivery
+EX-000464,2025-04-25,LOC-F1|M08,M08,LOC-F1,stockout_episode,57.0,kit,684000.0,end=2025-04-25; days=1,demand spike (campaign or event week)
+EX-000382,2025-04-26,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-04-26; days=1,late delivery
+EX-000169,2025-04-28,LOC-F2|M07,M07,LOC-F2,emergency_purchase,90.0,each,5176552.0,PO-000326,open backorder for critical item
+EX-000465,2025-04-28,LOC-F1|M08,M08,LOC-F1,stockout_episode,101.0,kit,1212000.0,end=2025-04-28; days=1,late delivery
+EX-000558,2025-04-28,LOC-F2|M07,M07,LOC-F2,stockout_episode,40.0,each,1800000.0,end=2025-04-29; days=2,late delivery
+EX-000510,2025-04-30,LOC-F1|M10,M10,LOC-F1,stockout_episode,1.188,each,47520000.0,end=2025-05-01; days=2,late delivery
+EX-000299,2025-05-01,LOC-DB|M15,M15,LOC-DB,emergency_purchase,2.0,each,21333915.0,PO-000545,open backorder for critical item
+EX-000097,2025-05-02,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,53177676.0,PO-000194,open backorder for critical item
+EX-000383,2025-05-02,LOC-DB|M15,M15,LOC-DB,stockout_episode,2.0,each,16000000.0,end=2025-05-03; days=2,late delivery
+EX-000352,2025-05-04,LOC-DB|M12,M12,LOC-DB,stockout_episode,29.025,tonne,12190500.0,end=2025-05-04; days=1,late delivery
+EX-000613,2025-05-04,LOC-F2|M09,M09,LOC-F2,stockout_episode,25.746,each,901110.0,end=2025-05-04; days=1,demand spike (campaign or event week)
+EX-000265,2025-05-06,LOC-DB|M12,M12,LOC-DB,emergency_purchase,25.0,tonne,13924786.0,PO-000487,open backorder for critical item
+EX-000511,2025-05-06,LOC-F1|M10,M10,LOC-F1,stockout_episode,2.0,each,80000000.0,end=2025-05-07; days=2,late delivery
+EX-000614,2025-05-07,LOC-F2|M09,M09,LOC-F2,stockout_episode,60.0,each,2100000.0,end=2025-05-07; days=1,demand spike (campaign or event week)
+EX-000170,2025-05-10,LOC-F2|M07,M07,LOC-F2,obsolescence_write_off,-42.034,each,1891530.0,,synthetic random event
+EX-000204,2025-05-10,LOC-F2|M09,M09,LOC-F2,emergency_purchase,135.0,each,6111158.0,PO-000387,open backorder for critical item
+EX-000384,2025-05-10,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-05-10; days=1,late delivery
+EX-000615,2025-05-11,LOC-F2|M09,M09,LOC-F2,stockout_episode,145.0,each,5075000.0,end=2025-05-11; days=1,demand spike (campaign or event week)
+EX-000616,2025-05-13,LOC-F2|M09,M09,LOC-F2,stockout_episode,161.0,each,5635000.0,end=2025-05-14; days=2,demand spike (campaign or event week)
+EX-000017,2025-05-15,LOC-F1|M02,M02,LOC-F1,damage,-0.574,drum (200 L),172200.0,,synthetic random event
+EX-000300,2025-05-15,LOC-DB|M15,M15,LOC-DB,emergency_purchase,2.0,each,20675817.0,PO-000546,open backorder for critical item
+EX-000385,2025-05-17,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-05-17; days=1,late delivery
+EX-000527,2025-05-18,LOC-F2|M01,M01,LOC-F2,stockout_episode,3.284,drum (200 L),788160.0,end=2025-05-21; days=4,late delivery
+EX-000466,2025-05-20,LOC-F1|M08,M08,LOC-F1,stockout_episode,202.374,kit,2428488.0,end=2025-05-22; days=3,demand spike (campaign or event week)
+EX-000205,2025-05-24,LOC-F2|M09,M09,LOC-F2,emergency_purchase,255.0,each,11487579.0,PO-000389,open backorder for critical item
+EX-000420,2025-05-24,LOC-F1|M03,M03,LOC-F1,stockout_episode,0.189,drum (200 L),52920.0,end=2025-05-24; days=1,late delivery
+EX-000617,2025-05-24,LOC-F2|M09,M09,LOC-F2,stockout_episode,63.0,each,2205000.0,end=2025-05-24; days=1,demand spike (campaign or event week)
+EX-000386,2025-05-25,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-05-25; days=1,late delivery
+EX-000467,2025-05-25,LOC-F1|M08,M08,LOC-F1,stockout_episode,136.0,kit,1632000.0,end=2025-05-25; days=1,demand spike (campaign or event week)
+EX-000542,2025-05-25,LOC-F2|M03,M03,LOC-F2,stockout_episode,1.428,drum (200 L),399840.0,end=2025-05-29; days=5,demand spike (campaign or event week)
+EX-000005,2025-05-26,LOC-F1|M01,M01,LOC-F1,damage,-0.265,drum (200 L),63600.0,,synthetic random event
+EX-000074,2025-05-26,LOC-F1|M08,M08,LOC-F1,emergency_purchase,350.0,kit,5337314.0,PO-000144,open backorder for critical item
+EX-000536,2025-05-26,LOC-F2|M02,M02,LOC-F2,stockout_episode,3.074,drum (200 L),922200.0,end=2025-05-27; days=2,late delivery
+EX-000618,2025-05-26,LOC-F2|M09,M09,LOC-F2,stockout_episode,176.0,each,6160000.0,end=2025-05-26; days=1,late delivery
+EX-000353,2025-05-27,LOC-DB|M12,M12,LOC-DB,stockout_episode,33.1,tonne,13902000.0,end=2025-05-27; days=1,late delivery
+EX-000468,2025-05-27,LOC-F1|M08,M08,LOC-F1,stockout_episode,97.0,kit,1164000.0,end=2025-05-27; days=1,demand spike (campaign or event week)
+EX-000619,2025-05-28,LOC-F2|M09,M09,LOC-F2,stockout_episode,118.0,each,4130000.0,end=2025-05-28; days=1,late delivery
+EX-000401,2025-05-29,LOC-DB|M16,M16,LOC-DB,stockout_episode,0.017,set,425000.0,end=2025-05-29; days=1,late delivery
+EX-000469,2025-05-30,LOC-F1|M08,M08,LOC-F1,stockout_episode,46.0,kit,552000.0,end=2025-05-30; days=1,late delivery
+EX-000312,2025-05-31,LOC-DB|M16,M16,LOC-DB,emergency_purchase,1.0,set,33371199.0,PO-000564,open backorder for critical item
+EX-000620,2025-06-04,LOC-F2|M09,M09,LOC-F2,stockout_episode,81.0,each,2835000.0,end=2025-06-04; days=1,late delivery
+EX-000018,2025-06-05,LOC-F1|M02,M02,LOC-F1,damage,-0.554,drum (200 L),166200.0,,synthetic random event
+EX-000432,2025-06-10,LOC-F1|M07,M07,LOC-F1,stockout_episode,28.156,each,1267020.0,end=2025-06-10; days=1,demand spike (campaign or event week)
+EX-000433,2025-06-12,LOC-F1|M07,M07,LOC-F1,stockout_episode,44.0,each,1980000.0,end=2025-06-12; days=1,demand spike (campaign or event week)
+EX-000434,2025-06-15,LOC-F1|M07,M07,LOC-F1,stockout_episode,36.0,each,1620000.0,end=2025-06-15; days=1,demand spike (campaign or event week)
+EX-000058,2025-06-16,LOC-F1|M07,M07,LOC-F1,emergency_purchase,130.0,each,7575941.0,PO-000115,open backorder for critical item
+EX-000435,2025-06-20,LOC-F1|M07,M07,LOC-F1,stockout_episode,55.0,each,2475000.0,end=2025-06-20; days=1,late delivery
+EX-000559,2025-06-22,LOC-F2|M07,M07,LOC-F2,stockout_episode,8.092,each,364140.0,end=2025-06-22; days=1,demand spike (campaign or event week)
+EX-000492,2025-06-25,LOC-F1|M09,M09,LOC-F1,stockout_episode,6.488,each,227080.0,end=2025-06-25; days=1,late delivery
+EX-000560,2025-06-25,LOC-F2|M07,M07,LOC-F2,stockout_episode,29.0,each,1305000.0,end=2025-06-25; days=1,late delivery
+EX-000409,2025-06-27,LOC-F1|M01,M01,LOC-F1,stockout_episode,15.512,drum (200 L),3722880.0,end=2025-07-11; days=15,demand spike (campaign or event week)
+EX-000493,2025-06-27,LOC-F1|M09,M09,LOC-F1,stockout_episode,141.0,each,4935000.0,end=2025-06-27; days=1,late delivery
+EX-000561,2025-06-27,LOC-F2|M07,M07,LOC-F2,stockout_episode,44.0,each,1980000.0,end=2025-06-29; days=3,late delivery
+EX-000171,2025-06-28,LOC-F2|M07,M07,LOC-F2,emergency_purchase,90.0,each,5322500.0,PO-000329,open backorder for critical item
+EX-000006,2025-06-29,LOC-F1|M01,M01,LOC-F1,emergency_purchase,6.0,drum (200 L),1848918.0,PO-000012,open backorder for critical item
+EX-000019,2025-06-30,LOC-F1|M02,M02,LOC-F1,cycle_count_variance,0.017,drum (200 L),5100.0,,synthetic random event
+EX-000029,2025-06-30,LOC-F1|M03,M03,LOC-F1,cycle_count_variance,0.035,drum (200 L),9800.0,,synthetic random event
+EX-000039,2025-06-30,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-555.523,litre,161102.0,,synthetic random event
+EX-000049,2025-06-30,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,27.26,litre,24534.0,,synthetic random event
+EX-000059,2025-06-30,LOC-F1|M07,M07,LOC-F1,cycle_count_variance,0.039,each,1755.0,,synthetic random event
+EX-000075,2025-06-30,LOC-F1|M08,M08,LOC-F1,cycle_count_variance,-8.9,kit,106800.0,,synthetic random event
+EX-000098,2025-06-30,LOC-F1|M10,M10,LOC-F1,cycle_count_variance,0.001,each,40000.0,,synthetic random event
+EX-000117,2025-06-30,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,-0.015,drum (200 L),3600.0,,synthetic random event
+EX-000132,2025-06-30,LOC-F2|M02,M02,LOC-F2,cycle_count_variance,0.005,drum (200 L),1500.0,,synthetic random event
+EX-000144,2025-06-30,LOC-F2|M03,M03,LOC-F2,cycle_count_variance,-0.013,drum (200 L),3640.0,,synthetic random event
+EX-000151,2025-06-30,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,29.057,litre,8427.0,,synthetic random event
+EX-000159,2025-06-30,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,-33.841,litre,30457.0,,synthetic random event
+EX-000187,2025-06-30,LOC-F2|M08,M08,LOC-F2,cycle_count_variance,0.069,kit,828.0,,synthetic random event
+EX-000206,2025-06-30,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,-3.01,each,105350.0,,synthetic random event
+EX-000228,2025-06-30,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,1388.549,litre,402679.0,,synthetic random event
+EX-000235,2025-06-30,LOC-DB|M10,M10,LOC-DB,cycle_count_variance,-0.012,each,480000.0,,synthetic random event
+EX-000248,2025-06-30,LOC-DB|M11,M11,LOC-DB,cycle_count_variance,0.566,tonne,237720.0,,synthetic random event
+EX-000266,2025-06-30,LOC-DB|M12,M12,LOC-DB,cycle_count_variance,-0.05,tonne,21000.0,,synthetic random event
+EX-000276,2025-06-30,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,-0.152,tonne,9120.0,,synthetic random event
+EX-000287,2025-06-30,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,0.081,tonne,7047.0,,synthetic random event
+EX-000301,2025-06-30,LOC-DB|M15,M15,LOC-DB,cycle_count_variance,-0.063,each,504000.0,,synthetic random event
+EX-000313,2025-06-30,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,0.006,set,150000.0,,synthetic random event
+EX-000323,2025-06-30,LOC-DB|M17,M17,LOC-DB,cycle_count_variance,0.011,set,165000.0,,synthetic random event
+EX-000494,2025-06-30,LOC-F1|M09,M09,LOC-F1,stockout_episode,31.0,each,1085000.0,end=2025-06-30; days=1,late delivery
+EX-000562,2025-07-02,LOC-F2|M07,M07,LOC-F2,stockout_episode,31.0,each,1395000.0,end=2025-07-02; days=1,late delivery
+EX-000537,2025-07-04,LOC-F2|M02,M02,LOC-F2,stockout_episode,9.992,drum (200 L),2997600.0,end=2025-07-09; days=6,late delivery
+EX-000563,2025-07-05,LOC-F2|M07,M07,LOC-F2,stockout_episode,12.464,each,560880.0,end=2025-07-05; days=1,late delivery
+EX-000133,2025-07-06,LOC-F2|M02,M02,LOC-F2,emergency_purchase,8.0,drum (200 L),3227001.0,PO-000245,open backorder for critical item
+EX-000583,2025-07-09,LOC-F2|M08,M08,LOC-F2,stockout_episode,7.005,kit,84060.0,end=2025-07-09; days=1,demand spike (campaign or event week)
+EX-000040,2025-07-11,LOC-F1|M04,M04,LOC-F1,damage,-1179.372,litre,342018.0,,synthetic random event
+EX-000188,2025-07-15,LOC-F2|M08,M08,LOC-F2,emergency_purchase,130.0,kit,2100957.0,PO-000358,open backorder for critical item
+EX-000584,2025-07-15,LOC-F2|M08,M08,LOC-F2,stockout_episode,70.0,kit,840000.0,end=2025-07-15; days=1,reorder point too low
+EX-000512,2025-07-21,LOC-F1|M10,M10,LOC-F1,stockout_episode,0.912,each,36480000.0,end=2025-07-21; days=1,reorder point too low
+EX-000099,2025-07-23,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,52061005.0,PO-000197,open backorder for critical item
+EX-000513,2025-07-25,LOC-F1|M10,M10,LOC-F1,stockout_episode,1.0,each,40000000.0,end=2025-07-25; days=1,late delivery
+EX-000060,2025-07-26,LOC-F1|M07,M07,LOC-F1,obsolescence_write_off,-45.801,each,2061045.0,,synthetic random event
+EX-000514,2025-07-27,LOC-F1|M10,M10,LOC-F1,stockout_episode,1.0,each,40000000.0,end=2025-07-27; days=1,late delivery
+EX-000086,2025-07-28,LOC-F1|M09,M09,LOC-F1,obsolescence_write_off,-78.106,each,2733710.0,,synthetic random event
+EX-000007,2025-07-30,LOC-F1|M01,M01,LOC-F1,damage,-0.922,drum (200 L),221280.0,,synthetic random event
+EX-000470,2025-08-01,LOC-F1|M08,M08,LOC-F1,stockout_episode,168.862,kit,2026344.0,end=2025-08-01; days=1,late delivery
+EX-000041,2025-08-02,LOC-F1|M04,M04,LOC-F1,damage,-877.479,litre,254469.0,,synthetic random event
+EX-000528,2025-08-05,LOC-F2|M01,M01,LOC-F2,stockout_episode,5.119,drum (200 L),1228560.0,end=2025-08-12; days=8,late delivery
+EX-000100,2025-08-06,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,53932853.0,PO-000198,open backorder for critical item
+EX-000643,2025-08-06,LOC-F2|M10,M10,LOC-F2,stockout_episode,0.958,each,38320000.0,end=2025-08-06; days=1,late delivery
+EX-000118,2025-08-07,LOC-F2|M01,M01,LOC-F2,emergency_purchase,5.0,drum (200 L),1598925.0,PO-000223,open backorder for critical item
+EX-000436,2025-08-16,LOC-F1|M07,M07,LOC-F1,stockout_episode,91.971,each,4138695.0,end=2025-08-17; days=2,reorder point too low
+EX-000515,2025-08-19,LOC-F1|M10,M10,LOC-F1,stockout_episode,0.747,each,29880000.0,end=2025-08-19; days=1,late delivery
+EX-000101,2025-08-20,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,54445650.0,PO-000199,open backorder for critical item
+EX-000437,2025-08-20,LOC-F1|M07,M07,LOC-F1,stockout_episode,257.0,each,11565000.0,end=2025-08-25; days=6,demand spike (campaign or event week)
+EX-000644,2025-08-20,LOC-F2|M10,M10,LOC-F2,stockout_episode,0.575,each,23000000.0,end=2025-08-20; days=1,demand spike (campaign or event week)
+EX-000471,2025-08-21,LOC-F1|M08,M08,LOC-F1,stockout_episode,47.203,kit,566436.0,end=2025-08-21; days=1,demand spike (campaign or event week)
+EX-000061,2025-08-22,LOC-F1|M07,M07,LOC-F1,emergency_purchase,210.0,each,12735532.0,PO-000118,open backorder for critical item
+EX-000220,2025-08-22,LOC-F2|M10,M10,LOC-F2,emergency_purchase,2.0,each,108449212.0,PO-000415,open backorder for critical item
+EX-000546,2025-08-22,LOC-F2|M04,M04,LOC-F2,stockout_episode,341.444,litre,99019.0,end=2025-08-22; days=1,supplier disruption
+EX-000645,2025-08-22,LOC-F2|M10,M10,LOC-F2,stockout_episode,1.0,each,40000000.0,end=2025-08-22; days=1,demand spike (campaign or event week)
+EX-000472,2025-08-23,LOC-F1|M08,M08,LOC-F1,stockout_episode,59.0,kit,708000.0,end=2025-08-23; days=1,demand spike (campaign or event week)
+EX-000516,2025-08-23,LOC-F1|M10,M10,LOC-F1,stockout_episode,1.0,each,40000000.0,end=2025-08-23; days=1,late delivery
+EX-000473,2025-08-25,LOC-F1|M08,M08,LOC-F1,stockout_episode,53.0,kit,636000.0,end=2025-08-25; days=1,demand spike (campaign or event week)
+EX-000360,2025-08-26,LOC-DB|M13,M13,LOC-DB,stockout_episode,0.306,tonne,18360.0,end=2025-08-26; days=1,supplier disruption
+EX-000495,2025-08-26,LOC-F1|M09,M09,LOC-F1,stockout_episode,117.048,each,4096680.0,end=2025-08-27; days=2,demand spike (campaign or event week)
+EX-000277,2025-08-28,LOC-DB|M13,M13,LOC-DB,emergency_purchase,25.0,tonne,2008126.0,PO-000507,open backorder for critical item
+EX-000496,2025-08-30,LOC-F1|M09,M09,LOC-F1,stockout_episode,173.0,each,6055000.0,end=2025-08-30; days=1,late delivery
+EX-000361,2025-08-31,LOC-DB|M13,M13,LOC-DB,stockout_episode,24.891,tonne,1493460.0,end=2025-08-31; days=1,supplier disruption
+EX-000087,2025-09-01,LOC-F1|M09,M09,LOC-F1,emergency_purchase,310.0,each,14109228.0,PO-000175,open backorder for critical item
+EX-000621,2025-09-01,LOC-F2|M09,M09,LOC-F2,stockout_episode,11.832,each,414120.0,end=2025-09-01; days=1,reorder point too low
+EX-000102,2025-09-03,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,54386142.0,PO-000200,open backorder for critical item
+EX-000497,2025-09-05,LOC-F1|M09,M09,LOC-F1,stockout_episode,141.0,each,4935000.0,end=2025-09-05; days=1,late delivery
+EX-000622,2025-09-05,LOC-F2|M09,M09,LOC-F2,stockout_episode,56.0,each,1960000.0,end=2025-09-05; days=1,late delivery
+EX-000207,2025-09-07,LOC-F2|M09,M09,LOC-F2,emergency_purchase,120.0,each,5641496.0,PO-000392,open backorder for critical item
+EX-000498,2025-09-07,LOC-F1|M09,M09,LOC-F1,stockout_episode,50.734,each,1775690.0,end=2025-09-07; days=1,late delivery
+EX-000623,2025-09-08,LOC-F2|M09,M09,LOC-F2,stockout_episode,48.0,each,1680000.0,end=2025-09-08; days=1,late delivery
+EX-000172,2025-09-24,LOC-F2|M07,M07,LOC-F2,damage,-0.338,each,15210.0,,synthetic random event
+EX-000410,2025-09-26,LOC-F1|M01,M01,LOC-F1,stockout_episode,12.417,drum (200 L),2980080.0,end=2025-10-05; days=10,late delivery
+EX-000646,2025-09-26,LOC-F2|M10,M10,LOC-F2,stockout_episode,0.945,each,37800000.0,end=2025-09-26; days=1,reorder point too low
+EX-000008,2025-09-28,LOC-F1|M01,M01,LOC-F1,emergency_purchase,6.0,drum (200 L),1903559.0,PO-000015,open backorder for critical item
+EX-000221,2025-09-28,LOC-F2|M10,M10,LOC-F2,emergency_purchase,1.0,each,54953170.0,PO-000416,open backorder for critical item
+EX-000020,2025-09-30,LOC-F1|M02,M02,LOC-F1,cycle_count_variance,0.013,drum (200 L),3900.0,,synthetic random event
+EX-000030,2025-09-30,LOC-F1|M03,M03,LOC-F1,cycle_count_variance,-0.011,drum (200 L),3080.0,,synthetic random event
+EX-000042,2025-09-30,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-44.505,litre,12906.0,,synthetic random event
+EX-000050,2025-09-30,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,-24.779,litre,22301.0,,synthetic random event
+EX-000062,2025-09-30,LOC-F1|M07,M07,LOC-F1,cycle_count_variance,-1.254,each,56430.0,,synthetic random event
+EX-000076,2025-09-30,LOC-F1|M08,M08,LOC-F1,cycle_count_variance,-1.005,kit,12060.0,,synthetic random event
+EX-000088,2025-09-30,LOC-F1|M09,M09,LOC-F1,cycle_count_variance,-3.441,each,120435.0,,synthetic random event
+EX-000103,2025-09-30,LOC-F1|M10,M10,LOC-F1,cycle_count_variance,0.001,each,40000.0,,synthetic random event
+EX-000119,2025-09-30,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,0.045,drum (200 L),10800.0,,synthetic random event
+EX-000145,2025-09-30,LOC-F2|M03,M03,LOC-F2,cycle_count_variance,0.018,drum (200 L),5040.0,,synthetic random event
+EX-000152,2025-09-30,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,197.685,litre,57329.0,,synthetic random event
+EX-000160,2025-09-30,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,0.308,litre,277.0,,synthetic random event
+EX-000173,2025-09-30,LOC-F2|M07,M07,LOC-F2,cycle_count_variance,-0.14,each,6300.0,,synthetic random event
+EX-000189,2025-09-30,LOC-F2|M08,M08,LOC-F2,cycle_count_variance,-0.526,kit,6312.0,,synthetic random event
+EX-000208,2025-09-30,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,0.759,each,26565.0,,synthetic random event
+EX-000229,2025-09-30,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,-805.073,litre,233471.0,,synthetic random event
+EX-000236,2025-09-30,LOC-DB|M10,M10,LOC-DB,cycle_count_variance,-0.003,each,120000.0,,synthetic random event
+EX-000249,2025-09-30,LOC-DB|M11,M11,LOC-DB,cycle_count_variance,0.014,tonne,5880.0,,synthetic random event
+EX-000267,2025-09-30,LOC-DB|M12,M12,LOC-DB,cycle_count_variance,0.349,tonne,146580.0,,synthetic random event
+EX-000278,2025-09-30,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,-0.739,tonne,44340.0,,synthetic random event
+EX-000288,2025-09-30,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,-0.022,tonne,1914.0,,synthetic random event
+EX-000302,2025-09-30,LOC-DB|M15,M15,LOC-DB,cycle_count_variance,-0.022,each,176000.0,,synthetic random event
+EX-000314,2025-09-30,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,0.013,set,325000.0,,synthetic random event
+EX-000324,2025-09-30,LOC-DB|M17,M17,LOC-DB,cycle_count_variance,-0.006,set,90000.0,,synthetic random event
+EX-000538,2025-09-30,LOC-F2|M02,M02,LOC-F2,stockout_episode,19.17,drum (200 L),5751000.0,end=2025-10-11; days=12,late delivery
+EX-000338,2025-10-01,LOC-DB|M11,M11,LOC-DB,stockout_episode,45.56,tonne,19135200.0,end=2025-10-01; days=1,reorder point too low
+EX-000368,2025-10-01,LOC-DB|M14,M14,LOC-DB,stockout_episode,27.588,tonne,2400156.0,end=2025-10-03; days=3,late delivery
+EX-000134,2025-10-02,LOC-F2|M02,M02,LOC-F2,emergency_purchase,8.0,drum (200 L),3169527.0,PO-000248,open backorder for critical item
+EX-000250,2025-10-03,LOC-DB|M11,M11,LOC-DB,emergency_purchase,50.0,tonne,29219512.0,PO-000467,open backorder for critical item
+EX-000415,2025-10-03,LOC-F1|M02,M02,LOC-F1,stockout_episode,7.427,drum (200 L),2228100.0,end=2025-10-05; days=3,late delivery
+EX-000564,2025-10-04,LOC-F2|M07,M07,LOC-F2,stockout_episode,71.203,each,3204135.0,end=2025-10-06; days=3,late delivery
+EX-000209,2025-10-08,LOC-F2|M09,M09,LOC-F2,obsolescence_write_off,-26.041,each,911435.0,,synthetic random event
+EX-000565,2025-10-08,LOC-F2|M07,M07,LOC-F2,stockout_episode,17.0,each,765000.0,end=2025-10-08; days=1,late delivery
+EX-000174,2025-10-10,LOC-F2|M07,M07,LOC-F2,emergency_purchase,110.0,each,6591964.0,PO-000333,open backorder for critical item
+EX-000566,2025-10-10,LOC-F2|M07,M07,LOC-F2,stockout_episode,18.0,each,810000.0,end=2025-10-10; days=1,late delivery
+EX-000339,2025-10-11,LOC-DB|M11,M11,LOC-DB,stockout_episode,165.686,tonne,69588120.0,end=2025-10-11; days=1,late delivery
+EX-000567,2025-10-12,LOC-F2|M07,M07,LOC-F2,stockout_episode,53.0,each,2385000.0,end=2025-10-12; days=1,late delivery
+EX-000424,2025-10-18,LOC-F1|M06,M06,LOC-F1,stockout_episode,1192.934,litre,1073641.0,end=2025-10-22; days=5,late delivery
+EX-000438,2025-10-25,LOC-F1|M07,M07,LOC-F1,stockout_episode,53.534,each,2409030.0,end=2025-10-26; days=2,late delivery
+EX-000439,2025-10-28,LOC-F1|M07,M07,LOC-F1,stockout_episode,110.0,each,4950000.0,end=2025-10-29; days=2,late delivery
+EX-000340,2025-10-31,LOC-DB|M11,M11,LOC-DB,stockout_episode,20.496,tonne,8608320.0,end=2025-10-31; days=1,demand spike (campaign or event week)
+EX-000421,2025-11-01,LOC-F1|M03,M03,LOC-F1,stockout_episode,4.022,drum (200 L),1126160.0,end=2025-11-10; days=10,late delivery
+EX-000624,2025-11-01,LOC-F2|M09,M09,LOC-F2,stockout_episode,245.364,each,8587740.0,end=2025-11-01; days=1,demand spike (campaign or event week)
+EX-000251,2025-11-02,LOC-DB|M11,M11,LOC-DB,emergency_purchase,35.0,tonne,19655161.0,PO-000469,open backorder for critical item
+EX-000625,2025-11-04,LOC-F2|M09,M09,LOC-F2,stockout_episode,83.0,each,2905000.0,end=2025-11-04; days=1,late delivery
+EX-000031,2025-11-07,LOC-F1|M03,M03,LOC-F1,emergency_purchase,5.0,drum (200 L),1885941.0,PO-000058,open backorder for critical item
+EX-000237,2025-11-10,LOC-DB|M10,M10,LOC-DB,damage,-0.011,each,440000.0,,synthetic random event
+EX-000585,2025-11-13,LOC-F2|M08,M08,LOC-F2,stockout_episode,53.429,kit,641148.0,end=2025-11-13; days=1,reorder point too low
+EX-000474,2025-11-14,LOC-F1|M08,M08,LOC-F1,stockout_episode,80.447,kit,965364.0,end=2025-11-14; days=1,reorder point too low
+EX-000135,2025-11-18,LOC-F2|M02,M02,LOC-F2,damage,-0.69,drum (200 L),207000.0,,synthetic random event
+EX-000626,2025-11-19,LOC-F2|M09,M09,LOC-F2,stockout_episode,46.855,each,1639925.0,end=2025-11-19; days=1,reorder point too low
+EX-000077,2025-11-20,LOC-F1|M08,M08,LOC-F1,emergency_purchase,230.0,kit,3664942.0,PO-000151,open backorder for critical item
+EX-000341,2025-11-20,LOC-DB|M11,M11,LOC-DB,stockout_episode,79.928,tonne,33569760.0,end=2025-11-20; days=1,late delivery
+EX-000475,2025-11-20,LOC-F1|M08,M08,LOC-F1,stockout_episode,90.0,kit,1080000.0,end=2025-11-20; days=1,late delivery
+EX-000476,2025-11-22,LOC-F1|M08,M08,LOC-F1,stockout_episode,154.0,kit,1848000.0,end=2025-11-22; days=1,late delivery
+EX-000354,2025-11-23,LOC-DB|M12,M12,LOC-DB,stockout_episode,22.03,tonne,9252600.0,end=2025-11-23; days=1,late delivery
+EX-000627,2025-11-23,LOC-F2|M09,M09,LOC-F2,stockout_episode,187.0,each,6545000.0,end=2025-11-24; days=2,reorder point too low
+EX-000210,2025-11-25,LOC-F2|M09,M09,LOC-F2,emergency_purchase,235.0,each,11325444.0,PO-000397,open backorder for critical item
+EX-000268,2025-11-25,LOC-DB|M12,M12,LOC-DB,emergency_purchase,20.0,tonne,11717423.0,PO-000491,open backorder for critical item
+EX-000190,2025-11-28,LOC-F2|M08,M08,LOC-F2,obsolescence_write_off,-18.739,kit,224868.0,,synthetic random event
+EX-000369,2025-12-02,LOC-DB|M14,M14,LOC-DB,stockout_episode,60.587,tonne,5271069.0,end=2025-12-12; days=11,demand spike (campaign or event week)
+EX-000387,2025-12-02,LOC-DB|M15,M15,LOC-DB,stockout_episode,0.426,each,3408000.0,end=2025-12-02; days=1,demand spike (campaign or event week)
+EX-000586,2025-12-03,LOC-F2|M08,M08,LOC-F2,stockout_episode,55.139,kit,661668.0,end=2025-12-03; days=1,demand spike (campaign or event week)
+EX-000303,2025-12-04,LOC-DB|M15,M15,LOC-DB,emergency_purchase,2.0,each,22144702.0,PO-000551,open backorder for critical item
+EX-000355,2025-12-04,LOC-DB|M12,M12,LOC-DB,stockout_episode,28.792,tonne,12092640.0,end=2025-12-04; days=1,partial delivery
+EX-000388,2025-12-04,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-12-04; days=1,demand spike (campaign or event week)
+EX-000587,2025-12-05,LOC-F2|M08,M08,LOC-F2,stockout_episode,59.0,kit,708000.0,end=2025-12-05; days=1,late delivery
+EX-000628,2025-12-05,LOC-F2|M09,M09,LOC-F2,stockout_episode,221.698,each,7759430.0,end=2025-12-06; days=2,demand spike (campaign or event week)
+EX-000568,2025-12-06,LOC-F2|M07,M07,LOC-F2,stockout_episode,86.442,each,3889890.0,end=2025-12-08; days=3,demand spike (campaign or event week)
+EX-000289,2025-12-08,LOC-DB|M14,M14,LOC-DB,emergency_purchase,45.0,tonne,5103845.0,PO-000529,open backorder for critical item
+EX-000362,2025-12-08,LOC-DB|M13,M13,LOC-DB,stockout_episode,7.184,tonne,431040.0,end=2025-12-08; days=1,demand spike (campaign or event week)
+EX-000529,2025-12-08,LOC-F2|M01,M01,LOC-F2,stockout_episode,6.357,drum (200 L),1525680.0,end=2025-12-16; days=9,demand spike (campaign or event week)
+EX-000120,2025-12-10,LOC-F2|M01,M01,LOC-F2,emergency_purchase,5.0,drum (200 L),1667470.0,PO-000227,open backorder for critical item
+EX-000389,2025-12-10,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-12-10; days=1,late delivery
+EX-000211,2025-12-11,LOC-F2|M09,M09,LOC-F2,emergency_purchase,230.0,each,11142421.0,PO-000398,open backorder for critical item
+EX-000569,2025-12-11,LOC-F2|M07,M07,LOC-F2,stockout_episode,32.0,each,1440000.0,end=2025-12-11; days=1,late delivery
+EX-000175,2025-12-12,LOC-F2|M07,M07,LOC-F2,emergency_purchase,120.0,each,7343297.0,PO-000336,open backorder for critical item
+EX-000629,2025-12-12,LOC-F2|M09,M09,LOC-F2,stockout_episode,66.0,each,2310000.0,end=2025-12-12; days=1,late delivery
+EX-000630,2025-12-14,LOC-F2|M09,M09,LOC-F2,stockout_episode,137.0,each,4795000.0,end=2025-12-14; days=1,late delivery
+EX-000440,2025-12-15,LOC-F1|M07,M07,LOC-F1,stockout_episode,8.474,each,381330.0,end=2025-12-15; days=1,reorder point too low
+EX-000570,2025-12-15,LOC-F2|M07,M07,LOC-F2,stockout_episode,35.0,each,1575000.0,end=2025-12-16; days=2,late delivery
+EX-000631,2025-12-16,LOC-F2|M09,M09,LOC-F2,stockout_episode,124.0,each,4340000.0,end=2025-12-17; days=2,late delivery
+EX-000390,2025-12-17,LOC-DB|M15,M15,LOC-DB,stockout_episode,0.456,each,3648000.0,end=2025-12-17; days=1,late delivery
+EX-000441,2025-12-18,LOC-F1|M07,M07,LOC-F1,stockout_episode,115.0,each,5175000.0,end=2025-12-20; days=3,reorder point too low
+EX-000530,2025-12-18,LOC-F2|M01,M01,LOC-F2,stockout_episode,2.068,drum (200 L),496320.0,end=2025-12-20; days=3,late delivery
+EX-000304,2025-12-19,LOC-DB|M15,M15,LOC-DB,emergency_purchase,1.0,each,11072944.0,PO-000552,open backorder for critical item
+EX-000632,2025-12-19,LOC-F2|M09,M09,LOC-F2,stockout_episode,98.0,each,3430000.0,end=2025-12-19; days=1,late delivery
+EX-000063,2025-12-21,LOC-F1|M07,M07,LOC-F1,emergency_purchase,140.0,each,8661603.0,PO-000123,open backorder for critical item
+EX-000442,2025-12-22,LOC-F1|M07,M07,LOC-F1,stockout_episode,49.0,each,2205000.0,end=2025-12-22; days=1,reorder point too low
+EX-000391,2025-12-23,LOC-DB|M15,M15,LOC-DB,stockout_episode,2.0,each,16000000.0,end=2025-12-24; days=2,late delivery
+EX-000443,2025-12-24,LOC-F1|M07,M07,LOC-F1,stockout_episode,66.0,each,2970000.0,end=2025-12-25; days=2,late delivery
+EX-000499,2025-12-24,LOC-F1|M09,M09,LOC-F1,stockout_episode,166.955,each,5843425.0,end=2025-12-25; days=2,reorder point too low
+EX-000444,2025-12-27,LOC-F1|M07,M07,LOC-F1,stockout_episode,48.0,each,2160000.0,end=2025-12-28; days=2,late delivery
+EX-000588,2025-12-29,LOC-F2|M08,M08,LOC-F2,stockout_episode,23.897,kit,286764.0,end=2025-12-29; days=1,demand spike (campaign or event week)
+EX-000089,2025-12-30,LOC-F1|M09,M09,LOC-F1,emergency_purchase,225.0,each,10958283.0,PO-000179,open backorder for critical item
+EX-000392,2025-12-30,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2025-12-30; days=1,late delivery
+EX-000009,2025-12-31,LOC-F1|M01,M01,LOC-F1,cycle_count_variance,-0.007,drum (200 L),1680.0,,synthetic random event
+EX-000021,2025-12-31,LOC-F1|M02,M02,LOC-F1,cycle_count_variance,-0.259,drum (200 L),77700.0,,synthetic random event
+EX-000032,2025-12-31,LOC-F1|M03,M03,LOC-F1,cycle_count_variance,-0.019,drum (200 L),5320.0,,synthetic random event
+EX-000043,2025-12-31,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-575.45,litre,166880.0,,synthetic random event
+EX-000051,2025-12-31,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,-25.843,litre,23259.0,,synthetic random event
+EX-000078,2025-12-31,LOC-F1|M08,M08,LOC-F1,cycle_count_variance,3.952,kit,47424.0,,synthetic random event
+EX-000104,2025-12-31,LOC-F1|M10,M10,LOC-F1,cycle_count_variance,-0.006,each,240000.0,,synthetic random event
+EX-000121,2025-12-31,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,0.044,drum (200 L),10560.0,,synthetic random event
+EX-000136,2025-12-31,LOC-F2|M02,M02,LOC-F2,cycle_count_variance,-0.025,drum (200 L),7500.0,,synthetic random event
+EX-000146,2025-12-31,LOC-F2|M03,M03,LOC-F2,cycle_count_variance,0.003,drum (200 L),840.0,,synthetic random event
+EX-000153,2025-12-31,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,273.605,litre,79345.0,,synthetic random event
+EX-000161,2025-12-31,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,-18.528,litre,16675.0,,synthetic random event
+EX-000176,2025-12-31,LOC-F2|M07,M07,LOC-F2,cycle_count_variance,-0.431,each,19395.0,,synthetic random event
+EX-000212,2025-12-31,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,2.75,each,96250.0,,synthetic random event
+EX-000222,2025-12-31,LOC-F2|M10,M10,LOC-F2,cycle_count_variance,0.007,each,280000.0,,synthetic random event
+EX-000230,2025-12-31,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,-306.918,litre,89006.0,,synthetic random event
+EX-000238,2025-12-31,LOC-DB|M10,M10,LOC-DB,cycle_count_variance,0.007,each,280000.0,,synthetic random event
+EX-000252,2025-12-31,LOC-DB|M11,M11,LOC-DB,cycle_count_variance,0.006,tonne,2520.0,,synthetic random event
+EX-000269,2025-12-31,LOC-DB|M12,M12,LOC-DB,cycle_count_variance,0.267,tonne,112140.0,,synthetic random event
+EX-000279,2025-12-31,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,0.062,tonne,3720.0,,synthetic random event
+EX-000290,2025-12-31,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,-0.731,tonne,63597.0,,synthetic random event
+EX-000315,2025-12-31,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,0.007,set,175000.0,,synthetic random event
+EX-000325,2025-12-31,LOC-DB|M17,M17,LOC-DB,cycle_count_variance,0.007,set,105000.0,,synthetic random event
+EX-000445,2025-12-31,LOC-F1|M07,M07,LOC-F1,stockout_episode,197.0,each,8865000.0,end=2026-01-02; days=3,late delivery
+EX-000589,2025-12-31,LOC-F2|M08,M08,LOC-F2,stockout_episode,687.0,kit,8244000.0,end=2026-01-04; days=5,demand spike (campaign or event week)
+EX-000393,2026-01-01,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2026-01-01; days=1,late delivery
+EX-000342,2026-01-02,LOC-DB|M11,M11,LOC-DB,stockout_episode,114.932,tonne,48271440.0,end=2026-01-02; days=1,late delivery
+EX-000500,2026-01-02,LOC-F1|M09,M09,LOC-F1,stockout_episode,49.0,each,1715000.0,end=2026-01-02; days=1,demand spike (campaign or event week)
+EX-000253,2026-01-04,LOC-DB|M11,M11,LOC-DB,emergency_purchase,95.0,tonne,55204872.0,PO-000471,open backorder for critical item
+EX-000501,2026-01-07,LOC-F1|M09,M09,LOC-F1,stockout_episode,42.168,each,1475880.0,end=2026-01-07; days=1,demand spike (campaign or event week)
+EX-000502,2026-01-10,LOC-F1|M09,M09,LOC-F1,stockout_episode,152.0,each,5320000.0,end=2026-01-10; days=1,demand spike (campaign or event week)
+EX-000543,2026-01-10,LOC-F2|M03,M03,LOC-F2,stockout_episode,0.403,drum (200 L),112840.0,end=2026-01-11; days=2,late delivery
+EX-000503,2026-01-12,LOC-F1|M09,M09,LOC-F1,stockout_episode,87.0,each,3045000.0,end=2026-01-12; days=1,demand spike (campaign or event week)
+EX-000590,2026-01-14,LOC-F2|M08,M08,LOC-F2,stockout_episode,41.628,kit,499536.0,end=2026-01-14; days=1,demand spike (campaign or event week)
+EX-000591,2026-01-16,LOC-F2|M08,M08,LOC-F2,stockout_episode,124.0,kit,1488000.0,end=2026-01-16; days=1,demand spike (campaign or event week)
+EX-000090,2026-01-19,LOC-F1|M09,M09,LOC-F1,obsolescence_write_off,-21.148,each,740180.0,,synthetic random event
+EX-000592,2026-01-19,LOC-F2|M08,M08,LOC-F2,stockout_episode,248.0,kit,2976000.0,end=2026-01-22; days=4,reorder point too low
+EX-000191,2026-01-20,LOC-F2|M08,M08,LOC-F2,emergency_purchase,280.0,kit,4590597.0,PO-000366,open backorder for critical item
+EX-000343,2026-01-22,LOC-DB|M11,M11,LOC-DB,stockout_episode,13.996,tonne,5878320.0,end=2026-01-22; days=1,late delivery
+EX-000504,2026-01-23,LOC-F1|M09,M09,LOC-F1,stockout_episode,150.966,each,5283810.0,end=2026-01-23; days=1,partial delivery
+EX-000254,2026-01-24,LOC-DB|M11,M11,LOC-DB,emergency_purchase,35.0,tonne,20357106.0,PO-000472,open backorder for critical item
+EX-000411,2026-01-24,LOC-F1|M01,M01,LOC-F1,stockout_episode,1.826,drum (200 L),438240.0,end=2026-01-25; days=2,late delivery
+EX-000344,2026-01-25,LOC-DB|M11,M11,LOC-DB,stockout_episode,41.239,tonne,17320380.0,end=2026-01-25; days=1,late delivery
+EX-000477,2026-01-27,LOC-F1|M08,M08,LOC-F1,stockout_episode,115.161,kit,1381932.0,end=2026-01-28; days=2,demand spike (campaign or event week)
+EX-000593,2026-01-28,LOC-F2|M08,M08,LOC-F2,stockout_episode,49.0,kit,588000.0,end=2026-01-28; days=1,demand spike (campaign or event week)
+EX-000345,2026-02-04,LOC-DB|M11,M11,LOC-DB,stockout_episode,121.655,tonne,51095100.0,end=2026-02-04; days=1,late delivery
+EX-000255,2026-02-08,LOC-DB|M11,M11,LOC-DB,emergency_purchase,95.0,tonne,55794586.0,PO-000473,open backorder for critical item
+EX-000346,2026-02-11,LOC-DB|M11,M11,LOC-DB,stockout_episode,51.038,tonne,21435960.0,end=2026-02-11; days=1,late delivery
+EX-000594,2026-02-12,LOC-F2|M08,M08,LOC-F2,stockout_episode,24.84,kit,298080.0,end=2026-02-12; days=1,late delivery
+EX-000517,2026-02-14,LOC-F1|M10,M10,LOC-F1,stockout_episode,1.053,each,42120000.0,end=2026-02-15; days=2,reorder point too low
+EX-000595,2026-02-15,LOC-F2|M08,M08,LOC-F2,stockout_episode,228.0,kit,2736000.0,end=2026-02-17; days=3,late delivery
+EX-000105,2026-02-16,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,56960446.0,PO-000205,open backorder for critical item
+EX-000518,2026-02-17,LOC-F1|M10,M10,LOC-F1,stockout_episode,1.0,each,40000000.0,end=2026-02-17; days=1,reorder point too low
+EX-000347,2026-02-21,LOC-DB|M11,M11,LOC-DB,stockout_episode,150.563,tonne,63236460.0,end=2026-02-21; days=1,late delivery
+EX-000446,2026-02-24,LOC-F1|M07,M07,LOC-F1,stockout_episode,19.432,each,874440.0,end=2026-02-24; days=1,late delivery
+EX-000478,2026-02-27,LOC-F1|M08,M08,LOC-F1,stockout_episode,31.613,kit,379356.0,end=2026-02-27; days=1,reorder point too low
+EX-000447,2026-02-28,LOC-F1|M07,M07,LOC-F1,stockout_episode,87.0,each,3915000.0,end=2026-03-01; days=2,late delivery
+EX-000363,2026-03-01,LOC-DB|M13,M13,LOC-DB,stockout_episode,35.083,tonne,2104980.0,end=2026-03-01; days=1,late delivery
+EX-000370,2026-03-01,LOC-DB|M14,M14,LOC-DB,stockout_episode,19.888,tonne,1730256.0,end=2026-03-03; days=3,late delivery
+EX-000064,2026-03-02,LOC-F1|M07,M07,LOC-F1,emergency_purchase,130.0,each,8218625.0,PO-000126,open backorder for critical item
+EX-000106,2026-03-02,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,56286820.0,PO-000206,open backorder for critical item
+EX-000448,2026-03-04,LOC-F1|M07,M07,LOC-F1,stockout_episode,33.0,each,1485000.0,end=2026-03-04; days=1,late delivery
+EX-000531,2026-03-04,LOC-F2|M01,M01,LOC-F2,stockout_episode,5.569,drum (200 L),1336560.0,end=2026-03-11; days=8,reorder point too low
+EX-000412,2026-03-05,LOC-F1|M01,M01,LOC-F1,stockout_episode,12.794,drum (200 L),3070560.0,end=2026-03-15; days=11,late delivery
+EX-000519,2026-03-05,LOC-F1|M10,M10,LOC-F1,stockout_episode,1.0,each,40000000.0,end=2026-03-05; days=1,reorder point too low
+EX-000122,2026-03-06,LOC-F2|M01,M01,LOC-F2,emergency_purchase,5.0,drum (200 L),1691167.0,PO-000230,open backorder for critical item
+EX-000010,2026-03-07,LOC-F1|M01,M01,LOC-F1,emergency_purchase,6.0,drum (200 L),1976612.0,PO-000020,open backorder for critical item
+EX-000596,2026-03-07,LOC-F2|M08,M08,LOC-F2,stockout_episode,55.988,kit,671856.0,end=2026-03-08; days=2,reorder point too low
+EX-000597,2026-03-11,LOC-F2|M08,M08,LOC-F2,stockout_episode,26.0,kit,312000.0,end=2026-03-11; days=1,reorder point too low
+EX-000532,2026-03-13,LOC-F2|M01,M01,LOC-F2,stockout_episode,3.016,drum (200 L),723840.0,end=2026-03-17; days=5,late delivery
+EX-000505,2026-03-16,LOC-F1|M09,M09,LOC-F1,stockout_episode,168.676,each,5903660.0,end=2026-03-17; days=2,late delivery
+EX-000107,2026-03-17,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,56487029.0,PO-000207,open backorder for critical item
+EX-000520,2026-03-17,LOC-F1|M10,M10,LOC-F1,stockout_episode,0.832,each,33280000.0,end=2026-03-17; days=1,late delivery
+EX-000544,2026-03-28,LOC-F2|M03,M03,LOC-F2,stockout_episode,2.841,drum (200 L),795480.0,end=2026-04-08; days=12,late delivery
+EX-000011,2026-03-31,LOC-F1|M01,M01,LOC-F1,cycle_count_variance,0.021,drum (200 L),5040.0,,synthetic random event
+EX-000022,2026-03-31,LOC-F1|M02,M02,LOC-F1,cycle_count_variance,0.044,drum (200 L),13200.0,,synthetic random event
+EX-000033,2026-03-31,LOC-F1|M03,M03,LOC-F1,cycle_count_variance,-0.028,drum (200 L),7840.0,,synthetic random event
+EX-000044,2026-03-31,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-675.238,litre,195819.0,,synthetic random event
+EX-000052,2026-03-31,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,39.219,litre,35297.0,,synthetic random event
+EX-000065,2026-03-31,LOC-F1|M07,M07,LOC-F1,cycle_count_variance,-0.012,each,540.0,,synthetic random event
+EX-000079,2026-03-31,LOC-F1|M08,M08,LOC-F1,cycle_count_variance,-0.047,kit,564.0,,synthetic random event
+EX-000091,2026-03-31,LOC-F1|M09,M09,LOC-F1,cycle_count_variance,4.207,each,147245.0,,synthetic random event
+EX-000108,2026-03-31,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,54994497.0,PO-000208,open backorder for critical item
+EX-000123,2026-03-31,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,-0.121,drum (200 L),29040.0,,synthetic random event
+EX-000137,2026-03-31,LOC-F2|M02,M02,LOC-F2,cycle_count_variance,-0.001,drum (200 L),300.0,,synthetic random event
+EX-000154,2026-03-31,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,168.686,litre,48919.0,,synthetic random event
+EX-000162,2026-03-31,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,7.545,litre,6790.0,,synthetic random event
+EX-000177,2026-03-31,LOC-F2|M07,M07,LOC-F2,cycle_count_variance,-0.426,each,19170.0,,synthetic random event
+EX-000192,2026-03-31,LOC-F2|M08,M08,LOC-F2,cycle_count_variance,-0.855,kit,10260.0,,synthetic random event
+EX-000213,2026-03-31,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,-0.039,each,1365.0,,synthetic random event
+EX-000231,2026-03-31,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,111.097,litre,32218.0,,synthetic random event
+EX-000239,2026-03-31,LOC-DB|M10,M10,LOC-DB,cycle_count_variance,-0.003,each,120000.0,,synthetic random event
+EX-000256,2026-03-31,LOC-DB|M11,M11,LOC-DB,cycle_count_variance,-0.124,tonne,52080.0,,synthetic random event
+EX-000280,2026-03-31,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,-0.116,tonne,6960.0,,synthetic random event
+EX-000291,2026-03-31,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,-1.184,tonne,103008.0,,synthetic random event
+EX-000305,2026-03-31,LOC-DB|M15,M15,LOC-DB,cycle_count_variance,-0.011,each,88000.0,,synthetic random event
+EX-000316,2026-03-31,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,0.001,set,25000.0,,synthetic random event
+EX-000326,2026-03-31,LOC-DB|M17,M17,LOC-DB,cycle_count_variance,-0.001,set,15000.0,,synthetic random event
+EX-000356,2026-03-31,LOC-DB|M12,M12,LOC-DB,stockout_episode,25.811,tonne,10840620.0,end=2026-03-31; days=1,late delivery
+EX-000521,2026-03-31,LOC-F1|M10,M10,LOC-F1,stockout_episode,0.499,each,19960000.0,end=2026-03-31; days=1,late delivery
+EX-000405,2026-04-01,LOC-DB|M17,M17,LOC-DB,stockout_episode,0.589,set,8835000.0,end=2026-04-01; days=1,late delivery
+EX-000479,2026-04-01,LOC-F1|M08,M08,LOC-F1,stockout_episode,19.176,kit,230112.0,end=2026-04-01; days=1,late delivery
+EX-000270,2026-04-02,LOC-DB|M12,M12,LOC-DB,emergency_purchase,20.0,tonne,12171275.0,PO-000495,open backorder for critical item
+EX-000147,2026-04-03,LOC-F2|M03,M03,LOC-F2,emergency_purchase,5.0,drum (200 L),2012912.0,PO-000274,open backorder for critical item
+EX-000598,2026-04-10,LOC-F2|M08,M08,LOC-F2,stockout_episode,55.247,kit,662964.0,end=2026-04-10; days=1,late delivery
+EX-000394,2026-04-15,LOC-DB|M15,M15,LOC-DB,stockout_episode,0.685,each,5480000.0,end=2026-04-15; days=1,demand spike (campaign or event week)
+EX-000599,2026-04-15,LOC-F2|M08,M08,LOC-F2,stockout_episode,41.0,kit,492000.0,end=2026-04-15; days=1,late delivery
+EX-000193,2026-04-16,LOC-F2|M08,M08,LOC-F2,emergency_purchase,140.0,kit,2387493.0,PO-000370,open backorder for critical item
+EX-000306,2026-04-17,LOC-DB|M15,M15,LOC-DB,emergency_purchase,2.0,each,22619016.0,PO-000556,open backorder for critical item
+EX-000395,2026-04-17,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2026-04-17; days=1,demand spike (campaign or event week)
+EX-000348,2026-04-18,LOC-DB|M11,M11,LOC-DB,stockout_episode,2.949,tonne,1238580.0,end=2026-04-18; days=1,late delivery
+EX-000600,2026-04-18,LOC-F2|M08,M08,LOC-F2,stockout_episode,62.0,kit,744000.0,end=2026-04-19; days=2,late delivery
+EX-000633,2026-04-19,LOC-F2|M09,M09,LOC-F2,stockout_episode,133.978,each,4689230.0,end=2026-04-21; days=3,demand spike (campaign or event week)
+EX-000257,2026-04-20,LOC-DB|M11,M11,LOC-DB,emergency_purchase,25.0,tonne,14967910.0,PO-000476,open backorder for critical item
+EX-000396,2026-04-22,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2026-04-22; days=1,late delivery
+EX-000397,2026-04-24,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2026-04-24; days=1,late delivery
+EX-000214,2026-04-25,LOC-F2|M09,M09,LOC-F2,emergency_purchase,165.0,each,8283693.0,PO-000402,open backorder for critical item
+EX-000634,2026-04-26,LOC-F2|M09,M09,LOC-F2,stockout_episode,118.0,each,4130000.0,end=2026-04-26; days=1,late delivery
+EX-000571,2026-04-27,LOC-F2|M07,M07,LOC-F2,stockout_episode,55.266,each,2486970.0,end=2026-04-29; days=3,late delivery
+EX-000635,2026-04-28,LOC-F2|M09,M09,LOC-F2,stockout_episode,250.0,each,8750000.0,end=2026-04-28; days=1,late delivery
+EX-000398,2026-04-29,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2026-04-29; days=1,late delivery
+EX-000480,2026-04-29,LOC-F1|M08,M08,LOC-F1,stockout_episode,160.423,kit,1925076.0,end=2026-04-29; days=1,demand spike (campaign or event week)
+EX-000307,2026-05-01,LOC-DB|M15,M15,LOC-DB,emergency_purchase,4.0,each,44181363.0,PO-000557,open backorder for critical item
+EX-000399,2026-05-02,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2026-05-02; days=1,late delivery
+EX-000178,2026-05-03,LOC-F2|M07,M07,LOC-F2,emergency_purchase,80.0,each,5077030.0,PO-000341,open backorder for critical item
+EX-000258,2026-05-04,LOC-DB|M11,M11,LOC-DB,emergency_purchase,25.0,tonne,14848486.0,PO-000477,open backorder for critical item
+EX-000572,2026-05-04,LOC-F2|M07,M07,LOC-F2,stockout_episode,16.0,each,720000.0,end=2026-05-04; days=1,late delivery
+EX-000400,2026-05-06,LOC-DB|M15,M15,LOC-DB,stockout_episode,1.0,each,8000000.0,end=2026-05-06; days=1,late delivery
+EX-000402,2026-05-06,LOC-DB|M16,M16,LOC-DB,stockout_episode,0.983,set,24575000.0,end=2026-05-06; days=1,late delivery
+EX-000449,2026-05-06,LOC-F1|M07,M07,LOC-F1,stockout_episode,0.614,each,27630.0,end=2026-05-06; days=1,late delivery
+EX-000349,2026-05-07,LOC-DB|M11,M11,LOC-DB,stockout_episode,44.539,tonne,18706380.0,end=2026-05-07; days=1,late delivery
+EX-000317,2026-05-08,LOC-DB|M16,M16,LOC-DB,emergency_purchase,1.0,set,34837364.0,PO-000569,open backorder for critical item
+EX-000573,2026-05-08,LOC-F2|M07,M07,LOC-F2,stockout_episode,42.0,each,1890000.0,end=2026-05-08; days=1,late delivery
+EX-000450,2026-05-09,LOC-F1|M07,M07,LOC-F1,stockout_episode,44.0,each,1980000.0,end=2026-05-09; days=1,late delivery
+EX-000416,2026-05-10,LOC-F1|M02,M02,LOC-F1,stockout_episode,5.21,drum (200 L),1563000.0,end=2026-05-11; days=2,late delivery
+EX-000371,2026-05-11,LOC-DB|M14,M14,LOC-DB,stockout_episode,15.214,tonne,1323618.0,end=2026-05-14; days=4,demand spike (campaign or event week)
+EX-000506,2026-05-12,LOC-F1|M09,M09,LOC-F1,stockout_episode,114.866,each,4020310.0,end=2026-05-12; days=1,late delivery
+EX-000574,2026-05-12,LOC-F2|M07,M07,LOC-F2,stockout_episode,25.286,each,1137870.0,end=2026-05-13; days=2,late delivery
+EX-000636,2026-05-13,LOC-F2|M09,M09,LOC-F2,stockout_episode,104.385,each,3653475.0,end=2026-05-14; days=2,demand spike (campaign or event week)
+EX-000522,2026-05-15,LOC-F1|M10,M10,LOC-F1,stockout_episode,0.299,each,11960000.0,end=2026-05-15; days=1,late delivery
+EX-000109,2026-05-17,LOC-F1|M10,M10,LOC-F1,emergency_purchase,1.0,each,56019051.0,PO-000210,open backorder for critical item
+EX-000406,2026-05-17,LOC-DB|M17,M17,LOC-DB,stockout_episode,0.353,set,5295000.0,end=2026-05-17; days=1,late delivery
+EX-000539,2026-05-17,LOC-F2|M02,M02,LOC-F2,stockout_episode,14.929,drum (200 L),4478700.0,end=2026-05-25; days=9,late delivery
+EX-000637,2026-05-17,LOC-F2|M09,M09,LOC-F2,stockout_episode,24.0,each,840000.0,end=2026-05-17; days=1,demand spike (campaign or event week)
+EX-000092,2026-05-18,LOC-F1|M09,M09,LOC-F1,emergency_purchase,190.0,each,9484287.0,PO-000184,open backorder for critical item
+EX-000403,2026-05-18,LOC-DB|M16,M16,LOC-DB,stockout_episode,1.0,set,25000000.0,end=2026-05-18; days=1,late delivery
+EX-000138,2026-05-19,LOC-F2|M02,M02,LOC-F2,emergency_purchase,8.0,drum (200 L),3378231.0,PO-000255,open backorder for critical item
+EX-000215,2026-05-19,LOC-F2|M09,M09,LOC-F2,emergency_purchase,220.0,each,10947134.0,PO-000404,open backorder for critical item
+EX-000327,2026-05-19,LOC-DB|M17,M17,LOC-DB,emergency_purchase,1.0,set,21498306.0,PO-000583,open backorder for critical item
+EX-000330,2026-05-19,LOC-DB|M10,M10,LOC-DB,stockout_episode,0.321,each,12840000.0,end=2026-05-19; days=1,demand spike (campaign or event week)
+EX-000638,2026-05-19,LOC-F2|M09,M09,LOC-F2,stockout_episode,81.0,each,2835000.0,end=2026-05-19; days=1,demand spike (campaign or event week)
+EX-000240,2026-05-21,LOC-DB|M10,M10,LOC-DB,emergency_purchase,1.0,each,55830868.0,PO-000452,open backorder for critical item
+EX-000318,2026-05-22,LOC-DB|M16,M16,LOC-DB,emergency_purchase,2.0,set,71989473.0,PO-000570,open backorder for critical item
+EX-000425,2026-05-22,LOC-F1|M06,M06,LOC-F1,stockout_episode,996.483,litre,896835.0,end=2026-05-24; days=3,late delivery
+EX-000422,2026-05-23,LOC-F1|M03,M03,LOC-F1,stockout_episode,0.349,drum (200 L),97720.0,end=2026-05-23; days=1,demand spike (campaign or event week)
+EX-000413,2026-05-24,LOC-F1|M01,M01,LOC-F1,stockout_episode,9.76,drum (200 L),2342400.0,end=2026-06-01; days=9,late delivery
+EX-000639,2026-05-24,LOC-F2|M09,M09,LOC-F2,stockout_episode,160.0,each,5600000.0,end=2026-05-24; days=1,late delivery
+EX-000012,2026-05-26,LOC-F1|M01,M01,LOC-F1,emergency_purchase,5.0,drum (200 L),1632019.0,PO-000023,open backorder for critical item
+EX-000451,2026-05-26,LOC-F1|M07,M07,LOC-F1,stockout_episode,8.23,each,370350.0,end=2026-05-26; days=1,demand spike (campaign or event week)
+EX-000640,2026-05-26,LOC-F2|M09,M09,LOC-F2,stockout_episode,86.0,each,3010000.0,end=2026-05-26; days=1,late delivery
+EX-000194,2026-05-28,LOC-F2|M08,M08,LOC-F2,damage,-2.321,kit,27852.0,,synthetic random event
+EX-000641,2026-05-28,LOC-F2|M09,M09,LOC-F2,stockout_episode,231.0,each,8085000.0,end=2026-05-30; days=3,late delivery
+EX-000533,2026-05-29,LOC-F2|M01,M01,LOC-F2,stockout_episode,0.057,drum (200 L),13680.0,end=2026-05-29; days=1,late delivery
+EX-000647,2026-05-31,LOC-F2|M10,M10,LOC-F2,stockout_episode,0.56,each,22400000.0,end=2026-05-31; days=1,demand spike (campaign or event week)
+EX-000066,2026-06-01,LOC-F1|M07,M07,LOC-F1,emergency_purchase,80.0,each,5335420.0,PO-000130,open backorder for critical item
+EX-000452,2026-06-01,LOC-F1|M07,M07,LOC-F1,stockout_episode,21.0,each,945000.0,end=2026-06-01; days=1,demand spike (campaign or event week)
+EX-000223,2026-06-02,LOC-F2|M10,M10,LOC-F2,emergency_purchase,2.0,each,109605065.0,PO-000422,open backorder for critical item
+EX-000648,2026-06-02,LOC-F2|M10,M10,LOC-F2,stockout_episode,1.0,each,40000000.0,end=2026-06-02; days=1,demand spike (campaign or event week)
+EX-000453,2026-06-04,LOC-F1|M07,M07,LOC-F1,stockout_episode,31.0,each,1395000.0,end=2026-06-04; days=1,demand spike (campaign or event week)
+EX-000454,2026-06-06,LOC-F1|M07,M07,LOC-F1,stockout_episode,174.0,each,7830000.0,end=2026-06-07; days=2,demand spike (campaign or event week)
+EX-000455,2026-06-10,LOC-F1|M07,M07,LOC-F1,stockout_episode,47.0,each,2115000.0,end=2026-06-10; days=1,late delivery
+EX-000456,2026-06-12,LOC-F1|M07,M07,LOC-F1,stockout_episode,30.0,each,1350000.0,end=2026-06-12; days=1,late delivery
+EX-000417,2026-06-14,LOC-F1|M02,M02,LOC-F1,stockout_episode,24.892,drum (200 L),7467600.0,end=2026-06-24; days=11,late delivery
+EX-000023,2026-06-16,LOC-F1|M02,M02,LOC-F1,emergency_purchase,11.0,drum (200 L),4618308.0,PO-000044,open backorder for critical item
+EX-000642,2026-06-17,LOC-F2|M09,M09,LOC-F2,stockout_episode,113.47,each,3971450.0,end=2026-06-18; days=2,demand spike (campaign or event week)
+EX-000481,2026-06-26,LOC-F1|M08,M08,LOC-F1,stockout_episode,16.296,kit,195552.0,end=2026-06-26; days=1,demand spike (campaign or event week)
+EX-000507,2026-06-28,LOC-F1|M09,M09,LOC-F1,stockout_episode,149.406,each,5229210.0,end=2026-06-28; days=1,late delivery
+EX-000545,2026-06-29,LOC-F2|M03,M03,LOC-F2,stockout_episode,0.401,drum (200 L),112280.0,end=2026-06-30; days=2,late delivery
+EX-000013,2026-06-30,LOC-F1|M01,M01,LOC-F1,cycle_count_variance,-0.54,drum (200 L),129600.0,,synthetic random event
+EX-000024,2026-06-30,LOC-F1|M02,M02,LOC-F1,cycle_count_variance,-0.035,drum (200 L),10500.0,,synthetic random event
+EX-000045,2026-06-30,LOC-F1|M04,M04,LOC-F1,cycle_count_variance,-578.907,litre,167883.0,,synthetic random event
+EX-000053,2026-06-30,LOC-F1|M06,M06,LOC-F1,cycle_count_variance,-17.507,litre,15756.0,,synthetic random event
+EX-000067,2026-06-30,LOC-F1|M07,M07,LOC-F1,cycle_count_variance,-2.396,each,107820.0,,synthetic random event
+EX-000080,2026-06-30,LOC-F1|M08,M08,LOC-F1,cycle_count_variance,3.588,kit,43056.0,,synthetic random event
+EX-000110,2026-06-30,LOC-F1|M10,M10,LOC-F1,cycle_count_variance,0.01,each,400000.0,,synthetic random event
+EX-000124,2026-06-30,LOC-F2|M01,M01,LOC-F2,cycle_count_variance,-0.041,drum (200 L),9840.0,,synthetic random event
+EX-000139,2026-06-30,LOC-F2|M02,M02,LOC-F2,cycle_count_variance,-0.011,drum (200 L),3300.0,,synthetic random event
+EX-000155,2026-06-30,LOC-F2|M04,M04,LOC-F2,cycle_count_variance,66.604,litre,19315.0,,synthetic random event
+EX-000163,2026-06-30,LOC-F2|M06,M06,LOC-F2,cycle_count_variance,11.908,litre,10717.0,,synthetic random event
+EX-000179,2026-06-30,LOC-F2|M07,M07,LOC-F2,cycle_count_variance,-0.706,each,31770.0,,synthetic random event
+EX-000195,2026-06-30,LOC-F2|M08,M08,LOC-F2,cycle_count_variance,3.447,kit,41364.0,,synthetic random event
+EX-000216,2026-06-30,LOC-F2|M09,M09,LOC-F2,cycle_count_variance,0.433,each,15155.0,,synthetic random event
+EX-000224,2026-06-30,LOC-F2|M10,M10,LOC-F2,cycle_count_variance,-0.007,each,280000.0,,synthetic random event
+EX-000232,2026-06-30,LOC-DB|M04,M04,LOC-DB,cycle_count_variance,-1323.61,litre,383847.0,,synthetic random event
+EX-000241,2026-06-30,LOC-DB|M10,M10,LOC-DB,cycle_count_variance,0.004,each,160000.0,,synthetic random event
+EX-000259,2026-06-30,LOC-DB|M11,M11,LOC-DB,cycle_count_variance,0.865,tonne,363300.0,,synthetic random event
+EX-000271,2026-06-30,LOC-DB|M12,M12,LOC-DB,cycle_count_variance,-0.176,tonne,73920.0,,synthetic random event
+EX-000281,2026-06-30,LOC-DB|M13,M13,LOC-DB,cycle_count_variance,-0.672,tonne,40320.0,,synthetic random event
+EX-000292,2026-06-30,LOC-DB|M14,M14,LOC-DB,cycle_count_variance,1.396,tonne,121452.0,,synthetic random event
+EX-000308,2026-06-30,LOC-DB|M15,M15,LOC-DB,cycle_count_variance,0.015,each,120000.0,,synthetic random event
+EX-000319,2026-06-30,LOC-DB|M16,M16,LOC-DB,cycle_count_variance,0.005,set,125000.0,,synthetic random event
+EX-000328,2026-06-30,LOC-DB|M17,M17,LOC-DB,cycle_count_variance,-0.01,set,150000.0,,synthetic random event
+EX-000423,2026-06-30,LOC-F1|M03,M03,LOC-F1,stockout_episode,0.348,drum (200 L),97440.0,end=2026-06-30; days=1,late delivery

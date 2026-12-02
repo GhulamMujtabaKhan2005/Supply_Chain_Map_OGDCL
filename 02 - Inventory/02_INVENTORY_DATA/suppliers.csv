@@ -1,0 +1,17 @@
+﻿supplier_id,supplier_name,category_id,sourcing_type,lead_time_factor,price_factor,assumed_reliability,partial_delivery_prob,provenance_tag
+SUP-C01-A,Oilfield tubular suppliers (steel pipe) supplier A (synthetic),C01,Imported,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C01-B,Oilfield tubular suppliers (steel pipe) supplier B (synthetic),C01,Imported,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC
+SUP-C02-A,Oilwell cement suppliers supplier A (synthetic),C02,Domestic,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C02-B,Oilwell cement suppliers supplier B (synthetic),C02,Domestic,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC
+SUP-C03-A,Drilling fluid chemical suppliers supplier A (synthetic),C03,Mixed,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C03-B,Drilling fluid chemical suppliers supplier B (synthetic),C03,Mixed,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC
+SUP-C04-A,Production chemical blenders supplier A (synthetic),C04,Mixed,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C04-B,Production chemical blenders supplier B (synthetic),C04,Mixed,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC
+SUP-C05-A,Drilling tool and equipment makers supplier A (synthetic),C05,Imported,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C05-B,Drilling tool and equipment makers supplier B (synthetic),C05,Imported,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC
+SUP-C06-A,Artificial lift (ESP) suppliers supplier A (synthetic),C06,Imported,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C06-B,Artificial lift (ESP) suppliers supplier B (synthetic),C06,Imported,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC
+SUP-C07-A,Fuel marketing companies supplier A (synthetic),C07,Domestic,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C07-B,Fuel marketing companies supplier B (synthetic),C07,Domestic,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC
+SUP-C09-A,"General MRO suppliers (seals, filters, valves, lubricants) supplier A (synthetic)",C09,Mixed,1.0,1.0,0.92,0.1,ASSUMED / SYNTHETIC
+SUP-C09-B,"General MRO suppliers (seals, filters, valves, lubricants) supplier B (synthetic)",C09,Mixed,1.15,0.97,0.85,0.18,ASSUMED / SYNTHETIC

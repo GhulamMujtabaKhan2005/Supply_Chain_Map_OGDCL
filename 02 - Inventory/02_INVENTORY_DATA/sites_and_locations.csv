@@ -1,0 +1,11 @@
+﻿location_id,plant,warehouse,region,bin_id,storage_type,capacity_description,provenance_tag
+LOC-F1,Assumed producing field A,Field Store A,Sindh (assumed),BIN-F1-CHEM,Chemical drum yard,"drums, covered yard",ASSUMED
+LOC-F1,Assumed producing field A,Field Store A,Sindh (assumed),BIN-F1-FUEL,Diesel tank,"litres, bunded tank",ASSUMED
+LOC-F1,Assumed producing field A,Field Store A,Sindh (assumed),BIN-F1-SPARE,Spares warehouse,"units, racked",ASSUMED
+LOC-F2,Assumed producing field B,Field Store B,Punjab (assumed),BIN-F2-CHEM,Chemical drum yard,"drums, covered yard",ASSUMED
+LOC-F2,Assumed producing field B,Field Store B,Punjab (assumed),BIN-F2-FUEL,Diesel tank,"litres, bunded tank",ASSUMED
+LOC-F2,Assumed producing field B,Field Store B,Punjab (assumed),BIN-F2-SPARE,Spares warehouse,"units, racked",ASSUMED
+LOC-DB,Assumed drilling base,Drilling Base Store,Sindh (assumed),BIN-DB-TUB,Tubular yard,"tonnes, pipe racks",ASSUMED
+LOC-DB,Assumed drilling base,Drilling Base Store,Sindh (assumed),BIN-DB-BULK,Bulk and chemical store,"tonnes, covered",ASSUMED
+LOC-DB,Assumed drilling base,Drilling Base Store,Sindh (assumed),BIN-DB-EQUIP,High-value equipment store,"units, secure",ASSUMED
+LOC-DB,Assumed drilling base,Drilling Base Store,Sindh (assumed),BIN-DB-FUEL,Diesel tank,"litres, bunded tank",ASSUMED
