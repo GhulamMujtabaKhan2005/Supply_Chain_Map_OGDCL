@@ -1,0 +1,24 @@
+﻿check,result,detail
+Every component_id exists in material_master,PASS,17 components
+Every parent_sku exists in product_master and bom_header,PASS,2 parents
+bom_lines bom_id/version exist in bom_header,PASS,
+"No negative quantities, costs or losses",PASS,
+gross_usage = quantity / (1 - scrap),PASS,max diff <0.001
+net_requirement = gross_usage x conversion_factor,PASS,
+line_cost = net_requirement x unit_cost,PASS,
+Header total cost equals sum of line costs,PASS,"OP 558,029; WELL 352,690,084"
+"Loss arithmetic: gross oil x stage yields = 1,000 net bbl",PASS,gross 1020.3 bbl
+Fluid = gross oil + produced water,PASS,fluid 1569.7; water 549.4
+Stage losses in routing match header loss,PASS,1.99%
+"Unit conversions: 200 L drum, t per m, 1 bbl = 158.987 L",PASS,drum 0.005; casing 0.057 t/m; tubing 0.0138 t/m
+Dose check: demulsifier ppm of lifted fluid,PASS,48 ppm
+Dose check: scale inhibitor ppm of produced water,PASS,46 ppm
+"Effective dates valid (ISO, not in the past of itself)",PASS,2026-07-01
+No circular BOM (no component is a parent; two-level tree),PASS,
+Equipment links: all equipment and material IDs exist,PASS,27 links
+Supplier categories cover every material exactly once,PASS,
+material_master supplier_category_id exists in supplier_category_map,PASS,
+Alternates point to real materials,PASS,M02A->M02; M11A->M11
+"Shared materials appear in both BOMs (M04 diesel, M10 ESP)",PASS,
+"Monthly requirement: net = max(0, gross + safety - on hand - receipts)",PASS,
+Calibration: operating BOM cost per bbl is a plausible share of FY26 opex per boe,PASS,"Rs 558/bbl vs about Rs 2,832/boe total opex (derived; 6 Mcf per boe assumed)"

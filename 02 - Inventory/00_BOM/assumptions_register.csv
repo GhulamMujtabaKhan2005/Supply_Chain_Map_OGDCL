@@ -1,0 +1,14 @@
+﻿assumption_id,assumption,base_value,low_to_high,rationale,provenance_tag
+A01,"Process losses (shrinkage 1.5%, evaporation 0.3%, handling 0.2%)",1.5% / 0.3% / 0.2%,0.5x-1.5x,"Typical stabilisation, tank and handling losses",ASSUMED
+A02,Water cut of lifted fluid,35%,20%-50%,Mature onshore fields; sets chemical volumes and produced water,ASSUMED
+A03,Chemical doses (ppm of fluid or water),"demulsifier 50, corrosion 100, scale 45",0.8x-1.2x,Common treatment ranges,ASSUMED
+A04,"Diesel and power per 1,000 bbl","450 L; 1,200 kWh",0.8x-1.2x,Field lifting and treatment energy,ASSUMED
+A05,"ESP life about 2.5 years, one replacement per 250,000 bbl","0.004 per 1,000 bbl",0.0032-0.0048,"Run life varies with water, sand and heat",ASSUMED
+A06,"Well design: 3,200 m, casing 3,900 m, tubing 3,100 m, 45 rig days, 8,000 L diesel per day",see BOM-WELL,0.8x-1.2x,Typical onshore development well,ASSUMED
+A07,Casing and tubing weights (t per m),0.057 and 0.0138,0.9x-1.1x,"Standard pipe weights, averaged",ASSUMED
+A08,All unit prices (PKR),see material_master,0.75x-1.25x,FY26-level price assumptions; no vendor quotes,ASSUMED
+A09,MOQ and lead times,see material_master,lead 0.7x-1.5x,Imported items longer than domestic items,ASSUMED
+A10,Scrap and loss allowances (1% to 10%),see bom_lines,0.5x-1.5x,"Handling, spillage, cuttings and cutting waste",ASSUMED
+A11,Effective date of v1.0,2026-07-01,n/a,Start of FY27,ASSUMED
+A12,Share of the 16 planned development wells that are oil wells,100% used,30%-100%,Many wells are gas; to be verified,ASSUMED
+A13,Monthly stock-on-hand and safety stock in the requirement example,see monthly_mrp_example,0.5x-1.5x,Illustrative only,ASSUMED

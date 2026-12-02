@@ -1,0 +1,11 @@
+﻿component_id,component_name,quantity_per_parent,component_uom,scrap_yield_percent,gross_usage,conversion_factor,net_requirement,stock_uom,unit_cost_PKR,line_cost_PKR,share_of_cost_pct
+M11,Casing steel pipe (all strings),3900.0,m,2.0,3979.5918,0.057,226.8367346939,tonne,420000,95271428.57,27.0
+M12,Production tubing 3 1/2 in,3100.0,m,2.0,3163.2653,0.0138,43.6530612245,tonne,420000,18334285.71,5.2
+M13,"Cement, class G",115.0,tonne,5.0,121.0526,1.0,121.0526315789,tonne,60000,7263157.89,2.1
+M14,"Drilling mud chemicals (barite, bentonite, polymers)",190.0,tonne,10.0,211.1111,1.0,211.1111111111,tonne,87000,18366666.67,5.2
+M15,Drill bits,6.0,each,0.0,6.0,1.0,6.0,each,8000000,48000000.0,13.6
+M16,Wellhead and Christmas tree,1.0,set,0.0,1.0,1.0,1.0,set,25000000,25000000.0,7.1
+M17,"Completion accessories (packer, nipples)",1.0,set,0.0,1.0,1.0,1.0,set,15000000,15000000.0,4.3
+M10,ESP unit (electric submersible pump),0.5,each,0.0,0.5,1.0,0.5,each,40000000,20000000.0,5.7
+M04,Diesel,360000.0,L,1.0,363636.3636,1.0,363636.3636363636,litre,290,105454545.45,29.9
+,TOTAL,,,,,,,,,352690084.29,100.0

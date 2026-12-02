@@ -1,0 +1,13 @@
+﻿equipment_id,equipment_name,equipment_type,stage_ids,criticality,note,provenance_tag
+E01,Drilling rig (contracted),rig,S1,High,Contractor-supplied; rig diesel and bits are BOM items,REAL
+E02,Artificial lift system (ESP),downhole equipment,S2;S3,High,ESP units are the spare,REAL
+E03,Production separator,process vessel,S5,High,,ASSUMED
+E04,Hot oil package / heater,process equipment,S5,Medium,,REAL
+E05,Dehydration unit,process equipment,S5,High,Chemical dosing point,REAL
+E06,Crude storage tank,tank,S6,High,,REAL
+E07,Transfer pumps,pump,S5;S6,High,,ASSUMED
+E08,Power generation set,power,S3;S5,High,Supports lifting and treatment power,REAL
+E09,Crude oil filling gantry,loading,S7,High,,REAL
+E10,Custody-transfer metering skid,metering,S7,High,,ASSUMED
+E11,Gathering flowlines,pipeline,S4,High,Chemical dosing point,ASSUMED
+E12,Wellhead and tree (installed),wellhead,S2;S3,High,Purchased as M16 in the well BOM,ASSUMED

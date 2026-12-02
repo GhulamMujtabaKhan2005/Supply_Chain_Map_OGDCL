@@ -1,0 +1,12 @@
+﻿component_id,component_name,quantity_per_parent,component_uom,scrap_yield_percent,gross_usage,conversion_factor,net_requirement,stock_uom,unit_cost_PKR,line_cost_PKR,share_of_cost_pct
+M01,Demulsifier,12.0,L,3.0,12.3711,0.005,0.0618556701,drum (200 L),240000,14845.36,2.7
+M02,Corrosion inhibitor,25.0,L,3.0,25.7732,0.005,0.1288659794,drum (200 L),300000,38659.79,6.9
+M03,Scale inhibitor,4.0,L,3.0,4.1237,0.005,0.0206185567,drum (200 L),280000,5773.2,1.0
+M04,Diesel,450.0,L,1.0,454.5455,1.0,454.5454545455,litre,290,131818.18,23.6
+M05,Grid electricity,1200.0,kWh,8.0,1304.3478,1.0,1304.347826087,kWh,38,49565.22,8.9
+M06,Lubricants and grease,20.0,L,2.0,20.4082,1.0,20.4081632653,litre,900,18367.35,3.3
+M07,Filter elements,1.0,each,0.0,1.0,1.0,1.0,each,45000,45000.0,8.1
+M08,Gasket and seal kits,2.0,kit,0.0,2.0,1.0,2.0,kit,12000,24000.0,4.3
+M09,Valves and fittings,2.0,each,0.0,2.0,1.0,2.0,each,35000,70000.0,12.5
+M10,ESP unit (electric submersible pump),0.004,each,0.0,0.004,1.0,0.004,each,40000000,160000.0,28.7
+,TOTAL,,,,,,,,,558029.1,100.0

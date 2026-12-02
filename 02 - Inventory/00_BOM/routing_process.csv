@@ -1,0 +1,8 @@
+﻿stage_id,stage,description,bom_id,equipment_ids,loss_pct,duration_days,evidence_note,provenance_tag
+S1,Drilling,"Drill and case the hole to about 3,200 m",BOM-WELL,E01,0.0,45,Rig is contracted equipment; the report mentions existing rigs (p.60),REAL
+S2,Completion and testing,"Run tubing, install wellhead, perforate, flow test",BOM-WELL,E02;E12,0.0,10,ESP installs documented at some wells (p.60),REAL
+S3,Lifting,"Bring oil, gas and water to surface (natural flow or ESP)",BOM-OP,E02,0.0,0,Continuous,ASSUMED
+S4,Gathering,Flowlines carry fluid to the processing site,BOM-OP,E11,0.0,0,Continuous; gathering systems mentioned (p.60),REAL
+S5,Separation and treatment,"Separate oil, gas, water; heat and dehydrate; shrinkage loss 1.5%",BOM-OP,E03;E04;E05;E07,1.5,0,Hot oil package and dehydration unit mentioned (p.60),REAL
+S6,Storage,Hold stabilised crude in tanks; evaporation loss 0.3%,BOM-OP,E06,0.3,0,Storage tanks mentioned (p.77),REAL
+S7,Custody transfer and dispatch,Meter and load tankers or pipeline; handling loss 0.2%,BOM-OP,E09;E10,0.2,0,Oil filling gantries mentioned (p.77),REAL

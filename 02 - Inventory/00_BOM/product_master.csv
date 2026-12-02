@@ -1,0 +1,3 @@
+﻿sku_id,product_name,product_type,output_uom,output_basis_qty,conversions,provenance_tag,source_or_assumption
+CRUDE-NET-1000,"OGDCL crude oil, net saleable","finished product (extracted, not assembled)",bbl,1000,"1 bbl = 158.987 L; 1,000 bbl = 158.987 m3",REAL,"OGDC Annual Report 2026, PDF page 40 (crude oil sold 11,599 thousand bbl in FY26); site and field are ASSUMED"
+WELL-DEV-3200,"Development well, 3,200 m measured depth","project output (capex unit, not sold)",well,1,"1 well = 3,200 m drilled; 45 rig days assumed",ASSUMED,"Wells drilled and the FY27 plan of 16 development wells are REAL (OGDC Annual Report 2026, PDF page 40-41); depth and days are assumed"

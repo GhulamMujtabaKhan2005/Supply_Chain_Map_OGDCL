@@ -1,0 +1,15 @@
+﻿category_id,category_name,material_ids,sourcing_type,typical_origin,typical_lead_time_days,risk_note,provenance_tag
+C01,Oilfield tubular suppliers (steel pipe),M11;M11A;M12,Imported,China and Middle East mills,75-90,Single-region dependence,ASSUMED
+C02,Oilwell cement suppliers,M13,Domestic,Local cement plants with oilwell grade,14,Low,ASSUMED
+C03,Drilling fluid chemical suppliers,M14,Mixed,Imported barite and polymers; some local bentonite,30-45,Medium,ASSUMED
+C04,Production chemical blenders,M01;M02;M02A;M03,Mixed,Local blending of imported actives; indigenization is a stated focus (p.69),30,Medium,ASSUMED
+C05,Drilling tool and equipment makers,M15;M16;M17,Imported,"US, China, Europe",90-120,"Long lead, high value",ASSUMED
+C06,Artificial lift (ESP) suppliers,M10,Imported,"US, Middle East",120,"Long lead, critical",ASSUMED
+C07,Fuel marketing companies,M04,Domestic,Local oil marketing companies,3,Supply disruption risk,ASSUMED
+C08,Electricity utility,M05,Domestic,Grid supplier,1,Outages,ASSUMED
+C09,"General MRO suppliers (seals, filters, valves, lubricants)",M06;M07;M08;M09,Mixed,"Local distributors, imported parts",14-45,Low to medium,ASSUMED
+S01,"Drilling contractor (SERVICE, not a BOM material)",,Service,Rig and crew,60,Rig availability,ASSUMED
+S02,Cementing and wireline services (SERVICE),,Service,Field service companies,30,Medium,ASSUMED
+S03,Produced water disposal (SERVICE),,Service,"Disposal contractors (a disposal system tender is mentioned, p.61)",30,Medium,REAL
+S04,Tanker haulage (SERVICE),,Service,Road tanker contractors,3,Medium,ASSUMED
+S05,Seismic and survey (SERVICE),,Service,Contractors,90,Not in these BOMs,ASSUMED

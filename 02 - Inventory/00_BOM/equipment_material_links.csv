@@ -1,0 +1,28 @@
+﻿equipment_id,material_id,link_type,note,provenance_tag
+E01,M04,fuel,"Rig diesel, 8,000 L per day",ASSUMED
+E01,M15,consumable tool,Drill bits wear out,ASSUMED
+E01,M14,consumable,Mud chemicals circulate in the rig system,ASSUMED
+E02,M10,spare,ESP unit replaced at end of run life,ASSUMED
+E03,M08,spare,Gaskets and seals,ASSUMED
+E03,M09,spare,Valves,ASSUMED
+E03,M07,spare,Filter elements,ASSUMED
+E04,M08,spare,Gaskets and seals,ASSUMED
+E04,M09,spare,Valves,ASSUMED
+E05,M01,process chemical,Demulsifier injection,ASSUMED
+E05,M07,spare,Filter elements,ASSUMED
+E06,M09,spare,Valves,ASSUMED
+E06,M08,spare,Manway gaskets,ASSUMED
+E07,M08,spare,Mechanical seals,ASSUMED
+E07,M06,consumable,Lubricants,ASSUMED
+E07,M07,spare,Filter elements,ASSUMED
+E08,M04,fuel,Diesel when gas is not used,ASSUMED
+E08,M06,consumable,Lubricants,ASSUMED
+E08,M07,spare,Fuel and oil filters,ASSUMED
+E09,M09,spare,Valves,ASSUMED
+E09,M08,spare,Hose and seal kits,ASSUMED
+E10,M09,spare,Valves,ASSUMED
+E10,M08,spare,Seal kits,ASSUMED
+E11,M02,process chemical,Corrosion inhibitor injection,ASSUMED
+E11,M03,process chemical,Scale inhibitor injection,ASSUMED
+E11,M09,spare,Valves,ASSUMED
+E12,M16,installed part,Wellhead and tree assembly,ASSUMED

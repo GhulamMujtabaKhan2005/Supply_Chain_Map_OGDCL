@@ -1,0 +1,6 @@
+﻿material_id,material_name,stock_uom,gross_from_operating_bom,gross_from_well_bom,gross_requirement,safety_stock,on_hand,scheduled_receipts,net_requirement,basis
+M01,Demulsifier,drum (200 L),61.0,0.0,61.0,60,45,0,76.0,"985,830 bbl/month (32,861 bpd x 30 d) and 1.33 wells/month; stock levels ASSUMED"
+M04,Diesel,litre,448104.5,484848.5,932953.0,300000,350000,0,882953.0,"985,830 bbl/month (32,861 bpd x 30 d) and 1.33 wells/month; stock levels ASSUMED"
+M10,ESP unit (electric submersible pump),each,3.9,0.7,4.6,2,3,0,3.6,"985,830 bbl/month (32,861 bpd x 30 d) and 1.33 wells/month; stock levels ASSUMED"
+M11,Casing steel pipe (all strings),tonne,0.0,302.4,302.4,60,40,0,322.4,"985,830 bbl/month (32,861 bpd x 30 d) and 1.33 wells/month; stock levels ASSUMED"
+M13,"Cement, class G",tonne,0.0,161.4,161.4,80,50,0,191.4,"985,830 bbl/month (32,861 bpd x 30 d) and 1.33 wells/month; stock levels ASSUMED"
