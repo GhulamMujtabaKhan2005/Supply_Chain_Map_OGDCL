@@ -1,3 +1,5 @@
+NOTE: Download and run "OGDCL_M2_DASHBOARD_RESULT_28737"
+
 02 - Inventory: inventory management and analytics excercises
 
 BOM Data:
