@@ -1,0 +1,49 @@
+﻿check,result,detail
+"demand_daily has at least 15,000 rows",PASS,"19,710 rows"
+24 months of consecutive daily dates,PASS,2024-07-01 to 2026-06-30
+"Unique grain: date x sku_location (demand, inventory, fact)",PASS,27 SKU-locations x 730 days
+"Same 27 SKU-locations in demand, inventory, policy",PASS,
+material_id exists in approved BOM material master,PASS,
+Only stockable materials; no electricity (M05) or alternates in transactions,PASS,
+Every BOM component except M05 has stock records,PASS,16 materials
+BOM version in all transaction tables equals approved version 1.0,PASS,
+location_id exists in sites_and_locations,PASS,
+supplier_id in orders exists in suppliers,PASS,
+receipts_log.po_id exists in replenishment_orders,PASS,
+emergency exceptions point to real POs,PASS,
+Component usage in product_and_bom equals BOM lines,PASS,19 lines
+Order <= approval <= release <= first receipt <= final receipt,PASS,
+Expected date after PO release,PASS,
+All logged receipts fall inside the horizon,PASS,
+No negative demand quantities,PASS,
+"No negative stock, on-order, backorders or receipts",PASS,
+Order quantities and prices positive; MOQ respected,PASS,
+Order quantities are multiples of the lot size,PASS,
+PO price within 90% to 160% of master unit cost (drift and emergency premium),PASS,
+Policy unit value equals material master,PASS,
+Units in policy match BOM stock UoM,PASS,
+Stock flow: closing = opening + receipts - issues + adjustments,PASS,"all 19,710 rows"
+Opening stock equals previous day's closing,PASS,
+Inventory position = closing + on order - backorders,PASS,
+Gross demand = fulfilled + unmet (backorder created + lost),PASS,
+Issues = fulfilled demand + backorders cleared,PASS,
+Backorder roll-forward: today = yesterday + created - cleared,PASS,
+Stockout flag equals unmet demand > 0,PASS,
+Inventory receipts equal receipts_log by SKU-location,PASS,"total 19,403,408"
+PO received_qty equals receipts_log by PO,PASS,
+Final on-order equals unreceived quantity on open POs,PASS,32 open or partial POs preserved
+"Adjustments = returns + signed exceptions (damage, expiry, obsolescence, cycle count)",PASS,
+Stockout episodes cover every stockout day exactly once,PASS,"320 episodes, 720 days"
+"Field consumption reconciles to BOM-OP x net crude volume (3% continuous, 10% lumpy spares, 20% ESP)",PASS,all 18 field SKU-locations within tolerance
+Well materials reconcile to BOM-WELL x drilling programme (23 wells),PASS,"casing, tubing, cement, wellhead, completion, ESP exact; mud, diesel, bits within tolerance"
+"Drilling programme: 12 wells FY25 (ASSUMED) and 11 wells FY26 (REAL, report p.40)",PASS,
+"Yield reconciliation: gross oil, fluid and water per net bbl match BOM header",PASS,"gross oil 1020.3 bbl per 1,000 net"
+Daily crude volume reconciles to the Milestone 1 weekly series (within 1%),PASS,"22,611,434 vs 22,658,618 bbl"
+No nulls in key fields,PASS,
+Nulls only where POs are open or partial (receipt dates),PASS,preserved deliberately
+fact table is 1:1 with demand and inventory (no join duplication),PASS,"19,710"
+fact totals equal base-table totals,PASS,
+Storage capacity respected (breaches would be logged as open cases),PASS,0 breaches
+Data dictionary documents every column of every table,PASS,209 entries
+README carries the mandatory label,PASS,
+Reproducible: regenerating with seed 42 gives byte-identical CSVs,PASS,15 files identical

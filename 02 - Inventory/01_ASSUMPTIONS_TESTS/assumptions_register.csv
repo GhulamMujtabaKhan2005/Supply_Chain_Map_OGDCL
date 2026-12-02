@@ -1,0 +1,25 @@
+﻿assumption_id,assumption,base_value,low_to_high_range,rationale,provenance_tag
+AS01,"Sites: Field Store A, Field Store B, Drilling Base Store (all assumed, not real OGDCL sites)",3 stores,2 to 5,"Needed for SKU-location demand; 27 SKU-locations give 19,710 daily rows (minimum 15,000)",ASSUMED
+AS02,Crude volume split between fields A and B,60% / 40%,50/50 to 70/30,Unequal fields make location demand differ,ASSUMED
+AS03,Daily crude volume = Milestone 1 weekly series / 7 x lognormal noise (sd 3%); weekly series is itself synthetic,seed 42,sd 1% to 6%,Links inventory demand to the earlier forecasting project,SYNTHETIC
+AS04,"Drilling programme: FY25 12 development wells (ASSUMED), FY26 11 (REAL, report p.40), spacing about 28 days with jitter",23 wells,FY25 10 to 16,FY26 count is public; FY25 count is not in the sources read,ASSUMED
+AS05,"Well depth factor lognormal, sd 10%; duration 45 days x factor (35 to 60)",sd 0.10,0.05 to 0.20,Wells differ in depth,SYNTHETIC
+AS06,"Continuous consumable noise (daily lognormal sd): M01 12%, M02 12%, M03 15%, M04 18%, M06 25%",see text,0.5x to 1.5x,Dosing and fuel use vary day to day,SYNTHETIC
+AS07,"Slow-moving spares: issue on 50% (M07), 40% (M08), 30% (M09) of days with lumpy sizes; ESP single units with daily probability equal to its BOM mean",see text,0.5x to 1.5x,Maintenance-job demand is lumpy,SYNTHETIC
+AS08,"Well material issue schedule: casing 20/59/21% at days 0/10/30; cement 22/55/23% at days 3/18/35; mud daily; bits evenly; tubing, completion kit, wellhead and ESP at the end",see text,n/a,Gives lumpy project demand tied to the BOM-WELL,ASSUMED
+AS09,"Returns at well release: cement 2%, mud chemicals 3%, casing 1% of well requirement",2% / 3% / 1%,0% to 5%,Unused material goes back to stock,SYNTHETIC
+AS10,"Supplier lead time = promised x lognormal; bias +5% domestic, +8% mixed, +12% imported; sd 12% / 18% / 25%",see text,sd 0.5x to 1.5x,"Imported items have longer, more variable lead times",ASSUMED
+AS11,"Two suppliers per category: A (80% of orders, reliability 0.92, partial delivery 10%) and B (20%, 0.85, 18%, lead time 1.15x, price 0.97x)",see text,n/a,Simple dual sourcing,ASSUMED
+AS12,"Approval delay 1 to 3 days domestic, 2 to 5 days mixed or imported",see text,0.5x to 2x,Internal approval time,ASSUMED
+AS13,"Three synthetic disruptions: chemical blender outage (Nov 2024, +20 days), flood delays to domestic deliveries (Aug 2025, +7), shipping delays to imports (Mar to May 2026, +15)",3 events,n/a,Matches the Aug 2025 and Apr 2026 events in Milestone 1; the Nov 2024 event is invented,SYNTHETIC
+AS14,"Baseline policy: (s,Q) with s = plan daily use x (promised lead time + 10 days), no statistical safety stock; Q = 40 days of plan use (30 for slow-moving spares); weekly review for spares, daily otherwise",see text,buffer 0 to 20 days,A plausible planner rule of thumb that leaves room for improvement,ASSUMED
+AS15,Plan daily use frozen from the first 56 days (field) or 12 wells a year (drilling base),frozen,n/a,"Planner does not update the plan, so growth and seasonality create stockouts",ASSUMED
+AS16,"Backorder share of unmet demand: High 60%, Medium 70%, Low 30%; the rest is lost requirement",see text,n/a,Some needs are met by workarounds,ASSUMED
+AS17,"Emergency purchase for High criticality after 3 consecutive backorder days (Medium after 7), at most one per 14 days, 25% price premium, lead time 3 / 5 / 12 days",see text,n/a,Critical items are expedited,ASSUMED
+AS18,"Holding cost rate 18% a year plus storage 1% to 3% by type; order cost PKR 12,000 / 18,000 / 30,000; shortage cost 0.6 / 0.3 / 0.15 x unit value",see text,holding 15% to 28%,"Standard cost parameters, no company data",ASSUMED
+AS19,Unit prices from BOM material master (FY26 level) with 9% annual drift and 2% noise on POs,9% a year,5% to 14%,Inflation assumption,ASSUMED
+AS20,"Random adjustment events: damage 0.15% of days; quarterly cycle-count variance sd 0.3%; chemical expiry when cover exceeds 120 days; two obsolescence write-offs for filters, seals and valves per store",see text,0.5x to 2x,Needed for exceptions and adjustments,SYNTHETIC
+AS21,Initial stock = ROP + half the order quantity; no open orders at 1 Jul 2024,start-up,n/a,Simplifies start-up,ASSUMED
+AS22,Weekly crude demand used as a proxy for net saleable crude handled and consumed; shock weeks lower throughput,proxy,n/a,Links to Milestone 1,ASSUMED
+AS23,Electricity (M05) is a non-stocked utility and excluded; alternates M02A and M11A are used only through emergency substitution and not modelled as separate SKUs,excluded,n/a,Cannot be stored / low volume,ASSUMED
+AS24,Demand is exogenous: stockouts do not delay wells or production,exogenous,n/a,Simplification; real shortages can cause interruptions,ASSUMED

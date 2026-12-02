@@ -1,0 +1,10 @@
+Illustrative bill of materials for academic analysis, calibrated to OGDCL's disclosed sector and scale, not OGDCL's actual engineering, procurement or supplier data.
+
+PROCESS FLOW (crude oil, illustrative)
+WELL BOM (capex, per well)            OPERATING BOM (opex, per 1,000 bbl net)
+[S1 Drilling] -> [S2 Completion] -> [S3 Lifting] -> [S4 Gathering] -> [S5 Separation & treatment]
+                                                                        -> [S6 Storage] -> [S7 Custody transfer & dispatch]
+Losses: S5 shrinkage 1.5%, S6 evaporation 0.3%, S7 handling 0.2%  =>  1020.3 bbl gross oil per 1,000 bbl net.
+By-product: produced water 549 bbl per 1,000 bbl net. Co-products (not in these BOMs): gas, condensate, LPG, sulphur.
+Services (not BOM materials): drilling contractor, cementing/wireline, produced water disposal, tanker haulage, seismic.
+Link between the two BOMs: wells per year x BOM-WELL + barrels per month x BOM-OP. Shared materials: M04 diesel, M10 ESP.

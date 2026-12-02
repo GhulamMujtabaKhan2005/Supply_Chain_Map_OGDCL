@@ -1,0 +1,18 @@
+﻿fact,source_document_page,provenance_tag
+"Crude oil sold FY26: 11,599 thousand bbl","OGDC Annual Report 2026, PDF page 40",REAL
+"Average net saleable crude 32,861 bpd; peak 38,920 bpd","OGDC Annual Report 2026, PDF page 60",REAL
+"Wells drilled FY26: 23 (8 exploratory/appraisal, 11 development, 4 re-entry)","OGDC Annual Report 2026, PDF page 40",REAL
+FY27 plan: 33 wells incl. 16 development; net capex Rs 156.13bn; Rs 80.17bn drilling,"OGDC Annual Report 2026, PDF page 41",REAL
+"112 workovers (22 with rig, 90 rig-less); ESPs installed at five wells","OGDC Annual Report 2026, PDF page 60",REAL
+Operating expenses 32.9% of net sales (Rs 449.19bn); royalty 11.7%; transport 0.5%,"OGDC Annual Report 2026, PDF page 40, 42",REAL
+"Chemical injection packages, inhibitors, mud-system chemicals, xanthan gum; aim to cut reliance on imported equipment, spares and services","OGDC Annual Report 2026, PDF page 69",REAL
+"Exploratory well costs include material, chemical, fuel, well services and rig operating costs","OGDC Annual Report 2026, PDF page 115",REAL
+"Amine unit, dehydration unit, hot oil package, power generation, gathering systems","OGDC Annual Report 2026, PDF page 60",REAL
+"Oil filling gantries, bowsers, storage tanks, secondary containment for crude, diesel and chemicals","OGDC Annual Report 2026, PDF page 77",REAL
+Kunnar-Pasakhi water injection; produced water disposal tender,"OGDC Annual Report 2026, PDF page 52, 61",REAL
+"Stores, spare parts and loose tools Rs 24.86bn","OGDC Annual Report 2026, PDF page 107",REAL
+11 development wells drilled in FY26 (used for the FY26 drilling programme),"OGDC Annual Report 2026, PDF page 40",REAL
+"Average net saleable crude 32,861 bpd in FY26 (cross-check of the volume driver)","OGDC Annual Report 2026, PDF page 60",REAL
+FY27 plan: 16 development wells,"OGDC Annual Report 2026, PDF page 41",REAL
+"Stores, spare parts and loose tools Rs 24.86bn (company total, for scale)","OGDC Annual Report 2026, PDF page 107",REAL
+"Weekly crude volume series (synthetic, calibrated to FY24 to FY26 figures)",MGT353_Forecasting_M1_OGDC_Dataset.xlsx (Milestone 1),SYNTHETIC

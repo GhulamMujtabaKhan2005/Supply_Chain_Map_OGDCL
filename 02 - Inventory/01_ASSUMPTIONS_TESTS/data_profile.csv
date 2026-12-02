@@ -1,0 +1,15 @@
+metric,value
+"Annual issue value, PKR bn",9.42
+"Average inventory value, PKR bn",0.95
+Inventory turns (annual issues / average inventory),9.9
+Stockout episodes,320.0
+Emergency purchase orders,111.0
+Standard purchase orders,472.0
+Purchase orders open or partial at 30 Jun 2026,32.0
+"Mean actual lead time, standard orders (days)",49.3
+"Unit-weighted same-day fill rate, Continuous consumable",1.0
+"Share of days with a stockout, Continuous consumable",0.04
+"Unit-weighted same-day fill rate, Project-driven (lumpy)",0.86
+"Share of days with a stockout, Project-driven (lumpy)",0.023
+"Unit-weighted same-day fill rate, Slow-moving spare",0.863
+"Share of days with a stockout, Slow-moving spare",0.043

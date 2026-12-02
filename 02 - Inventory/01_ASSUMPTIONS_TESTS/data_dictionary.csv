@@ -1,0 +1,210 @@
+﻿table,column,definition,unit,provenance_tag
+costs_and_policy,sku_location_id,Key = location_id|material_id; one stock-keeping unit at one store,id,ASSUMED
+costs_and_policy,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+costs_and_policy,location_id,Store location ID,id,ASSUMED
+costs_and_policy,bin_id,Storage bin ID,id,ASSUMED
+costs_and_policy,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+costs_and_policy,stock_uom,Stock and purchasing unit of measure,text,ASSUMED
+costs_and_policy,unit_value_PKR,Base unit cost from the BOM material master (FY26 prices),PKR per UoM,ASSUMED
+costs_and_policy,order_cost_PKR,"Cost of placing one order (domestic 12,000; mixed 18,000; imported 30,000)",PKR per order,ASSUMED
+costs_and_policy,holding_cost_rate,Annual capital and obsolescence holding cost as a share of unit value,share per year,ASSUMED
+costs_and_policy,storage_cost_rate,"Annual storage cost as a share of unit value, by storage type",share per year,ASSUMED
+costs_and_policy,shortage_cost_PKR_per_unit,"Cost per unit not available when needed = multiple of unit value (0.6 high, 0.3 medium, 0.15 low criticality)",PKR per unit,ASSUMED
+costs_and_policy,MOQ,Minimum order quantity,stock UoM,ASSUMED
+costs_and_policy,lot_size,Pack or lot multiple for orders,stock UoM,ASSUMED
+costs_and_policy,plan_daily_use,"Planner's frozen average daily use (first 56 days of the horizon, or planned wells for the drilling base)",stock UoM per day,ASSUMED
+costs_and_policy,current_ROP,"Baseline reorder point: plan daily use x (promised lead time + 10 days), no statistical safety stock",stock UoM,ASSUMED
+costs_and_policy,current_order_qty,"Baseline order quantity: 40 days of plan use (30 for slow-moving spares), rounded to lot and MOQ",stock UoM,ASSUMED
+costs_and_policy,max_stock_capacity,Maximum storable quantity = 2.5 x (ROP + order quantity),stock UoM,ASSUMED
+costs_and_policy,current_review_policy,Text description of the baseline replenishment rule,text,ASSUMED
+costs_and_policy,review_period_days,"1 = daily review, 7 = weekly (Monday)",days,ASSUMED
+costs_and_policy,primary_supplier_id,Supplier receiving about 80% of orders,id,ASSUMED
+costs_and_policy,secondary_supplier_id,Supplier receiving the other 20% and emergency orders,id,ASSUMED
+costs_and_policy,promised_lead_time_days,Primary supplier promised lead time,days,ASSUMED
+costs_and_policy,criticality,"High, Medium or Low from the BOM material master",text,ASSUMED
+costs_and_policy,material_class,"Continuous consumable, Slow-moving spare or Project-driven (lumpy)",text,ASSUMED
+costs_and_policy,provenance_tag,"REAL, DERIVED, ASSUMED or SYNTHETIC",text,SYNTHETIC
+demand_daily,date,Calendar day of the record,date,SYNTHETIC
+demand_daily,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+demand_daily,location_id,Store location ID,id,ASSUMED
+demand_daily,sku_location_id,Key = location_id|material_id; one stock-keeping unit at one store,id,ASSUMED
+demand_daily,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+demand_daily,gross_demand,"Unconstrained material requirement for the day (what operations wanted to use), BOM usage x crude volume or drilling programme",stock UoM,SYNTHETIC
+demand_daily,fulfilled_demand,Part of the day's gross demand issued from stock the same day,stock UoM,SYNTHETIC
+demand_daily,backorder_cleared,Earlier unmet demand issued today from newly available stock,stock UoM,SYNTHETIC
+demand_daily,backorder_created,Part of today's unmet demand that stays open as a backorder,stock UoM,SYNTHETIC
+demand_daily,lost_sales,Part of today's unmet demand not recoverable (workaround or emergency buy outside the system); called lost requirement for internal materials,stock UoM,SYNTHETIC
+demand_daily,returns,Unused material returned to stock (well materials at well release),stock UoM,SYNTHETIC
+demand_daily,volume_campaign_flag,1 if the Milestone 1 weekly series flags a demand campaign week (the promotion field; illustrative for crude),0/1,SYNTHETIC
+demand_daily,event_flag,1 if the Milestone 1 series flags an event or peak-season week,0/1,SYNTHETIC
+demand_daily,seasonality_index,Weekly crude volume divided by its 24-month average,ratio,DERIVED
+demand_daily,stockout_flag,1 if any demand went unmet that day (gross demand > fulfilled),0/1,DERIVED
+demand_daily,exceptional_event_text,One-off shock label from the Milestone 1 series (blank in most weeks),text,SYNTHETIC
+dim_calendar,date,Calendar day of the record,date,SYNTHETIC
+dim_calendar,year,Calendar year,year,DERIVED
+dim_calendar,month,Calendar month,month,DERIVED
+dim_calendar,fiscal_year,Fiscal year (July to June),text,DERIVED
+dim_calendar,iso_week,ISO week number,week,DERIVED
+dim_calendar,weekly_crude_bbl,Milestone 1 weekly net saleable crude volume,bbl per week,SYNTHETIC
+dim_calendar,volume_seasonality_index,Weekly volume / 24-month average,ratio,DERIVED
+drilling_programme,well_id,Development well ID,id,SYNTHETIC
+drilling_programme,fiscal_year,"FY25 (12 wells, ASSUMED) or FY26 (11 wells, REAL per annual report p.40)",text,SYNTHETIC
+drilling_programme,spud_day,Day index from 1 Jul 2024 when drilling starts,days,SYNTHETIC
+drilling_programme,duration_days,Drilling and completion duration,days,SYNTHETIC
+drilling_programme,depth_factor,"Well-specific scaling of casing, tubing, cement, mud and diesel (lognormal, mean 1, sd 0.10)",ratio,SYNTHETIC
+drilling_programme,esp_required,1 if the well gets an ESP,0/1,SYNTHETIC
+drilling_programme,bom_id,BOM ID (BOM-OP operating or BOM-WELL well construction),id,ASSUMED
+drilling_programme,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+drilling_programme,parent_sku,Parent product SKU of the BOM,id,ASSUMED
+drilling_programme,spud_date,Drilling start date,date,SYNTHETIC
+drilling_programme,release_date,Date the rig is released and returns are booked,date,SYNTHETIC
+exceptions,exception_id,Exception ID,id,SYNTHETIC
+exceptions,date,Calendar day of the record,date,SYNTHETIC
+exceptions,sku_location_id,Key = location_id|material_id; one stock-keeping unit at one store,id,ASSUMED
+exceptions,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+exceptions,location_id,Store location ID,id,ASSUMED
+exceptions,exception_type,"stockout_episode, emergency_purchase, cycle_count_variance, damage, expiry_write_off or obsolescence_write_off",text,SYNTHETIC
+exceptions,quantity,"Signed quantity for adjustments, units short for stockout episodes, units ordered for emergency purchases",stock UoM,SYNTHETIC
+exceptions,stock_uom,Stock and purchasing unit of measure,text,ASSUMED
+exceptions,value_PKR,Absolute quantity x unit value (emergency: x PO price),PKR,DERIVED
+exceptions,related_po_id,Emergency purchases: the PO ID. Stockout episodes: text 'end=date; days=n',text,SYNTHETIC
+exceptions,root_cause,Rule-based cause tag (synthetic),text,SYNTHETIC
+fact_sku_location_day,date,Calendar day of the record,date,SYNTHETIC
+fact_sku_location_day,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+fact_sku_location_day,location_id,Store location ID,id,ASSUMED
+fact_sku_location_day,sku_location_id,Key = location_id|material_id; one stock-keeping unit at one store,id,ASSUMED
+fact_sku_location_day,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+fact_sku_location_day,gross_demand,"Unconstrained material requirement for the day (what operations wanted to use), BOM usage x crude volume or drilling programme",stock UoM,SYNTHETIC
+fact_sku_location_day,fulfilled_demand,Part of the day's gross demand issued from stock the same day,stock UoM,SYNTHETIC
+fact_sku_location_day,backorder_cleared,Earlier unmet demand issued today from newly available stock,stock UoM,SYNTHETIC
+fact_sku_location_day,backorder_created,Part of today's unmet demand that stays open as a backorder,stock UoM,SYNTHETIC
+fact_sku_location_day,lost_sales,Part of today's unmet demand not recoverable (workaround or emergency buy outside the system); called lost requirement for internal materials,stock UoM,SYNTHETIC
+fact_sku_location_day,returns,Unused material returned to stock (well materials at well release),stock UoM,SYNTHETIC
+fact_sku_location_day,volume_campaign_flag,1 if the Milestone 1 weekly series flags a demand campaign week (the promotion field; illustrative for crude),0/1,SYNTHETIC
+fact_sku_location_day,event_flag,1 if the Milestone 1 series flags an event or peak-season week,0/1,SYNTHETIC
+fact_sku_location_day,seasonality_index,Weekly crude volume divided by its 24-month average,ratio,DERIVED
+fact_sku_location_day,stockout_flag,1 if any demand went unmet that day (gross demand > fulfilled),0/1,DERIVED
+fact_sku_location_day,exceptional_event_text,One-off shock label from the Milestone 1 series (blank in most weeks),text,SYNTHETIC
+fact_sku_location_day,opening_stock,On-hand stock at start of day (= previous closing),stock UoM,SYNTHETIC
+fact_sku_location_day,receipts,Quantity received into stock today (sum of receipts_log),stock UoM,SYNTHETIC
+fact_sku_location_day,issues,Quantity issued out of stock today (= fulfilled + backorder cleared),stock UoM,SYNTHETIC
+fact_sku_location_day,adjustments,"Net signed stock adjustments: returns plus cycle-count variance, damage, expiry and obsolescence",stock UoM,SYNTHETIC
+fact_sku_location_day,closing_stock,On-hand at end of day = opening + receipts - issues + adjustments,stock UoM,DERIVED
+fact_sku_location_day,on_order,Ordered but not yet received quantity at end of day,stock UoM,DERIVED
+fact_sku_location_day,backorders,Open backordered quantity at end of day,stock UoM,DERIVED
+fact_sku_location_day,inventory_position,Closing stock + on order - backorders,stock UoM,DERIVED
+fact_sku_location_day,allocated_stock,Drilling base only: stock reserved for the scheduled well consumption in the next 7 days,stock UoM,DERIVED
+fact_sku_location_day,unit_value_PKR,Base unit cost from the BOM material master (FY26 prices),PKR per UoM,ASSUMED
+fact_sku_location_day,material_class,"Continuous consumable, Slow-moving spare or Project-driven (lumpy)",text,ASSUMED
+fact_sku_location_day,criticality,"High, Medium or Low from the BOM material master",text,ASSUMED
+fact_sku_location_day,current_ROP,"Baseline reorder point: plan daily use x (promised lead time + 10 days), no statistical safety stock",stock UoM,ASSUMED
+fact_sku_location_day,closing_value_PKR,Closing stock x unit value,PKR,DERIVED
+fact_sku_location_day,issue_value_PKR,Issues x unit value,PKR,DERIVED
+fact_sku_location_day,below_rop_flag,1 if inventory position is at or below the baseline ROP,0/1,DERIVED
+fact_sku_location_day,fy,Fiscal year (July to June),text,DERIVED
+inventory_daily,date,Calendar day of the record,date,SYNTHETIC
+inventory_daily,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+inventory_daily,location_id,Store location ID,id,ASSUMED
+inventory_daily,sku_location_id,Key = location_id|material_id; one stock-keeping unit at one store,id,ASSUMED
+inventory_daily,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+inventory_daily,opening_stock,On-hand stock at start of day (= previous closing),stock UoM,SYNTHETIC
+inventory_daily,receipts,Quantity received into stock today (sum of receipts_log),stock UoM,SYNTHETIC
+inventory_daily,issues,Quantity issued out of stock today (= fulfilled + backorder cleared),stock UoM,SYNTHETIC
+inventory_daily,adjustments,"Net signed stock adjustments: returns plus cycle-count variance, damage, expiry and obsolescence",stock UoM,SYNTHETIC
+inventory_daily,closing_stock,On-hand at end of day = opening + receipts - issues + adjustments,stock UoM,DERIVED
+inventory_daily,on_order,Ordered but not yet received quantity at end of day,stock UoM,DERIVED
+inventory_daily,backorders,Open backordered quantity at end of day,stock UoM,DERIVED
+inventory_daily,inventory_position,Closing stock + on order - backorders,stock UoM,DERIVED
+inventory_daily,allocated_stock,Drilling base only: stock reserved for the scheduled well consumption in the next 7 days,stock UoM,DERIVED
+product_and_bom,bom_id,BOM ID (BOM-OP operating or BOM-WELL well construction),id,ASSUMED
+product_and_bom,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+product_and_bom,parent_sku,Parent product SKU of the BOM,id,ASSUMED
+product_and_bom,component_id,Material ID of the BOM component,id,ASSUMED
+product_and_bom,component_name,Component name,text,ASSUMED
+product_and_bom,material_type,Material type from the BOM,text,ASSUMED
+product_and_bom,material_class,"Continuous consumable, Slow-moving spare or Project-driven (lumpy)",text,ASSUMED
+product_and_bom,stock_uom,Stock and purchasing unit of measure,text,ASSUMED
+product_and_bom,usage_rate_per_parent_in_stock_uom,"BOM net requirement per parent output basis (1,000 bbl or one well) in stock UoM",stock UoM,ASSUMED
+product_and_bom,parent_output_uom,Output basis of the parent,text,ASSUMED
+product_and_bom,conversion_factor,Usage UoM to stock UoM factor,ratio,ASSUMED
+product_and_bom,scrap_yield_percent,Loss allowance in the BOM,%,ASSUMED
+product_and_bom,criticality,"High, Medium or Low from the BOM material master",text,ASSUMED
+product_and_bom,product_family,Product family,text,ASSUMED
+product_and_bom,pack_conversion,Pack or conversion note,text,ASSUMED
+product_volume_daily,date,Calendar day of the record,date,SYNTHETIC
+product_volume_daily,location_id,Store location ID,id,ASSUMED
+product_volume_daily,net_saleable_bbl,Net saleable crude for the day at the field = Milestone 1 weekly volume / 7 x noise x field share,bbl,SYNTHETIC
+product_volume_daily,gross_oil_bbl,Net bbl x gross-oil factor from BOM header (process losses),bbl,DERIVED
+product_volume_daily,lifted_fluid_bbl,Gross oil / (1 - 35% water cut),bbl,DERIVED
+product_volume_daily,produced_water_bbl,Lifted fluid minus gross oil (by-product),bbl,DERIVED
+product_volume_daily,bom_id,BOM ID (BOM-OP operating or BOM-WELL well construction),id,ASSUMED
+product_volume_daily,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+product_volume_daily,parent_sku,Parent product SKU of the BOM,id,ASSUMED
+receipts_log,receipt_id,Receipt line ID,id,SYNTHETIC
+receipts_log,po_id,Purchase order ID,id,SYNTHETIC
+receipts_log,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+receipts_log,location_id,Store location ID,id,ASSUMED
+receipts_log,receipt_date,Date of the delivery,date,SYNTHETIC
+receipts_log,receipt_qty,Quantity delivered,stock UoM,SYNTHETIC
+receipts_log,receipt_seq,"1 = first delivery of the PO, 2 = remainder",count,SYNTHETIC
+replenishment_orders,po_id,Purchase order ID,id,SYNTHETIC
+replenishment_orders,pr_id,Purchase requisition ID raised when the reorder trigger fired,id,SYNTHETIC
+replenishment_orders,sku_location_id,Key = location_id|material_id; one stock-keeping unit at one store,id,ASSUMED
+replenishment_orders,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+replenishment_orders,location_id,Store location ID,id,ASSUMED
+replenishment_orders,bom_version,Version of the approved BOM that the record is tied to (1.0),text,ASSUMED
+replenishment_orders,supplier_id,"Supplier ID (generic synthetic supplier, no real names)",id,ASSUMED
+replenishment_orders,po_type,STANDARD (policy-triggered) or EMERGENCY (expedited for a critical backorder),text,SYNTHETIC
+replenishment_orders,order_date,Date the requisition was raised (reorder trigger),date,SYNTHETIC
+replenishment_orders,approval_date,Date the requisition was approved,date,SYNTHETIC
+replenishment_orders,po_release_date,Date the PO was released to the supplier (same day as approval),date,SYNTHETIC
+replenishment_orders,ordered_qty,Quantity ordered,stock UoM,SYNTHETIC
+replenishment_orders,stock_uom,Stock and purchasing unit of measure,text,ASSUMED
+replenishment_orders,unit_price_PKR,"Price paid per stock UoM, with 9% annual drift, noise, supplier factor and emergency premium",PKR per UoM,SYNTHETIC
+replenishment_orders,po_value_PKR,Ordered quantity x unit price,PKR,DERIVED
+replenishment_orders,expected_date,PO release date + supplier promised lead time,date,SYNTHETIC
+replenishment_orders,first_receipt_date,Date of first delivery (blank if not yet received),date,SYNTHETIC
+replenishment_orders,final_receipt_date,Date the order was fully received (blank if open or partial),date,SYNTHETIC
+replenishment_orders,received_qty,Quantity received by 30 Jun 2026,stock UoM,SYNTHETIC
+replenishment_orders,partial_delivery_flag,1 if the supplier split the delivery into two parts,0/1,SYNTHETIC
+replenishment_orders,n_receipts,Number of deliveries received so far,count,SYNTHETIC
+replenishment_orders,promised_lead_time_days,Expected date minus order date,days,SYNTHETIC
+replenishment_orders,actual_lead_time_days,First receipt date minus order date (calendar days),days,DERIVED
+replenishment_orders,lead_time_to_full_days,Final receipt date minus order date (calendar days),days,DERIVED
+replenishment_orders,late_days_first_receipt,First receipt date minus expected date (positive = late),days,DERIVED
+replenishment_orders,disruption_id,"ID of a synthetic supplier disruption affecting this order, blank if none",id,SYNTHETIC
+replenishment_orders,status,"RECEIVED, PARTIAL_OPEN or OPEN at the end of the horizon (open cases preserved deliberately)",text,SYNTHETIC
+sites_and_locations,location_id,Store location ID,id,ASSUMED
+sites_and_locations,plant,Assumed plant or field name (not a real OGDCL site),text,ASSUMED
+sites_and_locations,warehouse,Store name,text,ASSUMED
+sites_and_locations,region,Assumed region,text,ASSUMED
+sites_and_locations,bin_id,Storage bin ID,id,ASSUMED
+sites_and_locations,storage_type,Type of storage,text,ASSUMED
+sites_and_locations,capacity_description,Description of bin capacity (numeric capacity is per SKU in costs_and_policy),text,ASSUMED
+sites_and_locations,provenance_tag,"REAL, DERIVED, ASSUMED or SYNTHETIC",text,SYNTHETIC
+supplier_disruption_events,disruption_id,"ID of a synthetic supplier disruption affecting this order, blank if none",id,SYNTHETIC
+supplier_disruption_events,description,Description of the synthetic disruption,text,SYNTHETIC
+supplier_disruption_events,start,First order date affected,date,SYNTHETIC
+supplier_disruption_events,end,Last order date affected,date,SYNTHETIC
+supplier_disruption_events,extra_days,Extra transit days added to affected orders,days,SYNTHETIC
+supplier_disruption_events,supplier_id,"Supplier affected, blank if the whole sourcing type",id,SYNTHETIC
+supplier_disruption_events,sourcing_type,"Sourcing type affected, blank if one supplier",text,SYNTHETIC
+suppliers,supplier_id,"Supplier ID (generic synthetic supplier, no real names)",id,ASSUMED
+suppliers,supplier_name,Generic synthetic supplier name,text,ASSUMED
+suppliers,category_id,Supplier category from the BOM supplier_category_map,id,ASSUMED
+suppliers,sourcing_type,"Domestic, Mixed or Imported",text,ASSUMED
+suppliers,lead_time_factor,"Supplier lead time as a multiple of the material lead time (A 1.00, B 1.15)",ratio,ASSUMED
+suppliers,price_factor,"Supplier price as a multiple of unit cost (A 1.00, B 0.97)",ratio,ASSUMED
+suppliers,assumed_reliability,"Assumed on-time reliability (A 0.92, B 0.85); realised value is in suppliers_and_lead_times",share,ASSUMED
+suppliers,partial_delivery_prob,Probability that an order is delivered in two parts,share,ASSUMED
+suppliers,provenance_tag,"REAL, DERIVED, ASSUMED or SYNTHETIC",text,SYNTHETIC
+suppliers_and_lead_times,supplier_id,"Supplier ID (generic synthetic supplier, no real names)",id,ASSUMED
+suppliers_and_lead_times,material_id,Material ID from approved BOM v1.0 material_master,id,ASSUMED
+suppliers_and_lead_times,promised_lead_time_days,Mean promised lead time of the supplier's standard orders,days,DERIVED
+suppliers_and_lead_times,historical_lead_time_mean_days,Mean actual lead time of standard orders,days,DERIVED
+suppliers_and_lead_times,historical_lead_time_std_days,Sample standard deviation of actual lead time,days,DERIVED
+suppliers_and_lead_times,lead_time_cv,Standard deviation divided by mean lead time,ratio,DERIVED
+suppliers_and_lead_times,on_time_rate,Share of standard orders whose first delivery arrived on or before the expected date,share,DERIVED
+suppliers_and_lead_times,partial_delivery_rate,Share of orders delivered in two parts,share,DERIVED
+suppliers_and_lead_times,n_orders,Number of standard orders,count,DERIVED
+suppliers_and_lead_times,provenance_tag,"REAL, DERIVED, ASSUMED or SYNTHETIC",text,SYNTHETIC

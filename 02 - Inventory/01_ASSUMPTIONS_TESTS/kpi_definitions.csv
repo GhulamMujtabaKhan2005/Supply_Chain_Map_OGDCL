@@ -1,0 +1,15 @@
+﻿kpi,audience,formula,grain,filters,double_counting_risk
+Fill rate (same day),All,Sum fulfilled_demand / Sum gross_demand,"date x SKU-location, summed over the filter",Exclude M05; filter by class or location,Do not add backorder_cleared to the numerator: it belongs to earlier demand
+Fill rate (incl. backorders),COO,(fulfilled_demand + backorder_cleared) / (gross_demand),period totals,Same,Over a short window backorder_cleared can come from demand outside the window
+Stockout days %,Inventory Manager,Count of days with stockout_flag = 1 / count of days,date x SKU-location,Per SKU-location,Average of SKU percentages is not the pooled percentage
+Inventory value,CEO,Sum closing_value_PKR on a date; average over period for working capital,date,Use closing_stock only,Never sum daily values across days to get a balance
+Inventory turns,CEO,Annual issue_value_PKR / average inventory value,SKU-location or total,"Use issues, not gross demand",Do not divide 24 months of issues by a one-year average without annualising
+Days of supply,Inventory Manager,closing_stock / average daily issues over the previous 30 days,date x SKU-location,Skip SKUs with zero issues,Lumpy items swing wildly day to day; use averages
+ABC class,Inventory Manager,"Rank SKU-locations by annual issue value: A top 80%, B next 15%, C last 5%",SKU-location,Whole horizon,"Rank at SKU-location, not material, or shared M04 and M10 are double counted"
+XYZ class,Inventory Manager,"Coefficient of variation of daily gross demand: X < 0.5, Y 0.5 to 1, Z > 1",SKU-location,Whole horizon,Zero-demand days are real and must stay in
+Actual lead time and variability,Inventory Manager,Mean and sample standard deviation of actual_lead_time_days,standard PO,"po_type = STANDARD, received orders",Emergency orders distort the mean; open orders have no lead time yet
+Supplier on-time rate,COO,Share of standard orders with late_days_first_receipt <= 0,PO,"STANDARD, received","Partial deliveries count once, by first receipt"
+Reorder alerts,Inventory Manager,inventory_position <= current_ROP (below_rop_flag = 1),date x SKU-location,Latest date,"Use inventory position, not on-hand"
+Emergency purchase spend,COO,Sum po_value_PKR where po_type = EMERGENCY,PO,Whole horizon,Orders open at the end are still committed spend
+Excess stock value,CEO,Value of closing_stock above ROP + order quantity,date x SKU-location,Latest date or average,Stock plus on-order is not on-hand
+Avoided stockout exposure,CEO,"Sum shortage_cost_PKR_per_unit x units short, baseline minus improved policy",scenario,Same demand history,Do not include backorders twice (created and cleared)
