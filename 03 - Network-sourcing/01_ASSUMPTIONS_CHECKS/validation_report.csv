@@ -1,0 +1,44 @@
+﻿check,result,detail
+"At least 15,000 shipment transactions",PASS,"16,332"
+24 months of zone-level demand,PASS,2024-07 to 2026-06
+"3 to 6 DCs, 8 to 15 zones, plants present",PASS,"4 plants, 5 DCs, 8 zones"
+Every node carries a provenance tag and speculative nodes are labelled,PASS,"{'SPECULATIVE': 9, 'REAL': 5, 'ASSUMED': 3}"
+Product and BOM version match approved BOM v1.0,PASS,
+Lane origins and destinations exist in nodes,PASS,132 lanes
+freight_rates covers each lane once,PASS,
+"Shipment lanes, plants, zones exist",PASS,
+Shipment lane matches its plant and zone,PASS,
+"dc_costs, supply and inventory_params keys exist in nodes",PASS,
+Shipment IDs unique; shipments only use feasible lanes,PASS,
+Dispatch <= promised and dispatch < delivered,PASS,
+Quantities positive; delivered <= dispatched; load within tanker capacity,PASS,mean load factor 0.934
+"Freight, distance and cost fields positive",PASS,
+"on_time_flag, OTIF flag consistent with delay and order status",PASS,"on-time 0.925, OTIF 0.895"
+Zone demand sums to the estimated product volume in every month,PASS,max gap 0.20 bbl
+Product volume equals the Milestone 2 monthly net saleable crude,PASS,"22,611,434 bbl"
+Zone shares sum to 1 each month,PASS,
+Seasonal indices average 1.0 per fiscal year and zone,PASS,range 1.0000 to 1.0000
+"Three real refinery shares match reported sales (ARL 60.4%, PARCO 9.5%, PRL 8.0% of crude revenue)",PASS,"annual report pp.139, 146"
+Fulfilled demand equals delivered shipment quantity by zone-month,PASS,"total 22,513,656 of 22,611,434 bbl"
+Fulfilled never exceeds unconstrained demand,PASS,
+fact_lane_month totals equal shipment totals (no join duplication),PASS,
+Road km = great-circle x 1.30 (minimum 5 km); lead time formulas hold,PASS,
+Freight check: shipment freight within 3% noise and fuel adjustment of the rate card,PASS,
+Baseline plant dispatch within capacity every month,PASS,
+"Inventory parameters carry Milestone 2 values (98% service, 19% holding) and formulas hold",PASS,
+All three plans meet 100% of zone demand every month,PASS,"baseline, LP and MILP"
+Plant capacity respected in every plan,PASS,
+Plant minimum commitments met in every plan,PASS,
+"ARL: at least 70% from P1 and P2 and no Sindh crude, all plans",PASS,
+Every flow meets the zone service window,PASS,
+DC flows only through DCs the MILP opened and within throughput,PASS,opened: none
+No flow through closed DCs (DC inflow equals outflow by construction in the path formulation),PASS,MILP opens no DC
+"Independent cost recomputation (production, freight, holding) matches the plans",PASS,"As-is baseli: 27,341.9/2,789.6/124.6; Transportati: 27,037.6/2,786.7/125.8; Location-all: 27,037.6/2,786.7/125.8"
+Cost components add to the total for every plan,PASS,
+Cost ranking: MILP <= LP <= baseline,PASS,"[30340.1, 30034.1, 29950.1]"
+Infeasible strict runs were re-solved with a reported shortfall; feasible runs have zero unmet,PASS,"['Demand +20%', 'Plant outage']"
+Hand-validated small instance matches the solver (both fixed-cost cases),PASS,costs 530 and 590
+Re-solving the MILP reproduces the reported optimum,PASS,"29,950.1"
+Data dictionary documents every column,PASS,149 entries
+README carries the mandatory label,PASS,
+Reproducible: regenerating with seed 42 gives byte-identical CSVs,PASS,13 files identical

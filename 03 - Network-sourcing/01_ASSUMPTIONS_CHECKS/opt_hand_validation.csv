@@ -1,0 +1,3 @@
+instance,solver_total,hand_total,solver_dc_open,hand_dc_open,flow_through_dc,matches,hand_working
+"2 plants (cap 100, 80), 2 zones (demand 70, 60), 1 DC, fixed cost 40",530.0,530,1,1,100.0,1,"Without DC: X from A 70x5=350, Y from B 60x4=240, total 590. With DC: X via A 70x4=280, Y 30 via A 30x3=90 and 30 from B 30x4=120, variable 490 plus fixed cost F. Open only if 490+F < 590."
+"2 plants (cap 100, 80), 2 zones (demand 70, 60), 1 DC, fixed cost 120",590.0,590,0,0,0.0,1,"Without DC: X from A 70x5=350, Y from B 60x4=240, total 590. With DC: X via A 70x4=280, Y 30 via A 30x3=90 and 30 from B 30x4=120, variable 490 plus fixed cost F. Open only if 490+F < 590."

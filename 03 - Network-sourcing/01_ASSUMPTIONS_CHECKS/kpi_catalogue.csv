@@ -1,0 +1,15 @@
+﻿kpi,audience,formula,grain,filters,double_counting_risk
+Cost per bbl delivered,Distribution Manager,Sum freight_PKR / sum quantity_delivered_bbl,month x lane,Road lanes only,Do not add handling or DC fixed cost here; those belong to the network view
+Cost per tonne-km,Distribution Manager,Sum freight_PKR / sum (tonnes x distance_km),month x lane,Delivered quantity,"Average the ratio of sums, not the mean of lane ratios"
+On-time delivery %,Distribution Manager,Shipments with on_time_flag = 1 / shipments,shipment,Dispatch month,"Count shipments, not orders"
+OTIF %,Distribution Manager,Shipments with otif_flag = 1 / shipments,shipment,Dispatch month,An order split over several shipments contributes one row per shipment
+Tanker load factor,Distribution Manager,Sum quantity_dispatched_bbl / (sum tankers x 250),shipment,Road,Not comparable with rail rake loads
+Route exceptions,Distribution Manager,Shipments with delay_days > 2,shipment,Dispatch month,Do not also count them in OTIF failures
+Plant utilisation,COO,Plan flow / plant capacity (opt_*_flows.csv),plant x plan,Planning year,Use monthly capacity x 12
+DC utilisation,COO,Flow through DC / (throughput capacity x 12),DC x plan,Open DCs only,Closed DCs have undefined utilisation
+Service coverage,COO,Volume on paths that meet the zone window / total volume,zone,Planning year,Unmet volume stays in the denominator
+Landed cost per bbl,COO,(production + freight + handling + DC fixed + holding) / served bbl,plan,Planning year,Production cost is common to all plans except for plant mix
+Annualised savings vs baseline,CEO,"Baseline total cost - improved total cost, split into production-mix and logistics",plan,Planning year,Report logistics savings separately: production-mix savings depend on assumed plant costs
+Network footprint and fixed-cost exposure,CEO,"Open DCs, annual fixed cost, capex of candidates opened",DC,Plan,Existing DC fixed cost is sunk in the baseline but avoidable if closed
+Cost-to-serve by zone,CEO,Zone landed cost / zone bbl,zone x plan,Planning year,Allocate DC fixed cost by flow share
+Scenario resilience,CEO,"Cost and unmet bbl by scenario, baseline versus improved",scenario,FY26,Strict-feasibility status must be shown with any shortfall run

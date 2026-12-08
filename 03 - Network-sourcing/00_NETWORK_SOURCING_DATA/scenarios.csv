@@ -1,0 +1,6 @@
+﻿scenario_id,scenario_name,parameter,value,description,provenance_tag
+S1,Fuel +15%,fuel_index_multiplier,1.15,Fuel-linked part of road and rail rates rises 15%,ASSUMED
+S2,Demand +20%,demand_multiplier,1.2,"Zone demand 20% higher; plant capacity unchanged, shortfall reported",ASSUMED
+S3,Plant outage,plant_outage,P1 capacity 0 in planning months 5 and 6,Karak-Kohat cluster out for two months,ASSUMED
+S4,One DC unavailable,dc_unavailable,largest DC in the optimal plan,Forced closed,ASSUMED
+S5,Freight commitment discount,freight_discount,0.05,"5% off all freight in exchange for volume commitments (3% tier and extra 2% for commitment, ASSUMED)",ASSUMED

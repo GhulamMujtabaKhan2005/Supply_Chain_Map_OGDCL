@@ -1,0 +1,150 @@
+﻿table,column,definition,unit,provenance_tag
+constraints,constraint_id,Constraint ID,id,ASSUMED
+constraints,constraint_type,"service_time, plant_capacity, contract_minimum, sourcing_restriction, dc_dwell, dc_capacity or fleet_capacity",text,ASSUMED
+constraints,applies_to,Node the constraint applies to,text,ASSUMED
+constraints,parameter,Constraint parameter name,text,ASSUMED
+constraints,value,Constraint or scenario value,text,ASSUMED
+constraints,unit,Unit of the value,text,ASSUMED
+constraints,provenance_note,Basis of the constraint,text,ASSUMED
+dc_costs,dc_id,DC ID,id,ASSUMED
+dc_costs,status,"Node status (producing, existing, candidate, active or assumed customer)",text,ASSUMED
+dc_costs,fixed_monthly_opex_PKR_m,Fixed monthly running cost of the DC,PKR m,ASSUMED
+dc_costs,capex_PKR_m,One-off investment for candidate DCs (existing DC is sunk),PKR m,ASSUMED
+dc_costs,capex_annuity_monthly_PKR_m,Capex spread as a monthly annuity (12% over 10 years),PKR m,DERIVED
+dc_costs,fixed_monthly_total_PKR_m,Running cost + capex annuity per month,PKR m,DERIVED
+dc_costs,handling_cost_PKR_per_bbl,Handling cost per bbl through the DC,PKR per bbl,ASSUMED
+dc_costs,storage_capacity_bbl,Tank storage capacity,bbl,ASSUMED
+dc_costs,throughput_capacity_bbl_month,Monthly throughput = 3 x storage,bbl per month,ASSUMED
+dc_costs,holding_cost_PKR_per_bbl_month,Crude value x annual holding rate / 12 (rates from Milestone 2),PKR per bbl-month,DERIVED
+dc_costs,opening_decision,open (existing; may be closed) or decision variable,text,ASSUMED
+dc_costs,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+demand_monthly,month,Calendar month (YYYY-MM),month,SYNTHETIC
+demand_monthly,fiscal_year,Fiscal year July to June,text,DERIVED
+demand_monthly,product,Product SKU,id,ASSUMED
+demand_monthly,zone_id,Demand zone ID,id,ASSUMED
+demand_monthly,unconstrained_demand_bbl,"Zone demand for the month = total product volume x zone share, with a zone seasonal pattern; reconciles to total_product_volume_bbl",bbl,DERIVED
+demand_monthly,fulfilled_demand_bbl,Sum of delivered quantities for orders of the zone-month (after in-full shortfalls and losses),bbl,DERIVED
+demand_monthly,total_product_volume_bbl,Net saleable crude of the month from the Milestone 2 daily volume series (itself from the Milestone 1 weekly series),bbl,DERIVED
+demand_monthly,zone_share,Zone demand / total volume in the month,ratio,DERIVED
+demand_monthly,event_flag,1 if the month contains an event week in the Milestone 1 series,0/1,SYNTHETIC
+demand_monthly,exceptional_event,Exceptional event labels in the month from Milestone 1,text,SYNTHETIC
+demand_monthly,bom_version,Approved BOM version (1.0) that defines the product and unit conversions,text,ASSUMED
+demand_monthly,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+demand_monthly,seasonality_index,Zone demand / fiscal-year average zone demand; averages 1.0 per fiscal year by construction,ratio,DERIVED
+fact_lane_month,month,Calendar month (YYYY-MM),month,SYNTHETIC
+fact_lane_month,lane_id,Lane ID = origin-destination-mode,id,ASSUMED
+fact_lane_month,plant_id,Plant (production cluster) ID,id,ASSUMED
+fact_lane_month,zone_id,Demand zone ID,id,ASSUMED
+fact_lane_month,shipments,Number of shipments in the month and lane,count,DERIVED
+fact_lane_month,bbl_dispatched,Quantity loaded,bbl,DERIVED
+fact_lane_month,bbl_delivered,Quantity delivered,bbl,DERIVED
+fact_lane_month,freight_PKR,Tankers x trip cost x fuel adjustment x noise,PKR,SYNTHETIC
+fact_lane_month,tankers,Number of tankers in the batch,count,SYNTHETIC
+fact_lane_month,distance_km,Lane distance used for cost and time,km,DERIVED
+fact_lane_month,on_time,On-time shipments,count,DERIVED
+fact_lane_month,otif,OTIF shipments,count,DERIVED
+fact_lane_month,tonnes,Delivered tonnes = bbl x 0.1335,tonnes,DERIVED
+fact_lane_month,damage_loss_bbl,Spill or shrinkage loss in transit,bbl,SYNTHETIC
+fact_lane_month,late_days,Sum of positive delay days,days,DERIVED
+fact_lane_month,tonne_km,Delivered tonnes x distance,tonne-km,DERIVED
+fact_lane_month,freight_PKR_per_bbl,Freight / delivered bbl,PKR per bbl,DERIVED
+fact_lane_month,freight_PKR_per_tonne_km,Freight / tonne-km,PKR per t-km,DERIVED
+fact_lane_month,on_time_rate,On-time shipments / shipments,share,DERIVED
+fact_lane_month,otif_rate,OTIF shipments / shipments,share,DERIVED
+freight_rates,lane_id,Lane ID = origin-destination-mode,id,ASSUMED
+freight_rates,currency,PKR,text,ASSUMED
+freight_rates,rate_PKR_per_bbl_km,Freight rate on a full vehicle,PKR per bbl-km,ASSUMED
+freight_rates,rate_PKR_per_tonne_km,Same rate per tonne-km using 0.1335 t per bbl (density 0.84 assumed),PKR per t-km,DERIVED
+freight_rates,terminal_charge_PKR_per_bbl,Rail loading and unloading charge,PKR per bbl,ASSUMED
+freight_rates,fuel_cost_share,Share of the freight rate that moves with the fuel index,share,ASSUMED
+freight_rates,fuel_index_base,Fuel index at which base rates apply (FY26 average = 1.0),index,ASSUMED
+freight_rates,vehicle_capacity_bbl,"Road tanker 250 bbl; rail rake 4,000 bbl",bbl,ASSUMED
+freight_rates,assumed_load_factor,Average load used to convert trip cost to cost per bbl in the models,ratio,ASSUMED
+freight_rates,minimum_charge_PKR_per_trip,Minimum charge per trip,PKR,ASSUMED
+freight_rates,volume_discount_threshold_bbl_month,Monthly lane volume above which a discount is offered,bbl,ASSUMED
+freight_rates,volume_discount_pct,Volume discount,share,ASSUMED
+freight_rates,freight_cost_PKR_per_bbl_base,"Base freight cost per bbl at full average loads = max(rate x km x capacity, minimum) / (capacity x load factor) + terminal charge",PKR per bbl,DERIVED
+freight_rates,provenance_tag,ASSUMED,text,ASSUMED
+fuel_index_monthly,month,Calendar month (YYYY-MM),month,SYNTHETIC
+fuel_index_monthly,fuel_index,"Diesel price index, FY26 average = 1.0",index,SYNTHETIC
+fuel_index_monthly,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+inventory_params,sku,Product SKU,id,ASSUMED
+inventory_params,location_id,DC ID (stocking point),id,ASSUMED
+inventory_params,service_level,Target service level 98% (Milestone 2 High criticality),share,ASSUMED
+inventory_params,z_value,Normal quantile of the service level,ratio,DERIVED
+inventory_params,design_daily_outflow_bbl,Assumed design outflow = 35% of throughput capacity per day,bbl per day,ASSUMED
+inventory_params,daily_demand_sd_bbl,Daily outflow x coefficient of variation of daily crude volume (FY26),bbl,DERIVED
+inventory_params,replenishment_lead_time_days,Shortest plant-to-DC lead time + 1 day,days,DERIVED
+inventory_params,safety_stock_bbl,Z x sd x sqrt(lead time),bbl,DERIVED
+inventory_params,reorder_point_bbl,Outflow x lead time + safety stock,bbl,DERIVED
+inventory_params,crude_value_PKR_per_bbl,FY26 average realised price from the Milestone 1 series,PKR per bbl,DERIVED
+inventory_params,annual_holding_rate,Milestone 2 holding rate 0.18 + fuel-tank storage rate 0.01,share per year,DERIVED
+inventory_params,holding_cost_PKR_per_bbl_month,Crude value x annual holding rate / 12 (rates from Milestone 2),PKR per bbl-month,DERIVED
+inventory_params,safety_stock_holding_cost_PKR_month,Safety stock x value x annual rate / 12,PKR per month,DERIVED
+inventory_params,source_m2,Which Milestone 2 parameters were carried forward,text,see value
+inventory_params,bom_version,Approved BOM version (1.0) that defines the product and unit conversions,text,ASSUMED
+inventory_params,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+lanes_and_distances,lane_id,Lane ID = origin-destination-mode,id,ASSUMED
+lanes_and_distances,origin,Lane origin node,id,ASSUMED
+lanes_and_distances,destination,Lane destination node,id,ASSUMED
+lanes_and_distances,mode,road or rail,text,ASSUMED
+lanes_and_distances,lane_type,"plant_to_zone, plant_to_dc or dc_to_zone",text,ASSUMED
+lanes_and_distances,great_circle_km,Straight-line distance between node coordinates,km,DERIVED
+lanes_and_distances,circuity_factor,"Road 1.30 or rail 1.20: ratio of route distance to straight line (ASSUMED, range 1.2 to 1.4)",ratio,ASSUMED
+lanes_and_distances,road_km,Road distance = great circle x circuity,km,DERIVED
+lanes_and_distances,rail_km,Rail distance = great circle x circuity,km,DERIVED
+lanes_and_distances,distance_km,Lane distance used for cost and time,km,DERIVED
+lanes_and_distances,lead_time_days,Road: 0.5 + km / 400; rail: 1.5 + km / 250,days,DERIVED
+lanes_and_distances,feasible_lane,"1 if the lane can be used (road up to 1,800 km; rail only from DCs to rail-served zones and at least 150 km)",0/1,ASSUMED
+lanes_and_distances,service_restriction,Service rule applied to the lane,text,ASSUMED
+lanes_and_distances,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+lanes_and_distances,bom_version,Approved BOM version (1.0) that defines the product and unit conversions,text,ASSUMED
+model_constants,constant,Model constant name,text,ASSUMED
+model_constants,value,Constraint or scenario value,text,ASSUMED
+nodes,node_id,"Node ID: P = plant (production cluster), DC = crude terminal, Z = demand zone",id,ASSUMED
+nodes,node_name,Node name,text,ASSUMED
+nodes,node_type,"plant, dc or zone",text,ASSUMED
+nodes,latitude,Approximate latitude of the node (not a surveyed site),degrees,ASSUMED
+nodes,longitude,Approximate longitude,degrees,ASSUMED
+nodes,status,"Node status (producing, existing, candidate, active or assumed customer)",text,ASSUMED
+nodes,capacity_bbl_month,Plants: monthly dispatch capacity = 130% of the nominal share of FY26 average volume. DCs: monthly throughput = 3 turns of storage,bbl per month,ASSUMED
+nodes,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+nodes,note,"What is real and what is assumed about the node, with annual report page where real",text,see value
+nodes,bom_version,Approved BOM version (1.0) that defines the product and unit conversions,text,ASSUMED
+scenarios,scenario_id,Scenario ID,id,ASSUMED
+scenarios,scenario_name,Scenario name,text,ASSUMED
+scenarios,parameter,Constraint parameter name,text,ASSUMED
+scenarios,value,Constraint or scenario value,text,ASSUMED
+scenarios,description,Scenario description,text,ASSUMED
+scenarios,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+shipments,shipment_id,Shipment ID (one dispatch batch of 4 to 8 tankers),id,SYNTHETIC
+shipments,order_id,Weekly zone order ID that the shipment serves,id,SYNTHETIC
+shipments,month,Calendar month (YYYY-MM),month,SYNTHETIC
+shipments,lane_id,Lane ID = origin-destination-mode,id,ASSUMED
+shipments,plant_id,Plant (production cluster) ID,id,ASSUMED
+shipments,zone_id,Demand zone ID,id,ASSUMED
+shipments,mode,road or rail,text,ASSUMED
+shipments,dispatch_date,Date the batch leaves the plant,date,SYNTHETIC
+shipments,promised_date,Dispatch date + lane lead time rounded up,date,SYNTHETIC
+shipments,delivered_date,"Delivery date (lane time x lognormal noise, flood and route exceptions)",date,SYNTHETIC
+shipments,tankers,Number of tankers in the batch,count,SYNTHETIC
+shipments,vehicle_capacity_bbl,"Road tanker 250 bbl; rail rake 4,000 bbl",bbl,ASSUMED
+shipments,quantity_dispatched_bbl,Quantity loaded,bbl,SYNTHETIC
+shipments,quantity_delivered_bbl,Quantity received after transit loss,bbl,SYNTHETIC
+shipments,distance_km,Lane distance used for cost and time,km,DERIVED
+shipments,freight_PKR,Tankers x trip cost x fuel adjustment x noise,PKR,SYNTHETIC
+shipments,damage_loss_bbl,Spill or shrinkage loss in transit,bbl,SYNTHETIC
+shipments,delay_days,Delivered minus promised date (positive = late),days,DERIVED
+shipments,on_time_flag,1 if delivered on or before the promised date,0/1,DERIVED
+shipments,order_in_full_flag,1 if the order was shipped at least 98% in full,0/1,SYNTHETIC
+shipments,otif_flag,1 if on time and the order is in full,0/1,DERIVED
+shipments,product_sku,Product SKU from BOM v1.0 (CRUDE-NET-1000),id,ASSUMED
+shipments,bom_version,Approved BOM version (1.0) that defines the product and unit conversions,text,ASSUMED
+supply,plant_id,Plant (production cluster) ID,id,ASSUMED
+supply,capacity_bbl_month,Monthly dispatch capacity = 130% of nominal share of FY26 average volume,bbl per month,ASSUMED
+supply,nominal_share,Assumed share of OGDCL crude output,share,ASSUMED
+supply,production_variable_cost_PKR_per_bbl,Assumed variable lifting cost,PKR per bbl,ASSUMED
+supply,minimum_commitment_bbl_month,Minimum monthly dispatch = 55% of nominal share of average volume,bbl per month,ASSUMED
+supply,road_dispatch_capacity_bbl_month,Fleet limit on monthly road dispatch from the plant = 115% of capacity,bbl per month,ASSUMED
+supply,provenance_tag,"REAL, DERIVED, ASSUMED, SPECULATIVE or SYNTHETIC",text,see value
+supply,note,"What is real and what is assumed about the node, with annual report page where real",text,see value

@@ -1,0 +1,4 @@
+plan,total_cost_PKR_m,production_PKR_m,freight_PKR_m,handling_PKR_m,dc_fixed_PKR_m,holding_PKR_m,unmet_penalty_PKR_m,volume_bbl,served_bbl,unmet_bbl,cost_per_bbl_PKR,logistics_cost_per_bbl_PKR,avg_delivery_days,dcs_open,share_via_dc,share_rail,util_P1,util_P2,util_P3,util_P4,util_DC1,util_DC2,util_DC3,util_DC4,util_DC5
+"As-is baseline (nearest plant first, direct road)",30340.1,27341.9,2789.6,0.0,84.0,124.6,0.0,11602475,11602475,0,2615.0,258.4,1.08,DC1,0.0,0.0,0.983,1.0,0.466,0.595,0.0,0.0,0.0,0.0,0.0
+Transportation LP (direct lanes only),30034.1,27037.6,2786.7,0.0,84.0,125.8,0.0,11602475,11602475,0,2588.6,258.3,1.09,DC1,0.0,0.0,0.807,1.0,0.816,0.423,0.0,0.0,0.0,0.0,0.0
+Location-allocation MILP (DC open/close),29950.1,27037.6,2786.7,0.0,0.0,125.8,0.0,11602475,11602475,0,2581.4,251.0,1.09,,0.0,0.0,0.807,1.0,0.816,0.423,0.0,0.0,0.0,0.0,0.0

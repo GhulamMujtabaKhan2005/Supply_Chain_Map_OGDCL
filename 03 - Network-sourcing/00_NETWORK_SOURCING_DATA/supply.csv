@@ -1,0 +1,5 @@
+﻿plant_id,capacity_bbl_month,nominal_share,production_variable_cost_PKR_per_bbl,minimum_commitment_bbl_month,road_dispatch_capacity_bbl_month,provenance_tag,note
+P1,427358,0.34,2450,180805,491461,ASSUMED (share of crude output and cost are not published),Capacity = 130% of nominal share of FY26 average volume; minimum commitment 55% of nominal share
+P2,238818,0.19,2300,101038,274640,ASSUMED (share of crude output and cost are not published),Capacity = 130% of nominal share of FY26 average volume; minimum commitment 55% of nominal share
+P3,339372,0.27,2200,143581,390278,ASSUMED (share of crude output and cost are not published),Capacity = 130% of nominal share of FY26 average volume; minimum commitment 55% of nominal share
+P4,251387,0.2,2350,106356,289095,ASSUMED (share of crude output and cost are not published),Capacity = 130% of nominal share of FY26 average volume; minimum commitment 55% of nominal share

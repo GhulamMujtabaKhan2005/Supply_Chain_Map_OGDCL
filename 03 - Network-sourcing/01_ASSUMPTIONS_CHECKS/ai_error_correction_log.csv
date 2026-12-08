@@ -1,0 +1,6 @@
+﻿step,issue_found,cause,correction
+Prompt generation 1,Dataset showed 100% on-time delivery,Promised date included an extra buffer day and transit noise was small,"Removed the buffer, raised noise to sd 0.30 and added route exceptions; on-time is now about 92%"
+Prompt generation 2,Baseline dispatch left the Sindh plants almost idle (below the minimum commitment),Plant shares did not match demand geography (Karachi 27% vs Sindh share 40%),Changed shares to 34/19/27/20 and made the as-is rule honour minimum dispatch first
+Optimisation run 1,Transportation LP returned INFEASIBLE,"Capacity at 120% of nominal could not serve ARL (60% of volume, only from P1 and P2) in peak months",Raised capacity headroom to 130% and documented it; regenerated all data
+Tool setup,PuLP 4.x had an incompatible API in the sandbox,Newer release changed LpVariable,Pinned PuLP 2.9.0 (classic API with CBC)
+Result review,LP saving looked large (Rs 304m),"Most of it came from assumed plant cost differences, not logistics",Reported production-mix and logistics savings separately and added a plant-cost sensitivity

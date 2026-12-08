@@ -1,0 +1,11 @@
+﻿fact,source_document_page,provenance_tag
+"Primary clients of OGDCL crude oil and condensate are refineries; crude fields include Nashpa, Pasakhi, Kunnar, Chanda, Rajian, Mela and Sinjhoro","OGDC Annual Report 2026, PDF page 6",REAL
+Nashpa lease is in Karak district; Mela and Chanda in Kohat (Khyber Pakhtunkhwa); Kunnar South and Pasakhi East in Hyderabad district (Sindh),"OGDC Annual Report 2026, PDF page 36",REAL
+Attock Refinery Limited crude oil sales Rs 132.9bn in FY26 (Rs 108.8bn FY25); customer above 10% of revenue,"OGDC Annual Report 2026, PDF page 139",REAL
+PARCO crude sales Rs 20.97bn and Pakistan Refinery Limited crude sales Rs 17.59bn in FY26,"OGDC Annual Report 2026, PDF page 146 (also 195)",REAL
+National Logistics Cell crude transportation charges paid Rs 1.27bn in FY26 (Rs 2.01bn FY25); used as a partial cross-check of modelled freight,"OGDC Annual Report 2026, PDF page 146",REAL
+"Crude oil sold 11,599 thousand bbl; net sales Rs 449.19bn","OGDC Annual Report 2026, PDF page 40",REAL
+"Average net saleable crude 32,861 bpd","OGDC Annual Report 2026, PDF page 60",REAL
+Value chain includes tankers and pipelines; oil filling gantries and bowsers at facilities,"OGDC Annual Report 2026, PDF pages 8 and 77",REAL
+Crude share of net sales 49% (used to scale refinery shares of crude revenue),"Calibration_Facts sheet, Milestone 1 dataset",DERIVED
+"Monthly product volume, price and event calendar","Milestone 1 weekly series and Milestone 2 daily volume (synthetic, calibrated)",SYNTHETIC

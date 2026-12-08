@@ -1,0 +1,18 @@
+﻿node_id,node_name,node_type,latitude,longitude,status,capacity_bbl_month,provenance_tag,note,bom_version
+P1,"Karak-Kohat cluster (Nashpa, Mela, Chanda)",plant,33.35,71.27,producing,427358.0,REAL,REAL districts (p.36); centroid ASSUMED,1.0
+P2,"Potwar cluster (Rajian and others, Punjab)",plant,32.9,72.8,producing,238818.0,ASSUMED,ASSUMED location and share,1.0
+P3,"Hyderabad-district cluster (Kunnar, Pasakhi)",plant,25.3,68.5,producing,339372.0,REAL,REAL district (p.36); centroid ASSUMED,1.0
+P4,Sanghar-belt cluster (Sinjhoro and others),plant,26.05,68.95,producing,251387.0,ASSUMED,ASSUMED location and share,1.0
+DC1,Hyderabad crude terminal,dc,25.4,68.35,existing,1050000.0,ASSUMED,existing (ASSUMED),1.0
+DC2,Port Qasim crude terminal,dc,24.8,67.35,candidate,1500000.0,SPECULATIVE,candidate (SPECULATIVE),1.0
+DC3,Multan crude terminal,dc,30.2,71.45,candidate,1200000.0,SPECULATIVE,candidate (SPECULATIVE),1.0
+DC4,Rawalpindi-Morgah crude terminal,dc,33.6,73.03,candidate,900000.0,SPECULATIVE,candidate (SPECULATIVE),1.0
+DC5,Kohat crude terminal,dc,33.58,71.44,candidate,750000.0,SPECULATIVE,candidate (SPECULATIVE),1.0
+Z1,"Attock Refinery (ARL), Morgah",zone,33.57,73.02,active customer,,REAL,REAL customer (p.139); site approximate,1.0
+Z2,"PARCO Mid-Country Refinery, Mahmoodkot",zone,30.05,71.15,active customer,,REAL,REAL customer (p.146); site approximate,1.0
+Z3,"Pakistan Refinery Ltd (PRL), Karachi",zone,24.83,67.12,active customer,,REAL,REAL customer (p.146); site approximate,1.0
+Z4,"National Refinery (NRL), Karachi",zone,24.83,67.1,assumed customer,,SPECULATIVE,SPECULATIVE customer,1.0
+Z5,"Cnergyico refinery, Karachi-Hub",zone,25.0,66.9,assumed customer,,SPECULATIVE,SPECULATIVE customer,1.0
+Z6,Other Karachi buyers (aggregate),zone,24.86,67.01,assumed customer,,SPECULATIVE,SPECULATIVE aggregate,1.0
+Z7,Port Qasim export or spot terminal,zone,24.77,67.34,assumed customer,,SPECULATIVE,SPECULATIVE,1.0
+Z8,Dera Ghazi Khan small refinery buyer,zone,30.05,70.64,assumed customer,,SPECULATIVE,SPECULATIVE,1.0

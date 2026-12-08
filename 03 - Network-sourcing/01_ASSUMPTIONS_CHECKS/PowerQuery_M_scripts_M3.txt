@@ -1,0 +1,112 @@
+// OGDCL Milestone 3 Power Query scripts. Illustrative model built from public information and synthetic data. Not company internal data.
+
+// ===== DataFolder (parameter) =====
+"C:\\OGDCL_M3_Distribution\\data\\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+
+// ===== shipments =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "shipments.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"shipment_id", type number}, {"order_id", type number}, {"month", type number}, {"lane_id", type number}, {"plant_id", type number}, {"zone_id", type number}, {"mode", type number}, {"dispatch_date", type date}, {"promised_date", type date}, {"delivered_date", type date}, {"tankers", Int64.Type}, {"vehicle_capacity_bbl", type number}, {"quantity_dispatched_bbl", type number}, {"quantity_delivered_bbl", type number}, {"distance_km", type number}, {"freight_PKR", type number}, {"damage_loss_bbl", type number}, {"delay_days", Int64.Type}, {"on_time_flag", Int64.Type}, {"order_in_full_flag", Int64.Type}, {"otif_flag", Int64.Type}, {"product_sku", type number}, {"bom_version", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== lanes_and_distances =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "lanes_and_distances.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"lane_id", type number}, {"origin", type number}, {"destination", type number}, {"mode", type number}, {"lane_type", type number}, {"great_circle_km", type number}, {"circuity_factor", type number}, {"road_km", type number}, {"rail_km", type number}, {"distance_km", type number}, {"lead_time_days", type number}, {"feasible_lane", Int64.Type}, {"service_restriction", type number}, {"provenance_tag", type number}, {"bom_version", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== freight_rates =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "freight_rates.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"lane_id", type number}, {"currency", type number}, {"rate_PKR_per_bbl_km", type number}, {"rate_PKR_per_tonne_km", type number}, {"terminal_charge_PKR_per_bbl", type number}, {"fuel_cost_share", type number}, {"fuel_index_base", type number}, {"vehicle_capacity_bbl", type number}, {"assumed_load_factor", type number}, {"minimum_charge_PKR_per_trip", type number}, {"volume_discount_threshold_bbl_month", type number}, {"volume_discount_pct", type number}, {"freight_cost_PKR_per_bbl_base", type number}, {"provenance_tag", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== demand_monthly =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "demand_monthly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"month", type number}, {"fiscal_year", type number}, {"product", type number}, {"zone_id", type number}, {"unconstrained_demand_bbl", type number}, {"fulfilled_demand_bbl", type number}, {"total_product_volume_bbl", type number}, {"zone_share", type number}, {"event_flag", Int64.Type}, {"exceptional_event", type number}, {"bom_version", type number}, {"provenance_tag", type number}, {"seasonality_index", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== supply =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "supply.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"plant_id", type number}, {"capacity_bbl_month", type number}, {"nominal_share", type number}, {"production_variable_cost_PKR_per_bbl", type number}, {"minimum_commitment_bbl_month", type number}, {"road_dispatch_capacity_bbl_month", type number}, {"provenance_tag", type number}, {"note", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== dc_costs =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "dc_costs.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"dc_id", type number}, {"status", type number}, {"fixed_monthly_opex_PKR_m", type number}, {"capex_PKR_m", type number}, {"capex_annuity_monthly_PKR_m", type number}, {"fixed_monthly_total_PKR_m", type number}, {"handling_cost_PKR_per_bbl", type number}, {"storage_capacity_bbl", type number}, {"throughput_capacity_bbl_month", type number}, {"holding_cost_PKR_per_bbl_month", type number}, {"opening_decision", type number}, {"provenance_tag", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== nodes =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "nodes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"node_id", type number}, {"node_name", type number}, {"node_type", type number}, {"latitude", type number}, {"longitude", type number}, {"status", type number}, {"capacity_bbl_month", type number}, {"provenance_tag", type number}, {"note", type number}, {"bom_version", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== inventory_params =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "inventory_params.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"sku", type number}, {"location_id", type number}, {"service_level", type number}, {"z_value", type number}, {"design_daily_outflow_bbl", type number}, {"daily_demand_sd_bbl", type number}, {"replenishment_lead_time_days", type number}, {"safety_stock_bbl", type number}, {"reorder_point_bbl", type number}, {"crude_value_PKR_per_bbl", type number}, {"annual_holding_rate", type number}, {"holding_cost_PKR_per_bbl_month", type number}, {"safety_stock_holding_cost_PKR_month", type number}, {"source_m2", type number}, {"bom_version", type number}, {"provenance_tag", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== constraints =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "constraints.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"constraint_id", type number}, {"constraint_type", type number}, {"applies_to", type number}, {"parameter", type number}, {"value", type text}, {"unit", type number}, {"provenance_note", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== scenarios =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "scenarios.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"scenario_id", type number}, {"scenario_name", type number}, {"parameter", type number}, {"value", type number}, {"description", type number}, {"provenance_tag", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== fact_lane_month =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "fact_lane_month.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"month", type number}, {"lane_id", type number}, {"plant_id", type number}, {"zone_id", type number}, {"shipments", Int64.Type}, {"bbl_dispatched", type number}, {"bbl_delivered", type number}, {"freight_PKR", type number}, {"tankers", Int64.Type}, {"distance_km", type number}, {"on_time", Int64.Type}, {"otif", Int64.Type}, {"tonnes", type number}, {"damage_loss_bbl", type number}, {"late_days", Int64.Type}, {"tonne_km", type number}, {"freight_PKR_per_bbl", type number}, {"freight_PKR_per_tonne_km", type number}, {"on_time_rate", type number}, {"otif_rate", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates
+
+// ===== fuel_index_monthly =====
+let
+    Source = Csv.Document(File.Contents(DataFolder & "fuel_index_monthly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Promoted, {{"month", type number}, {"fuel_index", type number}, {"provenance_tag", type number}}, "en-US"),
+    NoDuplicates = Table.Distinct(Typed)
+in
+    NoDuplicates

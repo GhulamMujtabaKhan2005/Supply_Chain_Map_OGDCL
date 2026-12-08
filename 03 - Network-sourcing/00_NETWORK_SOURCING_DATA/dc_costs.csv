@@ -1,0 +1,6 @@
+﻿dc_id,status,fixed_monthly_opex_PKR_m,capex_PKR_m,capex_annuity_monthly_PKR_m,fixed_monthly_total_PKR_m,handling_cost_PKR_per_bbl,storage_capacity_bbl,throughput_capacity_bbl_month,holding_cost_PKR_per_bbl_month,opening_decision,provenance_tag
+DC1,existing,7.0,0,0.0,7.0,26,350000,1050000,302.76,open (existing; may be closed),ASSUMED / SPECULATIVE
+DC2,candidate,11.0,650,9.587,20.587,32,500000,1500000,302.76,decision variable,ASSUMED / SPECULATIVE
+DC3,candidate,8.5,480,7.079,15.579,27,400000,1200000,302.76,decision variable,ASSUMED / SPECULATIVE
+DC4,candidate,8.0,450,6.637,14.637,28,300000,900000,302.76,decision variable,ASSUMED / SPECULATIVE
+DC5,candidate,5.5,320,4.72,10.22,24,250000,750000,302.76,decision variable,ASSUMED / SPECULATIVE

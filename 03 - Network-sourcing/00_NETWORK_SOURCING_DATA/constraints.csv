@@ -1,0 +1,29 @@
+﻿constraint_id,constraint_type,applies_to,parameter,value,unit,provenance_note
+C01,service_time,Z1,max_delivery_days,6,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C02,service_time,Z2,max_delivery_days,7,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C03,service_time,Z3,max_delivery_days,9,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C04,service_time,Z4,max_delivery_days,9,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C05,service_time,Z5,max_delivery_days,9,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C06,service_time,Z6,max_delivery_days,9,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C07,service_time,Z7,max_delivery_days,12,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C08,service_time,Z8,max_delivery_days,7,days,"ASSUMED: refinery crude contracts tolerate days of transit, not weeks"
+C09,plant_capacity,P1,capacity_bbl_month,427358,bbl per month,ASSUMED
+C10,plant_capacity,P2,capacity_bbl_month,238818,bbl per month,ASSUMED
+C11,plant_capacity,P3,capacity_bbl_month,339372,bbl per month,ASSUMED
+C12,plant_capacity,P4,capacity_bbl_month,251387,bbl per month,ASSUMED
+C13,contract_minimum,P1,minimum_dispatch_bbl_month,180805,bbl per month,ASSUMED: field must keep producing
+C14,contract_minimum,P2,minimum_dispatch_bbl_month,101038,bbl per month,ASSUMED: field must keep producing
+C15,contract_minimum,P3,minimum_dispatch_bbl_month,143581,bbl per month,ASSUMED: field must keep producing
+C16,contract_minimum,P4,minimum_dispatch_bbl_month,106356,bbl per month,ASSUMED: field must keep producing
+C17,contract_minimum,Z1,min_share_from_P1_P2,0.7,share of ARL demand,ASSUMED: supply agreement with ARL favours northern crude
+C18,sourcing_restriction,Z1,no_supply_from,P3;P4,plants,ASSUMED: crude compatibility and distance
+C19,dc_dwell,all DCs,extra_days_at_DC,1,days,ASSUMED
+C20,dc_capacity,DC1,throughput_bbl_month,1050000,bbl per month,ASSUMED: 3 turns of storage capacity
+C21,dc_capacity,DC2,throughput_bbl_month,1500000,bbl per month,ASSUMED: 3 turns of storage capacity
+C22,dc_capacity,DC3,throughput_bbl_month,1200000,bbl per month,ASSUMED: 3 turns of storage capacity
+C23,dc_capacity,DC4,throughput_bbl_month,900000,bbl per month,ASSUMED: 3 turns of storage capacity
+C24,dc_capacity,DC5,throughput_bbl_month,750000,bbl per month,ASSUMED: 3 turns of storage capacity
+C25,fleet_capacity,P1,road_dispatch_bbl_month,491461,bbl per month,ASSUMED
+C26,fleet_capacity,P2,road_dispatch_bbl_month,274640,bbl per month,ASSUMED
+C27,fleet_capacity,P3,road_dispatch_bbl_month,390278,bbl per month,ASSUMED
+C28,fleet_capacity,P4,road_dispatch_bbl_month,289095,bbl per month,ASSUMED

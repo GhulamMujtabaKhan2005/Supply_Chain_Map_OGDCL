@@ -1,0 +1,6 @@
+dc_id,status,total_if_forced_open_PKR_m,extra_cost_vs_optimum_PKR_m,bbl_through,capex_PKR_m
+DC1,existing,30032.8,82.7,182069,0.0
+DC2,candidate,30212.8,262.7,0,650.0
+DC3,candidate,30151.6,201.4,0,480.0
+DC4,candidate,30134.8,184.7,0,450.0
+DC5,candidate,30079.9,129.8,0,320.0

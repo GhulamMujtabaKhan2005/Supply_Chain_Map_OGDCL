@@ -1,0 +1,16 @@
+assumption,parameter,multiplier,baseline_total_PKR_m,milp_total_PKR_m,saving_PKR_m,saving_pct,logistics_saving_PKR_m,dcs_open,recommendation_flips
+"Production-cost differences between plants (0 = identical, 2 = double)",spread,0.0,29973.9,29830.8,143.1,0.48,143.1,,0
+"Production-cost differences between plants (0 = identical, 2 = double)",spread,1.0,30340.1,29950.1,390.0,1.29,85.7,,0
+"Production-cost differences between plants (0 = identical, 2 = double)",spread,2.0,30706.3,30012.0,694.3,2.26,85.7,,0
+Road freight rate,road,0.75,29642.7,29253.4,389.3,1.31,85.0,,0
+Road freight rate,road,1.0,30340.1,29950.1,390.0,1.29,85.7,,0
+Road freight rate,road,1.25,31037.5,30641.4,396.1,1.28,135.3,,0
+Rail freight rate,rail,0.75,30340.1,29950.1,390.0,1.29,85.7,,0
+Rail freight rate,rail,1.0,30340.1,29950.1,390.0,1.29,85.7,,0
+Rail freight rate,rail,1.25,30340.1,29950.1,390.0,1.29,85.7,,0
+DC fixed monthly cost,dcfix,0.5,30298.1,29950.1,348.0,1.15,43.7,,0
+DC fixed monthly cost,dcfix,1.0,30340.1,29950.1,390.0,1.29,85.7,,0
+DC fixed monthly cost,dcfix,1.5,30382.1,29950.1,432.0,1.42,127.7,,0
+DC handling cost,handling,0.5,30340.1,29950.1,390.0,1.29,85.7,,0
+DC handling cost,handling,1.0,30340.1,29950.1,390.0,1.29,85.7,,0
+DC handling cost,handling,1.5,30340.1,29950.1,390.0,1.29,85.7,,0

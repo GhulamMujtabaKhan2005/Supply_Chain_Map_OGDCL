@@ -1,0 +1,133 @@
+﻿lane_id,origin,destination,mode,lane_type,great_circle_km,circuity_factor,road_km,rail_km,distance_km,lead_time_days,feasible_lane,service_restriction,provenance_tag,bom_version
+P1-Z1-road,P1,Z1,road,plant_to_zone,164.2,1.3,213.0,,213.0,1.03,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-Z2-road,P1,Z2,road,plant_to_zone,367.1,1.3,477.0,,477.0,1.69,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-Z3-road,P1,Z3,road,plant_to_zone,1029.3,1.3,1338.0,,1338.0,3.85,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-Z4-road,P1,Z4,road,plant_to_zone,1030.1,1.3,1339.0,,1339.0,3.85,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-Z5-road,P1,Z5,road,plant_to_zone,1020.5,1.3,1327.0,,1327.0,3.82,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-Z6-road,P1,Z6,road,plant_to_zone,1030.5,1.3,1340.0,,1340.0,3.85,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-Z7-road,P1,Z7,road,plant_to_zone,1027.4,1.3,1336.0,,1336.0,3.84,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-Z8-road,P1,Z8,road,plant_to_zone,371.7,1.3,483.0,,483.0,1.71,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-DC1-road,P1,DC1,road,plant_to_dc,928.0,1.3,1206.0,,1206.0,3.52,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-DC2-road,P1,DC2,road,plant_to_dc,1023.9,1.3,1331.0,,1331.0,3.83,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-DC3-road,P1,DC3,road,plant_to_dc,350.7,1.3,456.0,,456.0,1.64,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-DC4-road,P1,DC4,road,plant_to_dc,165.6,1.3,215.0,,215.0,1.04,1,none,DERIVED (coordinates ASSUMED),1.0
+P1-DC5-road,P1,DC5,road,plant_to_dc,30.0,1.3,39.0,,39.0,0.6,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z1-road,P2,Z1,road,plant_to_zone,77.3,1.3,100.0,,100.0,0.75,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z2-road,P2,Z2,road,plant_to_zone,353.4,1.3,459.0,,459.0,1.65,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z3-road,P2,Z3,road,plant_to_zone,1053.6,1.3,1370.0,,1370.0,3.92,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z4-road,P2,Z4,road,plant_to_zone,1054.7,1.3,1371.0,,1371.0,3.93,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z5-road,P2,Z5,road,plant_to_zone,1048.9,1.3,1364.0,,1364.0,3.91,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z6-road,P2,Z6,road,plant_to_zone,1056.4,1.3,1373.0,,1373.0,3.93,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z7-road,P2,Z7,road,plant_to_zone,1048.4,1.3,1363.0,,1363.0,3.91,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-Z8-road,P2,Z8,road,plant_to_zone,377.3,1.3,491.0,,491.0,1.73,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-DC1-road,P2,DC1,road,plant_to_dc,939.0,1.3,1221.0,,1221.0,3.55,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-DC2-road,P2,DC2,road,plant_to_dc,1045.0,1.3,1358.0,,1358.0,3.9,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-DC3-road,P2,DC3,road,plant_to_dc,326.3,1.3,424.0,,424.0,1.56,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-DC4-road,P2,DC4,road,plant_to_dc,80.7,1.3,105.0,,105.0,0.76,1,none,DERIVED (coordinates ASSUMED),1.0
+P2-DC5-road,P2,DC5,road,plant_to_dc,147.4,1.3,192.0,,192.0,0.98,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z1-road,P3,Z1,road,plant_to_zone,1018.1,1.3,1324.0,,1324.0,3.81,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z2-road,P3,Z2,road,plant_to_zone,589.1,1.3,766.0,,766.0,2.42,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z3-road,P3,Z3,road,plant_to_zone,148.5,1.3,193.0,,193.0,0.98,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z4-road,P3,Z4,road,plant_to_zone,150.4,1.3,196.0,,196.0,0.99,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z5-road,P3,Z5,road,plant_to_zone,164.5,1.3,214.0,,214.0,1.04,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z6-road,P3,Z6,road,plant_to_zone,157.8,1.3,205.0,,205.0,1.01,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z7-road,P3,Z7,road,plant_to_zone,130.9,1.3,170.0,,170.0,0.93,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-Z8-road,P3,Z8,road,plant_to_zone,568.6,1.3,739.0,,739.0,2.35,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-DC1-road,P3,DC1,road,plant_to_dc,18.7,1.3,24.0,,24.0,0.56,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-DC2-road,P3,DC2,road,plant_to_dc,128.5,1.3,167.0,,167.0,0.92,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-DC3-road,P3,DC3,road,plant_to_dc,617.3,1.3,802.0,,802.0,2.5,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-DC4-road,P3,DC4,road,plant_to_dc,1021.5,1.3,1328.0,,1328.0,3.82,1,none,DERIVED (coordinates ASSUMED),1.0
+P3-DC5-road,P3,DC5,road,plant_to_dc,963.6,1.3,1253.0,,1253.0,3.63,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z1-road,P4,Z1,road,plant_to_zone,923.6,1.3,1201.0,,1201.0,3.5,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z2-road,P4,Z2,road,plant_to_zone,494.4,1.3,643.0,,643.0,2.11,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z3-road,P4,Z3,road,plant_to_zone,228.4,1.3,297.0,,297.0,1.24,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z4-road,P4,Z4,road,plant_to_zone,230.0,1.3,299.0,,299.0,1.25,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z5-road,P4,Z5,road,plant_to_zone,236.5,1.3,307.0,,307.0,1.27,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z6-road,P4,Z6,road,plant_to_zone,235.5,1.3,306.0,,306.0,1.27,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z7-road,P4,Z7,road,plant_to_zone,215.4,1.3,280.0,,280.0,1.2,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-Z8-road,P4,Z8,road,plant_to_zone,474.7,1.3,617.0,,617.0,2.04,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-DC1-road,P4,DC1,road,plant_to_dc,94.0,1.3,122.0,,122.0,0.8,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-DC2-road,P4,DC2,road,plant_to_dc,212.5,1.3,276.0,,276.0,1.19,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-DC3-road,P4,DC3,road,plant_to_dc,522.5,1.3,679.0,,679.0,2.2,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-DC4-road,P4,DC4,road,plant_to_dc,927.0,1.3,1205.0,,1205.0,3.51,1,none,DERIVED (coordinates ASSUMED),1.0
+P4-DC5-road,P4,DC5,road,plant_to_dc,871.0,1.3,1132.0,,1132.0,3.33,1,none,DERIVED (coordinates ASSUMED),1.0
+DC1-Z1-road,DC1,Z1,road,dc_to_zone,1014.4,1.3,1319.0,,1319.0,3.8,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z1-rail,DC1,Z1,rail,dc_to_zone,1014.4,1.2,,1217.0,1217.0,6.37,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z2-road,DC1,Z2,road,dc_to_zone,585.9,1.3,762.0,,762.0,2.41,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z2-rail,DC1,Z2,rail,dc_to_zone,585.9,1.2,,703.0,703.0,4.31,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z3-road,DC1,Z3,road,dc_to_zone,139.1,1.3,181.0,,181.0,0.95,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z3-rail,DC1,Z3,rail,dc_to_zone,139.1,1.2,,167.0,167.0,2.17,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z4-road,DC1,Z4,road,dc_to_zone,140.9,1.3,183.0,,183.0,0.96,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z4-rail,DC1,Z4,rail,dc_to_zone,140.9,1.2,,169.0,169.0,2.18,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z5-road,DC1,Z5,road,dc_to_zone,152.5,1.3,198.0,,198.0,0.99,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z5-rail,DC1,Z5,rail,dc_to_zone,152.5,1.2,,183.0,183.0,2.23,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z6-road,DC1,Z6,road,dc_to_zone,147.7,1.3,192.0,,192.0,0.98,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z6-rail,DC1,Z6,rail,dc_to_zone,147.7,1.2,,177.0,177.0,2.21,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z7-road,DC1,Z7,road,dc_to_zone,123.5,1.3,161.0,,161.0,0.9,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z7-rail,DC1,Z7,rail,dc_to_zone,123.5,1.2,,148.0,148.0,2.09,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z8-road,DC1,Z8,road,dc_to_zone,564.0,1.3,733.0,,733.0,2.33,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC1-Z8-rail,DC1,Z8,rail,dc_to_zone,564.0,1.2,,677.0,677.0,4.21,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z1-road,DC2,Z1,road,dc_to_zone,1119.3,1.3,1455.0,,1455.0,4.14,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z1-rail,DC2,Z1,rail,dc_to_zone,1119.3,1.2,,1343.0,1343.0,6.87,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z2-road,DC2,Z2,road,dc_to_zone,693.7,1.3,902.0,,902.0,2.75,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z2-rail,DC2,Z2,rail,dc_to_zone,693.7,1.2,,832.0,832.0,4.83,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z3-road,DC2,Z3,road,dc_to_zone,23.5,1.3,30.0,,30.0,0.57,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z3-rail,DC2,Z3,rail,dc_to_zone,23.5,1.2,,28.0,28.0,1.61,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z4-road,DC2,Z4,road,dc_to_zone,25.5,1.3,33.0,,33.0,0.58,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z4-rail,DC2,Z4,rail,dc_to_zone,25.5,1.2,,31.0,31.0,1.62,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z5-road,DC2,Z5,road,dc_to_zone,50.5,1.3,66.0,,66.0,0.67,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z5-rail,DC2,Z5,rail,dc_to_zone,50.5,1.2,,61.0,61.0,1.74,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z6-road,DC2,Z6,road,dc_to_zone,35.0,1.3,45.0,,45.0,0.61,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z6-rail,DC2,Z6,rail,dc_to_zone,35.0,1.2,,42.0,42.0,1.67,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z7-road,DC2,Z7,road,dc_to_zone,3.5,1.3,5.0,,5.0,0.51,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z7-rail,DC2,Z7,rail,dc_to_zone,3.5,1.2,,5.0,5.0,1.52,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z8-road,DC2,Z8,road,dc_to_zone,667.9,1.3,868.0,,868.0,2.67,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC2-Z8-rail,DC2,Z8,rail,dc_to_zone,667.9,1.2,,801.0,801.0,4.7,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z1-road,DC3,Z1,road,dc_to_zone,403.0,1.3,524.0,,524.0,1.81,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z1-rail,DC3,Z1,rail,dc_to_zone,403.0,1.2,,484.0,484.0,3.44,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z2-road,DC3,Z2,road,dc_to_zone,33.3,1.3,43.0,,43.0,0.61,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z2-rail,DC3,Z2,rail,dc_to_zone,33.3,1.2,,40.0,40.0,1.66,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z3-road,DC3,Z3,road,dc_to_zone,733.9,1.3,954.0,,954.0,2.88,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z3-rail,DC3,Z3,rail,dc_to_zone,733.9,1.2,,881.0,881.0,5.02,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z4-road,DC3,Z4,road,dc_to_zone,735.1,1.3,956.0,,956.0,2.89,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z4-rail,DC3,Z4,rail,dc_to_zone,735.1,1.2,,882.0,882.0,5.03,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z5-road,DC3,Z5,road,dc_to_zone,731.5,1.3,951.0,,951.0,2.88,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z5-rail,DC3,Z5,rail,dc_to_zone,731.5,1.2,,878.0,878.0,5.01,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z6-road,DC3,Z6,road,dc_to_zone,737.5,1.3,959.0,,959.0,2.9,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z6-rail,DC3,Z6,rail,dc_to_zone,737.5,1.2,,885.0,885.0,5.04,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z7-road,DC3,Z7,road,dc_to_zone,727.1,1.3,945.0,,945.0,2.86,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z7-rail,DC3,Z7,rail,dc_to_zone,727.1,1.2,,873.0,873.0,4.99,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z8-road,DC3,Z8,road,dc_to_zone,79.7,1.3,104.0,,104.0,0.76,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC3-Z8-rail,DC3,Z8,rail,dc_to_zone,79.7,1.2,,96.0,96.0,1.88,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z1-road,DC4,Z1,road,dc_to_zone,3.5,1.3,5.0,,5.0,0.51,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z1-rail,DC4,Z1,rail,dc_to_zone,3.5,1.2,,5.0,5.0,1.52,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z2-road,DC4,Z2,road,dc_to_zone,432.8,1.3,563.0,,563.0,1.91,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z2-rail,DC4,Z2,rail,dc_to_zone,432.8,1.2,,519.0,519.0,3.58,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z3-road,DC4,Z3,road,dc_to_zone,1130.8,1.3,1470.0,,1470.0,4.17,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z3-rail,DC4,Z3,rail,dc_to_zone,1130.8,1.2,,1357.0,1357.0,6.93,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z4-road,DC4,Z4,road,dc_to_zone,1131.8,1.3,1471.0,,1471.0,4.18,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z4-rail,DC4,Z4,rail,dc_to_zone,1131.8,1.2,,1358.0,1358.0,6.93,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z5-road,DC4,Z5,road,dc_to_zone,1125.4,1.3,1463.0,,1463.0,4.16,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z5-rail,DC4,Z5,rail,dc_to_zone,1125.4,1.2,,1350.0,1350.0,6.9,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z6-road,DC4,Z6,road,dc_to_zone,1133.3,1.3,1473.0,,1473.0,4.18,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z6-rail,DC4,Z6,rail,dc_to_zone,1133.3,1.2,,1360.0,1360.0,6.94,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z7-road,DC4,Z7,road,dc_to_zone,1126.0,1.3,1464.0,,1464.0,4.16,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z7-rail,DC4,Z7,rail,dc_to_zone,1126.0,1.2,,1351.0,1351.0,6.9,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z8-road,DC4,Z8,road,dc_to_zone,454.7,1.3,591.0,,591.0,1.98,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC4-Z8-rail,DC4,Z8,rail,dc_to_zone,454.7,1.2,,546.0,546.0,3.68,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z1-road,DC5,Z1,road,dc_to_zone,146.4,1.3,190.0,,190.0,0.97,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z1-rail,DC5,Z1,rail,dc_to_zone,146.4,1.2,,176.0,176.0,2.2,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z2-road,DC5,Z2,road,dc_to_zone,393.5,1.3,512.0,,512.0,1.78,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z2-rail,DC5,Z2,rail,dc_to_zone,393.5,1.2,,472.0,472.0,3.39,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z3-road,DC5,Z3,road,dc_to_zone,1059.1,1.3,1377.0,,1377.0,3.94,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z3-rail,DC5,Z3,rail,dc_to_zone,1059.1,1.2,,1271.0,1271.0,6.58,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z4-road,DC5,Z4,road,dc_to_zone,1059.9,1.3,1378.0,,1378.0,3.94,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z4-rail,DC5,Z4,rail,dc_to_zone,1059.9,1.2,,1272.0,1272.0,6.59,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z5-road,DC5,Z5,road,dc_to_zone,1050.4,1.3,1366.0,,1366.0,3.92,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z5-rail,DC5,Z5,rail,dc_to_zone,1050.4,1.2,,1260.0,1260.0,6.54,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z6-road,DC5,Z6,road,dc_to_zone,1060.3,1.3,1378.0,,1378.0,3.94,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z6-rail,DC5,Z6,rail,dc_to_zone,1060.3,1.2,,1272.0,1272.0,6.59,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z7-road,DC5,Z7,road,dc_to_zone,1057.1,1.3,1374.0,,1374.0,3.94,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z7-rail,DC5,Z7,rail,dc_to_zone,1057.1,1.2,,1269.0,1269.0,6.58,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z8-road,DC5,Z8,road,dc_to_zone,399.7,1.3,520.0,,520.0,1.8,1,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
+DC5-Z8-rail,DC5,Z8,rail,dc_to_zone,399.7,1.2,,480.0,480.0,3.42,0,total path time must meet zone window,DERIVED (coordinates ASSUMED),1.0
